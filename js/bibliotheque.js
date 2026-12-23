@@ -124,6 +124,17 @@ const FIG={
    P.point(x0,f(x0),C.prune,5);P.point(x0+h,f(x0+h),C.vert,5);P.texte('y = ln x',P.w-14,P.Y(f(5.3))+26,C.prune,'right');
    o.dire(`Pente de la sécante : ${nb(m,4)}. Pente de la tangente : 1/x₀ = ${nb(1/x0,4)}. Écart : ${nb(Math.abs(m-1/x0),4)}.`);});
   jouer(o.q('button'),s=>{o.q('input').value=3-2.98*s;maj();},5000);},
+ newton(el){const S={a:{n:'x³ + x − 1',f:x=>x**3+x-1,d:x=>3*x*x+1,v:[-1.1,2.1,-3.2,6],l:.6823278038280193},b:{n:'x³ − 2x + 2',f:x=>x**3-2*x+2,d:x=>3*x*x-2,v:[-2.4,2.1,-4,6],l:-1.7692923542386314}};
+  const o=cadre(el,`<label>Équation <select name="s">${Object.entries(S).map(([k,s])=>`<option value="${k}">${s.n} = 0</option>`).join('')}</select></label>`+curs('a','x₀',-2,2,.05,1)+curs('n','pas',0,8,1,2)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','La méthode de Newton : chaque tangente donne le point suivant.');
+  let k='a',P=Plan(o.cv,...S.a.v,.52);
+  const sel=o.q('select'),kk=el.querySelector('input[name=n]');
+  const maj=lancer(el,o,()=>{if(sel.value!==k){k=sel.value;P=Plan(o.cv,...S[k].v,.52);}P.prep();const F=S[k],n=o.v('n');let x=o.v('a');
+   P.ligne(-9,0,9,0,C.axe);P.ligne(0,-9,0,9,C.axe);P.courbe(F.f,F.v[0],F.v[1],C.prune);
+   for(let i=0;i<n;i++){const y=F.f(x),m=F.d(x);if(Math.abs(m)<1e-9)break;const z=x-y/m;P.ligne(x,0,x,y,C.axe,1,[4,4]);P.ligne(x,y,z,0,C.or,2);P.point(x,y,C.prune,4);x=z;}
+   P.point(x,0,C.vert,5);const e=Math.abs(x-F.l);
+   o.dire(`Après ${n} pas : x = ${nb(x,8)}. Solution : ${nb(F.l,8)}. Écart : ${e<1e-8?'moins de 0,00000001':nb(e,8)}.`);});
+  jouer(o.q('button'),s=>{kk.value=Math.round(8*s);maj();},7000);},
  riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
   const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);

@@ -105,8 +105,24 @@ pages:
     - titre: Banque d'exercices et de sujets
       page: 132
   - num: IV
-    page: 0
-    sections: []
+    page: 139
+    sections:
+    - titre: La dérivée
+      page: 140
+    - titre: Calculer des dérivées
+      page: 142
+    - titre: Les accroissements finis
+      page: 146
+    - titre: Les formules de Taylor
+      page: 149
+    - titre: Fonctions convexes
+      page: 152
+    - titre: La méthode de Newton
+      page: 154
+    - titre: Tableau récapitulatif des méthodes
+      page: 157
+    - titre: Exercices corrigés
+      page: 157
   - num: V
     page: 0
     sections: []
