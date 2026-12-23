@@ -3,12 +3,13 @@ const doux = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- rayonnage ---------- */
 document.querySelectorAll('.rayonnage').forEach(r=>{
   const f=r.nextElementSibling, dos=[...r.querySelectorAll('.dos')];
-  const voir=b=>{dos.forEach(d=>d.setAttribute('aria-pressed',d===b));const d=b.dataset;
+  const voir=b=>{dos.forEach(d=>d.classList.toggle('vu',d===b));const d=b.dataset;
     f.innerHTML='<h2></h2><p></p><span></span><p class="meta"></p>';
     f.querySelector('h2').textContent=d.titre;f.querySelector('p').textContent=d.sujet+'.';
     f.querySelector('.meta').textContent=d.etat+', niveau '+d.niveau+(d.pages?', '+d.pages+' pages':'');
-    if(d.lien){const a=document.createElement('a');a.href=d.lien;a.textContent=d.etat==='Disponible'?'Ouvrir le manuel':'Voir le programme';f.querySelector('span').replaceWith(a);}};
-  dos.forEach(b=>b.addEventListener('click',()=>voir(b)));
+    const a=document.createElement('a');a.href=b.href;a.textContent=d.etat==='Disponible'?'Ouvrir le manuel':d.etat==='Prévu'?'Voir dans le catalogue':'Lire les chapitres parus';f.querySelector('span').replaceWith(a);};
+  /* Un clic ouvre la page du volume ; le survol et le clavier mettent la fiche à jour. */
+  dos.forEach(b=>['pointerenter','focus'].forEach(t=>b.addEventListener(t,()=>voir(b))));
   if(dos[0])voir(dos[0]);
 });
 /* ---------- filtres du catalogue ---------- */

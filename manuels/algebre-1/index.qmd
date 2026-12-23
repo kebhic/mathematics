@@ -15,7 +15,7 @@ vérification en R et en Python.
 
 ## Chapitres
 
-::: {.auto-chapitres}
+::: {.auto-chapitres racine="../../"}
 :::
 
 ## Ce qui accompagne le manuel

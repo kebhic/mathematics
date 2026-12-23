@@ -1,0 +1,117 @@
+pages:
+  algebre1:
+  - num: I
+    page: 13
+    sections: 15 30 37 44 56 67 72 88 96
+    applications: 21 23 35 41 48 50 54 59 61 64 70 77 85 92 95 100 127 129 132 134
+      147 148 149 150
+  - num: II
+    page: 155
+    sections: 157 162 167 172 179 189 201 203
+    applications: 162 165 169 172 177 177 179 185 186 187 192 193 201 208 234 235
+      237 238 250 251 252
+  - num: III
+    page: 259
+    sections: 261 265 268 269 275 283 292 297 301
+    applications: 263 267 273 279 282 283 290 295 300 303 346 347
+  - num: IV
+    page: 353
+    sections: 355 360 369 379 392
+    applications: 358 364 365 367 371 373 376 378 380 384 385 388 397 398 428 441
+      442 444
+  - num: V
+    page: 451
+    sections: 453 461 466 471 485
+    applications: 456 461 462 469 470 473 478 479 482 488 490 491 493 495 497 549
+      551
+  - num: VI
+    page: 559
+    sections: 561 571 578 583 586
+    applications: 565 567 568 573 575 578 580 582 585 595 596 598 657 661
+  - num: VII
+    page: 669
+    sections: 671 676 681 697 705
+    applications: 675 680 681 691 692 697 700 702 703 707 758 760 761
+  - num: VIII
+    page: 767
+    sections: 769 773 779 791
+    applications: 773 777 779 783 784 788 793 794 798 801 803 806 808 864 865
+  analyse1:
+  - num: I
+    page: 7
+    sections:
+    - titre: Un corps totalement ordonné
+      page: 8
+    - titre: Valeur absolue et intervalles
+      page: 11
+    - titre: La borne supérieure
+      page: 13
+    - titre: Entiers, rationnels et réels
+      page: 16
+    - titre: Voisinages, points adhérents, segments
+      page: 19
+    - titre: Tableau récapitulatif des méthodes
+      page: 23
+    - titre: Exercices corrigés
+      page: 23
+    - titre: Exercices complémentaires
+      page: 28
+    - titre: Banque d'exercices et de sujets
+      page: 37
+  - num: II
+    page: 43
+    sections:
+    - titre: La notion de limite
+      page: 45
+    - titre: Calculer des limites
+      page: 48
+    - titre: Suites monotones et suites adjacentes
+      page: 51
+    - titre: Suites extraites et valeurs d'adhérence
+      page: 55
+    - titre: Le critère de Cauchy
+      page: 57
+    - titre: Suites récurrentes
+      page: 59
+    - titre: Moyennes et comparaison
+      page: 66
+    - titre: Tableau récapitulatif des méthodes
+      page: 68
+    - titre: Exercices corrigés
+      page: 68
+    - titre: Exercices complémentaires
+      page: 81
+    - titre: Banque d'exercices et de sujets
+      page: 90
+  - num: III
+    page: 97
+    sections:
+    - titre: Limite d'une fonction
+      page: 98
+    - titre: Fonctions continues
+      page: 102
+    - titre: Fonctions continues sur un segment
+      page: 103
+    - titre: Fonctions monotones et réciproques
+      page: 106
+    - titre: Continuité uniforme
+      page: 110
+    - titre: Tableau récapitulatif des méthodes
+      page: 114
+    - titre: Exercices corrigés
+      page: 114
+  - num: IV
+    page: 0
+    sections: []
+  - num: V
+    page: 0
+    sections: []
+  - num: VI
+    page: 0
+    sections: []
+  - num: VII
+    page: 0
+    sections: []
+  - num: VIII
+    page: 0
+    sections: []

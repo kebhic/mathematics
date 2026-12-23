@@ -4,7 +4,7 @@ project:
   post-render: outils/racine.lua
   render: ["*.qmd", "manuels/**/*.qmd", "figures/*.qmd", "projet/*.qmd"]
   resources: ["polices/*", "images/*", "telechargements/*", "js/*", "theme/*.css", ".nojekyll"]
-metadata-files: [donnees/catalogue.yml, donnees/algebre1.yml, donnees/analyse1.yml]
+metadata-files: [donnees/catalogue.yml, donnees/algebre1.yml, donnees/analyse1.yml, donnees/pages.yml]
 website:
   title: "Mathématiques"
   description: "Une bibliothèque de manuels de mathématiques, de la première année à la recherche, avec leurs applications en économie."

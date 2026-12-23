@@ -16,6 +16,15 @@ local ICONE = {
  recherche='<path d="M5 6h14M12 6v14M8 20h8"/><circle cx="5" cy="6" r="1.600"/><circle cx="19" cy="6" r="1.600"/>'}
 local function icone(id) return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'..(ICONE[id] or "")..'</svg>' end
 
+-- Ancre d'un volume dans le catalogue, et adresse où mène un clic sur ce volume.
+local ACC = {["à"]="a",["â"]="a",["é"]="e",["è"]="e",["ê"]="e",["î"]="i",["ô"]="o",["ù"]="u",["û"]="u",["ç"]="c",["É"]="e"}
+local function ancre(x) return "v-"..(S(x):gsub("[\195][\128-\191]", ACC):lower():gsub("[^%w]+","-")) end
+local function cible(v, rac) return rac..(v.lien and S(v.lien) or "manuels/index.html#"..ancre(v.titre)) end
+local PDF = {algebre1="telechargements/Algebre-I.pdf", analyse1="telechargements/Analyse-I.pdf"}
+local function nombre(x, k) local i = 0; for m in S(x):gmatch("%d+") do i = i + 1; if i == k then return m end end end
+local function pdf(rac, livre, page, texte)
+  return '<a href="'..rac..PDF[livre]..'#page='..S(page)..'">'..texte..'</a>' end
+
 local function rayonnage(rac)
   local h, n = {'<div class="rayonnage">'}, 0
   for _, c in ipairs(M.collections) do
@@ -26,10 +35,9 @@ local function rayonnage(rac)
       local e, ti = S(v.etat), T(v.titre)
       local fiche = ' data-titre="'..ti..'" data-niveau="'..T(v.niveau)..'" data-etat="'..ETAT[e]..'" data-sujet="'..T(v.sujet)..'" data-collection="'..T(c.nom)..'"'
       if v.pages then fiche = fiche..' data-pages="'..T(v.pages)..'"' end
-      if v.lien then fiche = fiche..' data-lien="'..rac..S(v.lien)..'"' end
-      h[#h+1] = '<button type="button" class="dos '..e..'"'..fiche..' aria-label="'..ti..', '..T(v.niveau)..', '..ETAT[e]:lower()..'"><span class="dos-titre">'..ti..'</span><span class="dos-niveau">'..(T(v.niveau):gsub("Post%-doctorat","PD"):gsub("Doctorat","D"))..'</span></button>'
+      h[#h+1] = '<a href="'..cible(v, rac)..'" class="dos '..e..'"'..fiche..' aria-label="'..ti..', '..T(v.niveau)..', '..ETAT[e]:lower()..'"><span class="dos-titre">'..ti..'</span><span class="dos-niveau">'..(T(v.niveau):gsub("Post%-doctorat","PD"):gsub("Doctorat","D"))..'</span></a>'
     end
-    h[#h+1] = '</div><h3>'..icone(id)..T(c.nom)..'</h3></section>'
+    h[#h+1] = '</div><h3><a href="'..rac..'manuels/index.html#'..id..'">'..icone(id)..T(c.nom)..'</a></h3></section>'
   end
   h[#h+1] = '</div><div class="fiche-livre" aria-live="polite"></div>'
   return table.concat(h)
@@ -43,7 +51,7 @@ local function catalogue(rac)
     for _, v in ipairs(c.volumes) do
       local e, ti = S(v.etat), T(v.titre)
       if v.lien then ti = '<a href="'..rac..S(v.lien)..'">'..ti..'</a>' end
-      h[#h+1] = '<li class="'..e..'" data-etat="'..e..'"><span class="v-titre">'..ti..'</span><span class="v-sujet">'..T(v.sujet)..'</span><span class="v-niveau">'..T(v.niveau)..'</span><span class="v-etat">'..ETAT[e]..'</span></li>'
+      h[#h+1] = '<li id="'..ancre(v.titre)..'" class="'..e..'" data-etat="'..e..'"><span class="v-titre">'..ti..'</span><span class="v-sujet">'..T(v.sujet)..'</span><span class="v-niveau">'..T(v.niveau)..'</span><span class="v-etat">'..ETAT[e]..'</span></li>'
     end
     h[#h+1] = '</ul></section>'
   end
@@ -57,7 +65,7 @@ local function parcours(rac)
     h[#h+1] = '<li><h2>'..n..'</h2><ul>'
     for _, c in ipairs(M.collections) do for _, v in ipairs(c.volumes) do if S(v.niveau) == n then
       local ti = T(v.titre)
-      if v.lien then ti = '<a href="'..rac..S(v.lien)..'">'..ti..'</a>' end
+      ti = '<a href="'..cible(v, rac)..'">'..ti..'</a>'
       h[#h+1] = '<li class="c-'..S(c.id)..' '..S(v.etat)..'">'..icone(S(c.id))..'<div><strong>'..ti..'</strong><span>'..T(v.sujet)..'</span></div></li>'
     end end end
     h[#h+1] = '</ul></li>'
@@ -66,20 +74,20 @@ local function parcours(rac)
   return table.concat(h)
 end
 
-local function chapitres()
+local function chapitres(rac)
   local h = {'<ol class="chapitres">'}
-  for _, c in ipairs(M.algebre1.chapitres) do
-    local s = {}
-    for _, x in ipairs(c.sections) do s[#s+1] = '<li>'..T(x)..'</li>' end
-    h[#h+1] = '<li><span class="num">'..T(c.num)..'</span><div><h3>'..T(c.titre)..'</h3><p class="compte">'..S(c.definitions)..' définitions, '..S(c.theoremes)..' théorèmes et propositions, '..S(c.exemples)..' exemples, '..S(c.exercices)..' exercices numérotés, '..#c.applications..' applications</p><details><summary>Sections</summary><ul>'..table.concat(s)..'</ul></details></div></li>'
+  for i, c in ipairs(M.algebre1.chapitres) do
+    local s, p = {}, M.pages.algebre1[i]
+    for k, x in ipairs(c.sections) do s[#s+1] = '<li>'..pdf(rac, "algebre1", nombre(p.sections, k), T(x))..'</li>' end
+    h[#h+1] = '<li><span class="num">'..T(c.num)..'</span><div><h3>'..pdf(rac, "algebre1", p.page, T(c.titre))..'</h3><p class="compte">'..S(c.definitions)..' définitions, '..S(c.theoremes)..' théorèmes et propositions, '..S(c.exemples)..' exemples, '..S(c.exercices)..' exercices numérotés, '..#c.applications..' applications</p><details><summary>Sections</summary><ul>'..table.concat(s)..'</ul></details></div></li>'
   end
   h[#h+1] = '</ol>'
   return table.concat(h)
 end
 
-local function matrice()
+local function matrice(rac)
   local h = {'<div class="defile"><table class="matrice"><thead><tr><th scope="col">Domaine</th>'}
-  for _, c in ipairs(M.algebre1.chapitres) do h[#h+1] = '<th scope="col"><abbr title="'..T(c.titre)..'">'..T(c.num)..'</abbr></th>' end
+  for i, c in ipairs(M.algebre1.chapitres) do h[#h+1] = '<th scope="col">'..pdf(rac, "algebre1", M.pages.algebre1[i].page, '<abbr title="'..T(c.titre)..'">'..T(c.num)..'</abbr>')..'</th>' end
   h[#h+1] = '<th scope="col">Total</th></tr></thead><tbody>'
   for _, d in ipairs(M.algebre1.domaines) do
     local dn, tot, l = S(d), 0, {}
@@ -95,17 +103,24 @@ local function matrice()
   for _, d in ipairs(M.algebre1.domaines) do
     local dn = S(d)
     h[#h+1] = '<section class="domaine" id="'..dn:lower():gsub("[^%w]","-")..'"><h2>'..esc(dn)..'</h2><ul>'
-    for _, c in ipairs(M.algebre1.chapitres) do for _, a in ipairs(c.applications) do if S(a.domaine) == dn then
-      h[#h+1] = '<li>'..T(a.titre)..' <span>Algèbre I, chap. '..T(c.num)..'</span></li>' end end end
+    for i, c in ipairs(M.algebre1.chapitres) do for k, a in ipairs(c.applications) do if S(a.domaine) == dn then
+      h[#h+1] = '<li>'..pdf(rac, "algebre1", nombre(M.pages.algebre1[i].applications, k), T(a.titre))..' <span>Algèbre I, chap. '..T(c.num)..'</span></li>' end end end
     h[#h+1] = '</ul></section>'
   end
   return table.concat(h)
 end
 
-local function programme()
+local function programme(rac)
   local h = {'<ol class="chapitres programme">'}
-  for _, c in ipairs(M.analyse1) do
-    h[#h+1] = '<li><span class="num">'..T(c.num)..'</span><div><h3>'..T(c.titre)..'</h3><dl><dt>Socle</dt><dd>'..T(c.socle)..'</dd><dt>Prolongements</dt><dd>'..T(c.ajouts)..'</dd><dt>Applications</dt><dd>'..T(c.eco)..'</dd></dl></div></li>'
+  for i, c in ipairs(M.analyse1) do
+    local p, ti, sec = M.pages.analyse1[i], T(c.titre), {}
+    local paru = tonumber(S(p.page)) > 0
+    if paru then
+      ti = pdf(rac, "analyse1", p.page, ti)
+      for _, x in ipairs(p.sections) do sec[#sec+1] = '<li>'..pdf(rac, "analyse1", x.page, T(x.titre))..'</li>' end
+    end
+    h[#h+1] = '<li><span class="num">'..T(c.num)..'</span><div><h3>'..ti..'</h3><p class="compte">'..(paru and "Paru, à lire dans le PDF" or "À paraître")..'</p><dl><dt>Socle</dt><dd>'..T(c.socle)..'</dd><dt>Prolongements</dt><dd>'..T(c.ajouts)..'</dd><dt>Applications</dt><dd>'..T(c.eco)..'</dd></dl>'
+      ..(paru and '<details><summary>Sections</summary><ul>'..table.concat(sec)..'</ul></details>' or "")..'</div></li>'
   end
   h[#h+1] = '</ol>'
   return table.concat(h)

@@ -16,16 +16,16 @@ ou à l'apprentissage automatique.
 
 | Chapitre | Contenu |
 |:--|:--|
-| I. Propriétés des nombres réels | 17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème |
-| II. Suites numériques | 21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème |
-| III. Limites et continuité | 16 théorèmes et propositions, 19 exercices corrigés, prix d'équilibre, quantiles, approximation par un réseau de neurones |
+| [I. Propriétés des nombres réels](../../telechargements/Analyse-I.pdf#page=7) | 17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Suites numériques](../../telechargements/Analyse-I.pdf#page=43) | 21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Limites et continuité](../../telechargements/Analyse-I.pdf#page=97) | 16 théorèmes et propositions, 19 exercices corrigés, prix d'équilibre, quantiles, approximation par un réseau de neurones |
 
 [Télécharger les chapitres I à III (PDF)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 
 :::: {.c-analyse}
-::: {.auto-programme}
+::: {.auto-programme racine="../../"}
 :::
 ::::
 
