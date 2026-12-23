@@ -32,7 +32,7 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I (942 pages), puis Analyse I (315 pages), sont achevés et en ligne. Algèbre II commence : les chapitres I à III sont en lecture. Architecture de la bibliothèque. Treize figures animées."
+    "text": "Journal\nDécembre 2026. Algèbre I (942 pages), puis Analyse I (315 pages), sont achevés et en ligne. Algèbre II commence : les chapitres I à IV sont en lecture. Architecture de la bibliothèque. Treize figures animées."
   },
   {
     "objectID": "manuels/index.html",
@@ -53,7 +53,7 @@
     "href": "manuels/algebre-2/index.html#lire-le-manuel",
     "title": "Algèbre II",
     "section": "Lire le manuel",
-    "text": "Lire le manuel\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Dualité\n8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Polynômes d’endomorphismes\n8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIII. Réduction de Jordan\n7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\n\nTélécharger le manuel (PDF, 111 pages)"
+    "text": "Lire le manuel\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Dualité\n8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Polynômes d’endomorphismes\n8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIII. Réduction de Jordan\n7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIV. Formes quadratiques\nCours complet : réduction de Gauss, signature, critère des mineurs, optimisation avec et sans contrainte ; 14 exercices corrigés\n\n\n\nTélécharger le manuel (PDF, 133 pages)"
   },
   {
     "objectID": "manuels/algebre-2/index.html#programme",

@@ -16,8 +16,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 | [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
 | [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=75) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Formes quadratiques](../../telechargements/Algebre-II.pdf#page=107) | Cours complet : réduction de Gauss, signature, critère des mineurs, optimisation avec et sans contrainte ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 111 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 133 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
