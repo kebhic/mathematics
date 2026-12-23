@@ -12,6 +12,16 @@ année. Les **prolongements** sont les ajouts propres à ce manuel. Les
 **applications** relient chaque chapitre à l'économie, à la statistique
 ou à l'apprentissage automatique.
 
+## Chapitre I en lecture
+
+Le premier chapitre, « Propriétés des nombres réels », est rédigé : cours
+démontré, 13 exercices corrigés, vrai ou faux.
+
+[Télécharger le chapitre I (PDF)](../../telechargements/Analyse-I_chapitre-1.pdf){.action}
+
+Il sera encore enrichi : exercices complémentaires, banque de sujets,
+développements récents.
+
 ## Programme
 
 :::: {.c-analyse}

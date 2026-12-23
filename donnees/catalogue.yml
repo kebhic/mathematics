@@ -1,5 +1,5 @@
 # Catalogue de la bibliothèque. Une ligne modifiée ici met à jour tout le site.
-# etat : disponible (achevé) | preparation | prevu
+# etat : disponible | preparation | prevu
 collections:
   - id: algebre
     nom: Algèbre

@@ -32,21 +32,21 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I est achevé (942 pages). Architecture de la bibliothèque. Programme d’Analyse I."
+    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I et première version de son chapitre I."
   },
   {
     "objectID": "manuels/index.html",
     "href": "manuels/index.html",
     "title": "Manuels",
     "section": "",
-    "text": "TousAchevésEn préparationPrévus\nAlgèbreAlgèbre IEnsembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisationL1AchevéAlgèbre IIDualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulièresL2PrévuAlgèbre IIIGroupes, anneaux, corps, modules, introduction à la théorie de GaloisL3PrévuAnalyseAnalyse INombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentiellesL1En préparationAnalyse IISéries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variablesL2PrévuAnalyse IIICalcul différentiel, intégrales multiples, systèmes différentiels, fonctions d’une variable complexeL3PrévuGéométrieGéométrie IGéométrie affine, euclidienne et projective, coniques, convexitéL2PrévuGéométrie IICourbes et surfaces, courbure, première et seconde forme fondamentaleL3PrévuGéométrie IIIVariétés, géométrie riemannienne, géométrie de l’informationM1PrévuTopologieTopologie IEspaces métriques, compacité, complétude, points fixesL3PrévuTopologie IITopologie générale, connexité, espaces de fonctionsM1PrévuTopologie IIIHomotopie, homologie, topologie des donnéesM2PrévuCombinatoireCombinatoire IDénombrement, séries génératrices, récurrencesL2PrévuCombinatoire IIGraphes, flots, couplages, réseauxL3PrévuProbabilitésProbabilités IEspaces finis et dénombrables, variables aléatoires, lois usuellesL2PrévuProbabilités IIProbabilités et mesure, convergences, théorèmes limites, martingalesM1PrévuProbabilités IIIProcessus stochastiques, mouvement brownien, calcul d’ItôM2PrévuStatistiqueStatistique IStatistique descriptive, estimation, tests usuelsL2PrévuStatistique IIStatistique mathématique, exhaustivité, vraisemblance, théorie des testsM1PrévuStatistique IIIThéorie asymptotique, méthodes non paramétriques, grande dimensionM2PrévuApprofondissementsMesureMesure et intégrale de Lebesgue, espaces de fonctions intégrablesM1PrévuFonctionnelleEspaces de Banach et de Hilbert, opérateurs, dualitéM1PrévuOptimisationConvexité, conditions KKT, dualité, programmation dynamiqueM1PrévuNumériqueAnalyse numérique : erreurs, systèmes, quadrature, équations différentiellesL3PrévuRechercheMatrices aléatoiresSpectres limites, covariances en grande dimensionDoctoratPrévuTransport optimalProblème de Monge-Kantorovitch, distances de Wasserstein, appariement en économieDoctoratPrévuPreuves formellesMathématiques vérifiées par ordinateur avec LeanPost-doctoratPrévu"
+    "text": "TousDisponiblesEn préparationPrévus\nAlgèbreAlgèbre IEnsembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisationL1DisponibleAlgèbre IIDualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulièresL2PrévuAlgèbre IIIGroupes, anneaux, corps, modules, introduction à la théorie de GaloisL3PrévuAnalyseAnalyse INombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentiellesL1En préparationAnalyse IISéries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variablesL2PrévuAnalyse IIICalcul différentiel, intégrales multiples, systèmes différentiels, fonctions d’une variable complexeL3PrévuGéométrieGéométrie IGéométrie affine, euclidienne et projective, coniques, convexitéL2PrévuGéométrie IICourbes et surfaces, courbure, première et seconde forme fondamentaleL3PrévuGéométrie IIIVariétés, géométrie riemannienne, géométrie de l’informationM1PrévuTopologieTopologie IEspaces métriques, compacité, complétude, points fixesL3PrévuTopologie IITopologie générale, connexité, espaces de fonctionsM1PrévuTopologie IIIHomotopie, homologie, topologie des donnéesM2PrévuCombinatoireCombinatoire IDénombrement, séries génératrices, récurrencesL2PrévuCombinatoire IIGraphes, flots, couplages, réseauxL3PrévuProbabilitésProbabilités IEspaces finis et dénombrables, variables aléatoires, lois usuellesL2PrévuProbabilités IIProbabilités et mesure, convergences, théorèmes limites, martingalesM1PrévuProbabilités IIIProcessus stochastiques, mouvement brownien, calcul d’ItôM2PrévuStatistiqueStatistique IStatistique descriptive, estimation, tests usuelsL2PrévuStatistique IIStatistique mathématique, exhaustivité, vraisemblance, théorie des testsM1PrévuStatistique IIIThéorie asymptotique, méthodes non paramétriques, grande dimensionM2PrévuApprofondissementsMesureMesure et intégrale de Lebesgue, espaces de fonctions intégrablesM1PrévuFonctionnelleEspaces de Banach et de Hilbert, opérateurs, dualitéM1PrévuOptimisationConvexité, conditions KKT, dualité, programmation dynamiqueM1PrévuNumériqueAnalyse numérique : erreurs, systèmes, quadrature, équations différentiellesL3PrévuRechercheMatrices aléatoiresSpectres limites, covariances en grande dimensionDoctoratPrévuTransport optimalProblème de Monge-Kantorovitch, distances de Wasserstein, appariement en économieDoctoratPrévuPreuves formellesMathématiques vérifiées par ordinateur avec LeanPost-doctoratPrévu"
   },
   {
     "objectID": "manuels/algebre-1/index.html",
     "href": "manuels/algebre-1/index.html",
     "title": "Algèbre I",
     "section": "",
-    "text": "Ce volume couvre les huit chapitres d’un premier cours d’algèbre, des notions préliminaires à la diagonalisation. Chaque chapitre suit le même ordre : repères historiques, théorie démontrée, calcul à la main, puis vérification en R et en Python."
+    "text": "Ce volume couvre les huit chapitres d’un premier cours d’algèbre, des notions préliminaires à la diagonalisation. Chaque chapitre suit le même ordre : repères historiques, théorie démontrée, calcul à la main, puis vérification en R et en Python.\nTélécharger le manuel (PDF, 942 pages, 9 Mo)"
   },
   {
     "objectID": "manuels/algebre-1/index.html#chapitres",
@@ -60,7 +60,7 @@
     "href": "manuels/algebre-1/index.html#ce-qui-accompagne-le-manuel",
     "title": "Algèbre I",
     "section": "Ce qui accompagne le manuel",
-    "text": "Ce qui accompagne le manuel\n\n\n\nRessource\nÉtat\n\n\n\n\nManuel en PDF\nAchevé, mise en ligne à venir\n\n\nPrésentations Beamer, claires et sombres\nÀ produire\n\n\nFigures animées\nValeurs propres\n\n\nCodes R et Python par chapitre\nÀ extraire du manuel"
+    "text": "Ce qui accompagne le manuel\n\n\n\nRessource\nÉtat\n\n\n\n\nManuel en PDF\nEn ligne\n\n\nPrésentations Beamer, claires et sombres\nÀ produire\n\n\nFigures animées\nValeurs propres\n\n\nCodes R et Python par chapitre\nÀ extraire du manuel"
   },
   {
     "objectID": "figures/index.html",
@@ -110,6 +110,13 @@
     "title": "Analyse I",
     "section": "",
     "text": "Le programme suit huit chapitres, des nombres réels aux équations différentielles. Le socle est le programme classique de première année. Les prolongements sont les ajouts propres à ce manuel. Les applications relient chaque chapitre à l’économie, à la statistique ou à l’apprentissage automatique."
+  },
+  {
+    "objectID": "manuels/analyse-1/index.html#chapitre-i-en-lecture",
+    "href": "manuels/analyse-1/index.html#chapitre-i-en-lecture",
+    "title": "Analyse I",
+    "section": "Chapitre I en lecture",
+    "text": "Chapitre I en lecture\nLe premier chapitre, « Propriétés des nombres réels », est rédigé : cours démontré, 13 exercices corrigés, vrai ou faux.\nTélécharger le chapitre I (PDF)\nIl sera encore enrichi : exercices complémentaires, banque de sujets, développements récents."
   },
   {
     "objectID": "manuels/analyse-1/index.html#programme",

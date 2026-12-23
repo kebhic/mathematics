@@ -11,6 +11,8 @@ notions préliminaires à la diagonalisation. Chaque chapitre suit le même
 ordre : repères historiques, théorie démontrée, calcul à la main, puis
 vérification en R et en Python.
 
+[Télécharger le manuel (PDF, 942 pages, 9 Mo)](../../telechargements/Algebre-I.pdf){.action}
+
 ## Chapitres
 
 ::: {.auto-chapitres}
@@ -20,7 +22,7 @@ vérification en R et en Python.
 
 | Ressource | État |
 |:--|:--|
-| Manuel en PDF | Achevé, mise en ligne à venir |
+| Manuel en PDF | [En ligne](../../telechargements/Algebre-I.pdf) |
 | Présentations Beamer, claires et sombres | À produire |
 | Figures animées | [Valeurs propres](../../figures/index.qmd#valeurs-propres) |
 | Codes R et Python par chapitre | À extraire du manuel |

@@ -7,7 +7,7 @@ document.querySelectorAll('.rayonnage').forEach(r=>{
     f.innerHTML='<h2></h2><p></p><span></span><p class="meta"></p>';
     f.querySelector('h2').textContent=d.titre;f.querySelector('p').textContent=d.sujet+'.';
     f.querySelector('.meta').textContent=d.etat+', niveau '+d.niveau+(d.pages?', '+d.pages+' pages':'');
-    if(d.lien){const a=document.createElement('a');a.href=d.lien;a.textContent=d.etat==='Achevé'?'Voir le manuel':'Voir le programme';f.querySelector('span').replaceWith(a);}};
+    if(d.lien){const a=document.createElement('a');a.href=d.lien;a.textContent=d.etat==='Disponible'?'Ouvrir le manuel':'Voir le programme';f.querySelector('span').replaceWith(a);}};
   dos.forEach(b=>b.addEventListener('click',()=>voir(b)));
   if(dos[0])voir(dos[0]);
 });

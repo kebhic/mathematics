@@ -1,6 +1,6 @@
 ---
 title: "Manuels"
-description: "Tous les volumes : achevés, en préparation ou prévus."
+description: "Tous les volumes : disponibles, en préparation ou prévus."
 css: [../polices/polices.css, ../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../js/bibliotheque.js"></script>'
@@ -9,7 +9,7 @@ page-layout: full
 ---
 
 ```{=html}
-<div class="tri" role="group" aria-label="Filtrer par état"><button type="button" value="" aria-pressed="true">Tous</button><button type="button" value="disponible" aria-pressed="false">Achevés</button><button type="button" value="preparation" aria-pressed="false">En préparation</button><button type="button" value="prevu" aria-pressed="false">Prévus</button></div>
+<div class="tri" role="group" aria-label="Filtrer par état"><button type="button" value="" aria-pressed="true">Tous</button><button type="button" value="disponible" aria-pressed="false">Disponibles</button><button type="button" value="preparation" aria-pressed="false">En préparation</button><button type="button" value="prevu" aria-pressed="false">Prévus</button></div>
 ```
 
 ::: {.auto-catalogue}

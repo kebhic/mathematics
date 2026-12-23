@@ -3,7 +3,7 @@ local M = {}
 local S = function(x) return x and pandoc.utils.stringify(x) or "" end
 local esc = function(s) return (s:gsub("&","&amp;"):gsub("<","&lt;"):gsub('"',"&quot;")) end
 local T = function(x) return esc(S(x)) end
-local ETAT = {disponible="Achevé", preparation="En préparation", prevu="Prévu"}
+local ETAT = {disponible="Disponible", preparation="En préparation", prevu="Prévu"}
 local ICONE = {
  algebre='<path d="M7 4H4v16h3M17 4h3v16h-3"/><path d="M9 9h.01M15 9h.01M9 15h.01M15 15h.01" stroke-width="2.6"/>',
  analyse='<path d="M3 20h18M4 3v17"/><path d="M5 18C10 18 9 6 20 5"/>',
