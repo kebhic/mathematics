@@ -100,6 +100,10 @@ pages:
       page: 114
     - titre: Exercices corrigés
       page: 114
+    - titre: Exercices complémentaires
+      page: 124
+    - titre: Banque d'exercices et de sujets
+      page: 132
   - num: IV
     page: 0
     sections: []

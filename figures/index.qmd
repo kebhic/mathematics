@@ -193,6 +193,10 @@ C'est un réseau à une couche cachée de $n$ neurones.
 $g(x)=\frac12\sigma(x)+\sigma\left(x-\frac12\right)$. Entre deux points voisins $u<v$,
 $g(x)-x^2=(x-u)(v-x)$, au plus $\frac{(v-u)^2}4$ : l'erreur est $\frac1{4n^2}=\frac1{16}$.
 
+**Où placer les points ?** Essayez $\sqrt x$, très raide près de $0$. Avec des points réguliers,
+l'erreur est $\frac1{4\sqrt n}$ : il faut $625$ neurones pour $0{,}01$. Avec les points
+$\left(\frac in\right)^2$, serrés vers $0$, elle est $\frac1{4n}$ : $25$ suffisent.
+
 ::: {.panel-tabset}
 ### R
 ```r
