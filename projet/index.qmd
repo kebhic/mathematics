@@ -34,5 +34,5 @@ Tous les volumes suivent Algèbre I.
 
 ## Journal
 
-**Décembre 2026.** Algèbre I est achevé et en ligne (942 pages). Architecture de la
-bibliothèque. Programme d'Analyse I, chapitres I à VIII. Treize figures animées.
+**Décembre 2026.** Algèbre I (942 pages), puis Analyse I (311 pages), sont achevés et en
+ligne. Architecture de la bibliothèque. Treize figures animées.

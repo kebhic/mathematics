@@ -1,6 +1,6 @@
 ---
 title: "Analyse I"
-description: "Licence 1. En préparation, sur le modèle d'Algèbre I."
+description: "Licence 1. Huit chapitres, 256 exercices corrigés, sur le modèle d'Algèbre I."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
@@ -12,7 +12,7 @@ année. Les **prolongements** sont les ajouts propres à ce manuel. Les
 **applications** relient chaque chapitre à l'économie, à la statistique
 ou à l'apprentissage automatique.
 
-## Chapitres en lecture
+## Lire le manuel
 
 | Chapitre | Contenu |
 |:--|:--|
@@ -23,9 +23,9 @@ ou à l'apprentissage automatique.
 | [V. Fonctions élémentaires](../../telechargements/Analyse-I.pdf#page=183) | 11 théorèmes et propositions, 21 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Développements limités](../../telechargements/Analyse-I.pdf#page=209) | 8 théorèmes et propositions, 30 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Intégrales](../../telechargements/Analyse-I.pdf#page=239) | 10 théorèmes et propositions, 35 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Équations différentielles](../../telechargements/Analyse-I.pdf#page=275) | 8 théorèmes et propositions, 15 exercices corrigés |
+| [VIII. Équations différentielles](../../telechargements/Analyse-I.pdf#page=275) | 8 théorèmes et propositions, 31 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger les chapitres I à VIII (PDF)](../../telechargements/Analyse-I.pdf){.action}
+[Télécharger le manuel (PDF, 311 pages)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 
@@ -34,7 +34,7 @@ ou à l'apprentissage automatique.
 :::
 ::::
 
-## Figures déjà disponibles
+## Figures à manipuler
 
 - [La limite d'une suite et le rôle de $\varepsilon$](../../figures/index.qmd#limite-dune-suite)
 - [Le cobweb, ou la stabilité d'un marché](../../figures/index.qmd#cobweb)
@@ -42,4 +42,8 @@ ou à l'apprentissage automatique.
 - [La dichotomie et le prix d'équilibre](../../figures/index.qmd#dichotomie)
 - [Un réseau de neurones calculé à la main](../../figures/index.qmd#réseau-de-neurones)
 - [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
+- [La méthode de Newton](../../figures/index.qmd#la-méthode-de-newton)
+- [Développements limités](../../figures/index.qmd#développements-limités)
 - [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)
+- [Quatre façons de mesurer une aire](../../figures/index.qmd#quatre-façons-de-mesurer-une-aire)
+- [Suivre une pente, pas à pas](../../figures/index.qmd#suivre-une-pente-pas-à-pas)
