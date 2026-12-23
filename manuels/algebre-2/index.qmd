@@ -13,9 +13,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | Cours complet, dont le lemme de Farkas et la dualité en programmation linéaire, et 14 exercices corrigés |
+| [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 35 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 45 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
