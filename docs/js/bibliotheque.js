@@ -144,6 +144,17 @@ const FIG={
    p.forEach((q,i)=>{const X=P.X(i-.3);P.g.fillStyle=K[i];P.g.fillRect(X,P.Y(q),P.X(i+.3)-X,P.Y(0)-P.Y(q));P.texte(nb(q,3),P.X(i),P.Y(q)-8,K[i],'center');P.texte(N[i],P.X(i),P.Y(0)+20,C.prune,'center');});
    o.dire(`Température ${nb(T,1)}. Voiture : ${nb(p[0],3)}. Bus : ${nb(p[1],3)}. Marche : ${nb(p[2],3)}. Rapport voiture/bus : ${nb(p[0]/p[1],3)}.`);});
   const t=el.querySelector('input[name=t]');jouer(o.q('button'),s=>{t.value=.1+4.9*s;maj();},7000);},
+ taylor(el){const fa=n=>{let r=1;for(let i=2;i<=n;i++)r*=i;return r;};
+  const S={e:{n:'eˣ',f:Math.exp,a:k=>1/fa(k)},s:{n:'sin x',f:Math.sin,a:k=>k%2?(k%4===1?1:-1)/fa(k):0},c:{n:'cos x',f:Math.cos,a:k=>k%2?0:(k%4?-1:1)/fa(k)},
+   l:{n:'ln(1 + x)',f:x=>x>-1?Math.log(1+x):NaN,a:k=>k?(k%2?1:-1)/k:0,b:-.985},g:{n:'1/(1 − x)',f:x=>1/(1-x),a:()=>1,h:.92}};
+  const o=cadre(el,`<label>Fonction <select name="s">${Object.entries(S).map(([k,s])=>`<option value="${k}">${s.n}</option>`).join('')}</select></label>`+curs('n','ordre',0,12,1,3)+curs('x','x',-6,6,.05,1)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Une fonction et son polynôme de Taylor en 0.');
+  const P=Plan(o.cv,-6.3,6.3,-3.4,4.6,.55),sel=o.q('select'),kk=el.querySelector('input[name=n]');
+  const maj=lancer(el,o,()=>{P.prep();const F=S[sel.value],n=o.v('n'),x=o.v('x'),p=t=>{let r=0;for(let k=n;k>=0;k--)r=r*t+F.a(k);return r;};
+   P.ligne(-9,0,9,0,C.axe);P.ligne(0,-9,0,9,C.axe);P.courbe(F.f,F.b??-6.3,F.h??6.3,C.prune);P.courbe(p,-6.3,6.3,C.or,2);
+   const y=F.f(x),q=p(x),ok=Number.isFinite(y)&&!(F.h&&x>=1);if(ok)P.point(x,y,C.prune,4.5);P.point(x,q,C.or,4.5);
+   o.dire(ok?`En x = ${nb(x,2)} : fonction ${nb(y,5)}, polynôme ${nb(q,5)}, écart ${nb(Math.abs(y-q),5)}.`:`En x = ${nb(x,2)}, la fonction n'est pas définie, ou l'on a dépassé le point où elle explose. Le polynôme, lui, vaut ${nb(q,3)}.`);});
+  jouer(o.q('button'),s=>{kk.value=Math.round(12*s);maj();},8000);},
  riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
   const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);

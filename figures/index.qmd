@@ -281,6 +281,42 @@ for k in range(4):
 ```
 :::
 
+## Développements limités
+
+**Question.** Jusqu'où peut-on remplacer une fonction par un polynôme ?
+
+Près de $0$, $f(x)=a_0+a_1x+\dots+a_nx^n+o(x^n)$. Le reste est négligeable **quand
+$x\to0$** ; loin de $0$, rien n'est promis.
+
+::: {.figure-vive data-figure="taylor"}
+:::
+
+**À la main**, pour $e^x$ à l'ordre $3$ en $x=1$ :
+$1+1+\frac12+\frac16\approx2{,}66667$, contre $e\approx2{,}71828$.
+
+**À essayer.** Avec $\ln(1+x)$, monter l'ordre améliore l'approximation en $x=0{,}5$, mais
+l'aggrave en $x=2$.
+
+::: {.panel-tabset}
+### R
+```r
+p <- function(x, n) sum((-1)^(1:n + 1) * x^(1:n) / (1:n))
+round(c(p(0.5, 3), p(0.5, 9), log(1.5)), 5)
+#> 0.41667 0.40553 0.40547
+round(c(p(2, 3), p(2, 9), log(3)), 5)
+#> 2.66667 37.57460 1.09861
+```
+### Python
+```python
+from math import log
+p = lambda x, n: sum((-1) ** (k + 1) * x**k / k for k in range(1, n + 1))
+print(round(p(0.5, 9), 5), round(log(1.5), 5))
+#> 0.40553 0.40547
+print(round(p(2, 9), 5), round(log(3), 5))
+#> 37.5746 1.09861
+```
+:::
+
 ## Softmax et température
 
 **Question.** Comment transformer des scores en probabilités, pour prévoir un choix

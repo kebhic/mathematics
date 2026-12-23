@@ -149,8 +149,22 @@ pages:
     - titre: Banque d'exercices et de sujets
       page: 201
   - num: VI
-    page: 0
-    sections: []
+    page: 207
+    sections:
+    - titre: Comparer deux fonctions
+      page: 208
+    - titre: Développer
+      page: 209
+    - titre: Calculer des développements
+      page: 211
+    - titre: Étudier une fonction
+      page: 213
+    - titre: 'Approcher : économie et statistique'
+      page: 215
+    - titre: Tableau récapitulatif des méthodes
+      page: 218
+    - titre: Exercices corrigés
+      page: 218
   - num: VII
     page: 0
     sections: []
