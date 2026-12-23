@@ -123,6 +123,10 @@ pages:
       page: 157
     - titre: Exercices corrigés
       page: 157
+    - titre: Exercices complémentaires
+      page: 167
+    - titre: Banque d'exercices et de sujets
+      page: 174
   - num: V
     page: 0
     sections: []
