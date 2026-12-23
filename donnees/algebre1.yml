@@ -1,0 +1,700 @@
+{
+ "algebre1": {
+  "domaines": [
+   "Blockchain et cryptographie",
+   "Analyse entrées-sorties",
+   "Apprentissage automatique et profond",
+   "Économétrie",
+   "Statistique et analyse des données",
+   "Finance",
+   "Microéconomie",
+   "Macroéconomie",
+   "Économie générale",
+   "Informatique et calcul"
+  ],
+  "chapitres": [
+   {
+    "num": "I",
+    "titre": "Notions préliminaires",
+    "sections": [
+     "Éléments de logique",
+     "Ensembles",
+     "Applications",
+     "Relations binaires",
+     "Entiers naturels, ensembles finis, dénombrement",
+     "Lois de composition interne",
+     "Groupes",
+     "Anneaux",
+     "Corps"
+    ],
+    "definitions": 39,
+    "theoremes": 39,
+    "exemples": 40,
+    "exercices": 43,
+    "applications": [
+     {
+      "titre": "Le perceptron",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Les systèmes à règles",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Variables muettes et interaction",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Demande et demande inverse",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "Liens intersectoriels",
+      "domaine": "Analyse entrées-sorties"
+     },
+     {
+      "titre": "Classes d'indifférence",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "Optimum de Pareto",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "L'inégalité de Boole et les tests multiples",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Empiler les données",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Compter les modèles",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Croissance composée",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Saisonnalité",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Du déterminant aux tests de permutation",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le multiplicateur de Leontief",
+      "domaine": "Analyse entrées-sorties"
+     },
+     {
+      "titre": "Cryptographie et blockchain",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "Clés de contrôle et codes correcteurs",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "La fonction softmax",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Vitesses relativistes et transformation de Fisher",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le tau de Kendall",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "L'échange de clés de Diffie et Hellman",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "Les comptes bancaires internationaux",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "La preuve de Merkle",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "L'élagage",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Expliquer une prévision",
+      "domaine": "Apprentissage automatique et profond"
+     }
+    ]
+   },
+   {
+    "num": "II",
+    "titre": "Espaces vectoriels",
+    "sections": [
+     "Espaces vectoriels",
+     "Sous-espaces vectoriels",
+     "Sous-espace engendré",
+     "Familles libres, génératrices, bases",
+     "Dimension finie",
+     "Somme de sous-espaces, sommes directes",
+     "Rang d'une famille de vecteurs",
+     "Suites récurrentes linéaires d'ordre 2"
+    ],
+    "definitions": 11,
+    "theoremes": 24,
+    "exemples": 28,
+    "exercices": 45,
+    "applications": [
+     {
+      "titre": "Taux de croissance et logarithmes",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Une contrainte linéaire sur les coefficients",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "L'analyse des activités",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "Répliquer, ajuster",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Tendances et matrice des régresseurs",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La saisonnalité par les fonctions trigonométriques",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Deux spécifications équivalentes",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La loi de Walras et les degrés de liberté",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Compter les paramètres",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Codes correcteurs d'erreurs",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Centrer les données",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Formes quadratiques",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Ce que les données ne fixent pas",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Cycles et processus AR(2)",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Différencier une tendance",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La cible de Ledoit et Wolf",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Hypothèses linéaires",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La représentation en moyenne mobile infinie",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La théorie de l'arbitrage",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Désaisonnaliser, c'est projeter",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Blockchain et réseaux",
+      "domaine": "Blockchain et cryptographie"
+     }
+    ]
+   },
+   {
+    "num": "III",
+    "titre": "Nombres complexes",
+    "sections": [
+     "Le corps des nombres complexes",
+     "Conjugué et module",
+     "Le plan complexe",
+     "Forme trigonométrique et notation exponentielle",
+     "Formules de Moivre et d'Euler",
+     "Racines n-ièmes",
+     "Racines carrées et équation du second degré",
+     "Nombres complexes et géométrie",
+     "Prolongement : matrices à coefficients complexes"
+    ],
+    "definitions": 6,
+    "theoremes": 19,
+    "exemples": 22,
+    "exercices": 30,
+    "applications": [
+     {
+      "titre": "Les corps finis en cryptographie",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "Distances entre observations",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Encoder une variable cyclique",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "L'aplatissement d'une sinusoïde",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "La saisonnalité somme à zéro",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Cycles en temps continu",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Les fréquences saisonnières",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Racines d'un système dynamique",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "L'augmentation de données",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "La matrice spectrale",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Cartes, images satellites et vision par ordinateur",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "La menace quantique",
+      "domaine": "Blockchain et cryptographie"
+     }
+    ]
+   },
+   {
+    "num": "IV",
+    "titre": "Polynômes et fractions rationnelles",
+    "sections": [
+     "L'anneau des polynômes",
+     "Division des polynômes",
+     "Dérivation et racines",
+     "Factorisation dans ℂ[X] et dans ℝ[X]",
+     "Fractions rationnelles"
+    ],
+    "definitions": 9,
+    "theoremes": 28,
+    "exemples": 23,
+    "exercices": 37,
+    "applications": [
+     {
+      "titre": "L'arithmétique des machines",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Puissances d'une matrice",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Réseaux et blockchain",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "L'inverse modulaire",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "L'approximation locale",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "L'ordre d'intégration",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Compléter et prévoir",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le degré d'une tendance",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Trace et déterminant",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le filtre de Butterworth",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Tester la stationnarité",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Combien d'équilibres ?",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "La somme de deux durées exponentielles",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Constante de normalisation",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le corps de l'AES",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "Les codes de Reed-Solomon",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Les engagements polynomiaux",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "La méthode d'Almon",
+      "domaine": "Économétrie"
+     }
+    ]
+   },
+   {
+    "num": "V",
+    "titre": "Applications linéaires",
+    "sections": [
+     "Applications linéaires : définitions et premiers exemples",
+     "Opérations sur les applications linéaires",
+     "Applications linéaires en dimension finie",
+     "Rang et théorème du rang",
+     "Projecteurs, symétries et sous-espaces stables"
+    ],
+    "definitions": 10,
+    "theoremes": 25,
+    "exemples": 22,
+    "exercices": 42,
+    "applications": [
+     {
+      "titre": "L'espérance est linéaire, la variance non",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Portefeuilles d'arbitrage",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Pourquoi des non-linéarités ?",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Calibrer sur des scénarios",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Prix des actifs de base",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Identification et multicolinéarité",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La différenciation",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Vectoriser une matrice",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La régression et les quatre sous-espaces",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Séparer deux composantes",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La droite de budget",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "Séparer deux régimes",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Mémoire courte et mémoire longue",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Centrer, c'est projeter",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Pourquoi projeter en biais ?",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Les effets fixes à deux dimensions",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Corriger un inverse au lieu de tout refaire",
+      "domaine": "Informatique et calcul"
+     }
+    ]
+   },
+   {
+    "num": "VI",
+    "titre": "Matrices et déterminants",
+    "sections": [
+     "Matrice d'une application linéaire",
+     "Matrices carrées et matrices inversibles",
+     "Changement de base",
+     "Rang d'une matrice",
+     "Déterminants"
+    ],
+    "definitions": 9,
+    "theoremes": 22,
+    "exemples": 18,
+    "exercices": 50,
+    "applications": [
+     {
+      "titre": "La matrice XᵀX",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Sommes de produits extérieurs",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Stocker une matrice creuse",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "Effets directs et indirects",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Statique comparative",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "La rétroaction entre régions",
+      "domaine": "Analyse entrées-sorties"
+     },
+     {
+      "titre": "Les coordonnées factorielles",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Changer d'unités sans changer le modèle",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Le modèle à un facteur",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Le coût du calcul",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Multiplicateurs et cofacteurs",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Multicolinéarité",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Identifier les chocs",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "La rétropropagation",
+      "domaine": "Apprentissage automatique et profond"
+     }
+    ]
+   },
+   {
+    "num": "VII",
+    "titre": "Systèmes d'équations linéaires",
+    "sections": [
+     "Généralités",
+     "Systèmes de Cramer",
+     "Le pivot de Gauss",
+     "Compatibilité : le théorème de Rouché-Fontené",
+     "Systèmes sur un corps quelconque"
+    ],
+    "definitions": 5,
+    "theoremes": 17,
+    "exemples": 18,
+    "exercices": 37,
+    "applications": [
+     {
+      "titre": "Marchés complets",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Multiplicateurs",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Interaction stratégique",
+      "domaine": "Microéconomie"
+     },
+     {
+      "titre": "Le pivot partiel",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Le modèle de Leontief",
+      "domaine": "Analyse entrées-sorties"
+     },
+     {
+      "titre": "Le multiplicateur a une durée",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Positions de deux droites par deux rangs",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Absence d'arbitrage",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "La loi de Walras",
+      "domaine": "Macroéconomie"
+     },
+     {
+      "titre": "Codes détecteurs d'erreurs",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Le risque systémique",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Le minage serait un système linéaire",
+      "domaine": "Blockchain et cryptographie"
+     },
+     {
+      "titre": "Pourquoi normaliser",
+      "domaine": "Apprentissage automatique et profond"
+     }
+    ]
+   },
+   {
+    "num": "VIII",
+    "titre": "Valeurs propres et diagonalisation",
+    "sections": [
+     "Valeurs propres et vecteurs propres",
+     "Le polynôme caractéristique",
+     "Diagonalisation",
+     "Applications : puissances, récurrences, systèmes différentiels"
+    ],
+    "definitions": 6,
+    "theoremes": 21,
+    "exemples": 22,
+    "exercices": 45,
+    "applications": [
+     {
+      "titre": "Parts de marché à long terme",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Stationnarité",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Le spectre d'une matrice de transition",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "La corrélation équicorrélée",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "La racine double",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "La matrice chapeau",
+      "domaine": "Économétrie"
+     },
+     {
+      "titre": "Modes propres",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Vitesse d'ajustement",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Stabilité d'un équilibre",
+      "domaine": "Économie générale"
+     },
+     {
+      "titre": "Polynômes de matrices",
+      "domaine": "Informatique et calcul"
+     },
+     {
+      "titre": "Le facteur de marché",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Simuler des rendements corrélés",
+      "domaine": "Finance"
+     },
+     {
+      "titre": "Combien de nombres faut-il garder ?",
+      "domaine": "Apprentissage automatique et profond"
+     },
+     {
+      "titre": "L'analyse factorielle des correspondances",
+      "domaine": "Statistique et analyse des données"
+     },
+     {
+      "titre": "Comparer deux ACP",
+      "domaine": "Statistique et analyse des données"
+     }
+    ]
+   }
+  ]
+ }
+}

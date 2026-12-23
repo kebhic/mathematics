@@ -1,0 +1,57 @@
+# Catalogue de la bibliothèque. Une ligne modifiée ici met à jour tout le site.
+# etat : disponible (achevé) | preparation | prevu
+collections:
+  - id: algebre
+    nom: Algèbre
+    volumes:
+      - {titre: "Algèbre I", niveau: L1, etat: disponible, pages: 942, lien: manuels/algebre-1/index.html, sujet: "Ensembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisation"}
+      - {titre: "Algèbre II", niveau: L2, etat: prevu, sujet: "Dualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulières"}
+      - {titre: "Algèbre III", niveau: L3, etat: prevu, sujet: "Groupes, anneaux, corps, modules, introduction à la théorie de Galois"}
+  - id: analyse
+    nom: Analyse
+    volumes:
+      - {titre: "Analyse I", niveau: L1, etat: preparation, lien: manuels/analyse-1/index.html, sujet: "Nombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentielles"}
+      - {titre: "Analyse II", niveau: L2, etat: prevu, sujet: "Séries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variables"}
+      - {titre: "Analyse III", niveau: L3, etat: prevu, sujet: "Calcul différentiel, intégrales multiples, systèmes différentiels, fonctions d'une variable complexe"}
+  - id: geometrie
+    nom: Géométrie
+    volumes:
+      - {titre: "Géométrie I", niveau: L2, etat: prevu, sujet: "Géométrie affine, euclidienne et projective, coniques, convexité"}
+      - {titre: "Géométrie II", niveau: L3, etat: prevu, sujet: "Courbes et surfaces, courbure, première et seconde forme fondamentale"}
+      - {titre: "Géométrie III", niveau: M1, etat: prevu, sujet: "Variétés, géométrie riemannienne, géométrie de l'information"}
+  - id: topologie
+    nom: Topologie
+    volumes:
+      - {titre: "Topologie I", niveau: L3, etat: prevu, sujet: "Espaces métriques, compacité, complétude, points fixes"}
+      - {titre: "Topologie II", niveau: M1, etat: prevu, sujet: "Topologie générale, connexité, espaces de fonctions"}
+      - {titre: "Topologie III", niveau: M2, etat: prevu, sujet: "Homotopie, homologie, topologie des données"}
+  - id: combinatoire
+    nom: Combinatoire
+    volumes:
+      - {titre: "Combinatoire I", niveau: L2, etat: prevu, sujet: "Dénombrement, séries génératrices, récurrences"}
+      - {titre: "Combinatoire II", niveau: L3, etat: prevu, sujet: "Graphes, flots, couplages, réseaux"}
+  - id: probabilites
+    nom: Probabilités
+    volumes:
+      - {titre: "Probabilités I", niveau: L2, etat: prevu, sujet: "Espaces finis et dénombrables, variables aléatoires, lois usuelles"}
+      - {titre: "Probabilités II", niveau: M1, etat: prevu, sujet: "Probabilités et mesure, convergences, théorèmes limites, martingales"}
+      - {titre: "Probabilités III", niveau: M2, etat: prevu, sujet: "Processus stochastiques, mouvement brownien, calcul d'Itô"}
+  - id: statistique
+    nom: Statistique
+    volumes:
+      - {titre: "Statistique I", niveau: L2, etat: prevu, sujet: "Statistique descriptive, estimation, tests usuels"}
+      - {titre: "Statistique II", niveau: M1, etat: prevu, sujet: "Statistique mathématique, exhaustivité, vraisemblance, théorie des tests"}
+      - {titre: "Statistique III", niveau: M2, etat: prevu, sujet: "Théorie asymptotique, méthodes non paramétriques, grande dimension"}
+  - id: approfondissements
+    nom: Approfondissements
+    volumes:
+      - {titre: "Mesure", niveau: M1, etat: prevu, sujet: "Mesure et intégrale de Lebesgue, espaces de fonctions intégrables"}
+      - {titre: "Fonctionnelle", niveau: M1, etat: prevu, sujet: "Espaces de Banach et de Hilbert, opérateurs, dualité"}
+      - {titre: "Optimisation", niveau: M1, etat: prevu, sujet: "Convexité, conditions KKT, dualité, programmation dynamique"}
+      - {titre: "Numérique", niveau: L3, etat: prevu, sujet: "Analyse numérique : erreurs, systèmes, quadrature, équations différentielles"}
+  - id: recherche
+    nom: Recherche
+    volumes:
+      - {titre: "Matrices aléatoires", niveau: Doctorat, etat: prevu, sujet: "Spectres limites, covariances en grande dimension"}
+      - {titre: "Transport optimal", niveau: Doctorat, etat: prevu, sujet: "Problème de Monge-Kantorovitch, distances de Wasserstein, appariement en économie"}
+      - {titre: "Preuves formelles", niveau: Post-doctorat, etat: prevu, sujet: "Mathématiques vérifiées par ordinateur avec Lean"}

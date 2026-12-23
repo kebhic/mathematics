@@ -1,0 +1,28 @@
+---
+title: "Algèbre I"
+description: "Cours complets, exercices corrigés et applications. Licence 1, 942 pages."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume couvre les huit chapitres d'un premier cours d'algèbre, des
+notions préliminaires à la diagonalisation. Chaque chapitre suit le même
+ordre : repères historiques, théorie démontrée, calcul à la main, puis
+vérification en R et en Python.
+
+## Chapitres
+
+::: {.auto-chapitres}
+:::
+
+## Ce qui accompagne le manuel
+
+| Ressource | État |
+|:--|:--|
+| Manuel en PDF | Achevé, mise en ligne à venir |
+| Présentations Beamer, claires et sombres | À produire |
+| Figures animées | [Valeurs propres](../../figures/index.qmd#valeurs-propres) |
+| Codes R et Python par chapitre | À extraire du manuel |
+
+: {.suivi}

@@ -1,0 +1,38 @@
+---
+title: "Le projet"
+description: "Ce que cette bibliothèque veut être, et comment elle avance."
+css: [../polices/polices.css, ../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../js/bibliotheque.js"></script>'
+---
+
+## Le but
+
+Construire une bibliothèque de mathématiques, de la première année de licence
+à la recherche. Chaque volume est une référence en lui-même. Les cours
+d'économie, d'économétrie et d'apprentissage automatique pourront ensuite y
+renvoyer au lieu de refaire les démonstrations.
+
+## Le modèle d'un volume
+
+Tous les volumes suivent Algèbre I.
+
+1. Les énoncés sont démontrés, les exemples calculés à la main.
+2. R et Python viennent après, pour vérifier.
+3. Les applications éclairent la théorie sans la remplacer.
+4. Les faits historiques et les références sont contrôlés à la source.
+5. Un contenu validé n'est ni supprimé ni réécrit sans décision.
+
+## Les étapes d'un volume
+
+| Étape | Ce qui paraît |
+|:--|:--|
+| Programme | La page du volume, avec le plan des chapitres |
+| Rédaction | Les chapitres, un par un |
+| Relecture | Les corrections, avec leur journal |
+| Compagnons | Présentations, figures animées, codes et exercices |
+
+## Journal
+
+**Décembre 2026.** Algèbre I est achevé (942 pages). Architecture de la
+bibliothèque. Programme d'Analyse I.

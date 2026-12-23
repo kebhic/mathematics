@@ -1,0 +1,12 @@
+---
+title: "Parcours"
+description: "Les volumes rangés par année, de la L1 au post-doctorat."
+css: [polices/polices.css, theme/mathematiques.css]
+include-after-body:
+  text: '<script src="js/bibliotheque.js"></script>'
+toc: false
+page-layout: full
+---
+
+::: {.auto-parcours}
+:::

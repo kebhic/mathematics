@@ -1,0 +1,42 @@
+---
+title: "Mathématiques"
+pagetitle: "Mathématiques, une bibliothèque de manuels"
+page-layout: custom
+toc: false
+body-classes: accueil
+css: [polices/polices.css, theme/mathematiques.css]
+include-after-body:
+  text: '<script src="js/bibliotheque.js"></script>'
+---
+
+```{=html}
+<div class="mur"><div class="dedans">
+<div class="axe"><div><h1>La bibliothèque des mathématiques</h1></div><div><p>Des manuels complets, de la première année de licence à la recherche. Les démonstrations d’abord, puis le calcul à la main, puis R et Python pour vérifier.</p></div></div>
+```
+
+::: {.auto-rayonnage}
+:::
+
+```{=html}
+</div></div>
+<section class="bloc"><div class="dedans deux">
+<div><h2>Une figure à manipuler</h2>
+<p>Tirez sur le vecteur violet. Son image par la matrice est en vert. Elle change presque toujours de direction, sauf sur les droites en or : ce sont les directions propres.</p>
+<p>Modifiez les quatre coefficients et cherchez une matrice qui n’en a aucune.</p>
+<p><a href="figures/index.html">Voir les autres figures</a></p></div>
+<div class="figure-vive" data-figure="propre"></div>
+</div></section>
+<section class="bloc lilas"><div class="dedans deux">
+<a href="manuels/algebre-1/index.html"><img class="couverture" src="images/couverture-algebre-1.png" alt="Couverture du manuel Algèbre I"></a>
+<div><h2>Algèbre I, le premier volume</h2>
+<p>Il donne la mesure des volumes à venir : chaque énoncé est démontré, chaque exemple est calculé à la main, et chaque notion est reliée à l’économie, à la statistique ou à l’apprentissage automatique.</p>
+<ul class="gros-compte"><li>Chapitres <b>8</b></li><li>Définitions <b>95</b></li><li>Théorèmes et propositions <b>195</b></li><li>Exemples <b>193</b></li><li>Exercices numérotés <b>329</b></li><li>Applications <b>134</b></li></ul>
+<a class="action" href="manuels/algebre-1/index.html">Voir le manuel</a></div>
+</div></section>
+<section class="bloc"><div class="dedans deux">
+<div><h2>Des mathématiques qui servent</h2></div>
+<div><p>La théorie garde toute son abstraction. Mais une classe d’équivalence est aussi une courbe d’indifférence, un inverse de matrice donne le multiplicateur de Leontief, et une valeur propre décide de la stationnarité d’une série.</p>
+<p>Le registre des applications dit où trouver chacune, par domaine et par chapitre.</p>
+<a class="action" href="applications.html">Consulter les applications</a></div>
+</div></section>
+```

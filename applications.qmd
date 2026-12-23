@@ -1,0 +1,14 @@
+---
+title: "Applications"
+description: "Où les mathématiques des manuels servent en économie, en économétrie, en finance et en apprentissage automatique."
+css: [polices/polices.css, theme/mathematiques.css]
+include-after-body:
+  text: '<script src="js/bibliotheque.js"></script>'
+toc: false
+page-layout: full
+---
+
+Chaque nombre compte les applications rédigées dans les manuels parus. Pour l'instant, elles viennent toutes d'Algèbre I.
+
+::: {.auto-matrice}
+:::

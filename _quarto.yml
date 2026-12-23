@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  render: ["*.qmd", "manuels/**/*.qmd", "figures/*.qmd", "projet/*.qmd"]
+  resources: ["polices/*", "images/*", "js/*", "theme/*.css", ".nojekyll"]
+metadata-files: [donnees/catalogue.yml, donnees/algebre1.yml, donnees/analyse1.yml]
+website:
+  title: "Mathématiques"
+  description: "Une bibliothèque de manuels de mathématiques, de la première année à la recherche, avec leurs applications en économie."
+  site-url: https://kebhic.github.io/mathematics/
+  search: {location: navbar, type: overlay}
+  navbar:
+    left:
+      - {text: "Manuels", href: manuels/index.qmd}
+      - {text: "Parcours", href: parcours.qmd}
+      - {text: "Applications", href: applications.qmd}
+      - {text: "Figures", href: figures/index.qmd}
+      - {text: "Le projet", href: projet/index.qmd}
+  page-footer:
+    left: "Hicham Kebieche, Université Abderrahmane Mira de Béjaïa"
+    right: '<a href="https://github.com/kebhic/mathematics">Sources du site</a>'
+lang: fr
+filters: [filtres/bibliotheque.lua]
+format:
+  html:
+    theme: [cosmo, theme/mathematiques.scss]
+    html-math-method: mathml
+    toc: true
+    toc-title: "Sur cette page"
+    code-copy: true
+    highlight-style: github
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#2A1245">
+execute: {eval: false}

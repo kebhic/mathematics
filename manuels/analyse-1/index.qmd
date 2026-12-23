@@ -1,0 +1,26 @@
+---
+title: "Analyse I"
+description: "Licence 1. En préparation, sur le modèle d'Algèbre I."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Le programme suit huit chapitres, des nombres réels aux équations
+différentielles. Le **socle** est le programme classique de première
+année. Les **prolongements** sont les ajouts propres à ce manuel. Les
+**applications** relient chaque chapitre à l'économie, à la statistique
+ou à l'apprentissage automatique.
+
+## Programme
+
+:::: {.c-analyse}
+::: {.auto-programme}
+:::
+::::
+
+## Figures déjà disponibles
+
+- [La limite d'une suite et le rôle de $\varepsilon$](../../figures/index.qmd#limite-dune-suite)
+- [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
+- [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)

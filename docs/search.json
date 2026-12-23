@@ -1,0 +1,135 @@
+[
+  {
+    "objectID": "projet/index.html",
+    "href": "projet/index.html",
+    "title": "Le projet",
+    "section": "",
+    "text": "Construire une bibliothèque de mathématiques, de la première année de licence à la recherche. Chaque volume est une référence en lui-même. Les cours d’économie, d’économétrie et d’apprentissage automatique pourront ensuite y renvoyer au lieu de refaire les démonstrations."
+  },
+  {
+    "objectID": "projet/index.html#le-but",
+    "href": "projet/index.html#le-but",
+    "title": "Le projet",
+    "section": "",
+    "text": "Construire une bibliothèque de mathématiques, de la première année de licence à la recherche. Chaque volume est une référence en lui-même. Les cours d’économie, d’économétrie et d’apprentissage automatique pourront ensuite y renvoyer au lieu de refaire les démonstrations."
+  },
+  {
+    "objectID": "projet/index.html#le-modèle-dun-volume",
+    "href": "projet/index.html#le-modèle-dun-volume",
+    "title": "Le projet",
+    "section": "Le modèle d’un volume",
+    "text": "Le modèle d’un volume\nTous les volumes suivent Algèbre I.\n\nLes énoncés sont démontrés, les exemples calculés à la main.\nR et Python viennent après, pour vérifier.\nLes applications éclairent la théorie sans la remplacer.\nLes faits historiques et les références sont contrôlés à la source.\nUn contenu validé n’est ni supprimé ni réécrit sans décision."
+  },
+  {
+    "objectID": "projet/index.html#les-étapes-dun-volume",
+    "href": "projet/index.html#les-étapes-dun-volume",
+    "title": "Le projet",
+    "section": "Les étapes d’un volume",
+    "text": "Les étapes d’un volume\n\n\n\nÉtape\nCe qui paraît\n\n\n\n\nProgramme\nLa page du volume, avec le plan des chapitres\n\n\nRédaction\nLes chapitres, un par un\n\n\nRelecture\nLes corrections, avec leur journal\n\n\nCompagnons\nPrésentations, figures animées, codes et exercices"
+  },
+  {
+    "objectID": "projet/index.html#journal",
+    "href": "projet/index.html#journal",
+    "title": "Le projet",
+    "section": "Journal",
+    "text": "Journal\nDécembre 2026. Algèbre I est achevé (942 pages). Architecture de la bibliothèque. Programme d’Analyse I."
+  },
+  {
+    "objectID": "manuels/index.html",
+    "href": "manuels/index.html",
+    "title": "Manuels",
+    "section": "",
+    "text": "TousAchevésEn préparationPrévus\nAlgèbreAlgèbre IEnsembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisationL1AchevéAlgèbre IIDualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulièresL2PrévuAlgèbre IIIGroupes, anneaux, corps, modules, introduction à la théorie de GaloisL3PrévuAnalyseAnalyse INombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentiellesL1En préparationAnalyse IISéries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variablesL2PrévuAnalyse IIICalcul différentiel, intégrales multiples, systèmes différentiels, fonctions d’une variable complexeL3PrévuGéométrieGéométrie IGéométrie affine, euclidienne et projective, coniques, convexitéL2PrévuGéométrie IICourbes et surfaces, courbure, première et seconde forme fondamentaleL3PrévuGéométrie IIIVariétés, géométrie riemannienne, géométrie de l’informationM1PrévuTopologieTopologie IEspaces métriques, compacité, complétude, points fixesL3PrévuTopologie IITopologie générale, connexité, espaces de fonctionsM1PrévuTopologie IIIHomotopie, homologie, topologie des donnéesM2PrévuCombinatoireCombinatoire IDénombrement, séries génératrices, récurrencesL2PrévuCombinatoire IIGraphes, flots, couplages, réseauxL3PrévuProbabilitésProbabilités IEspaces finis et dénombrables, variables aléatoires, lois usuellesL2PrévuProbabilités IIProbabilités et mesure, convergences, théorèmes limites, martingalesM1PrévuProbabilités IIIProcessus stochastiques, mouvement brownien, calcul d’ItôM2PrévuStatistiqueStatistique IStatistique descriptive, estimation, tests usuelsL2PrévuStatistique IIStatistique mathématique, exhaustivité, vraisemblance, théorie des testsM1PrévuStatistique IIIThéorie asymptotique, méthodes non paramétriques, grande dimensionM2PrévuApprofondissementsMesureMesure et intégrale de Lebesgue, espaces de fonctions intégrablesM1PrévuFonctionnelleEspaces de Banach et de Hilbert, opérateurs, dualitéM1PrévuOptimisationConvexité, conditions KKT, dualité, programmation dynamiqueM1PrévuNumériqueAnalyse numérique : erreurs, systèmes, quadrature, équations différentiellesL3PrévuRechercheMatrices aléatoiresSpectres limites, covariances en grande dimensionDoctoratPrévuTransport optimalProblème de Monge-Kantorovitch, distances de Wasserstein, appariement en économieDoctoratPrévuPreuves formellesMathématiques vérifiées par ordinateur avec LeanPost-doctoratPrévu"
+  },
+  {
+    "objectID": "manuels/algebre-1/index.html",
+    "href": "manuels/algebre-1/index.html",
+    "title": "Algèbre I",
+    "section": "",
+    "text": "Ce volume couvre les huit chapitres d’un premier cours d’algèbre, des notions préliminaires à la diagonalisation. Chaque chapitre suit le même ordre : repères historiques, théorie démontrée, calcul à la main, puis vérification en R et en Python."
+  },
+  {
+    "objectID": "manuels/algebre-1/index.html#chapitres",
+    "href": "manuels/algebre-1/index.html#chapitres",
+    "title": "Algèbre I",
+    "section": "Chapitres",
+    "text": "Chapitres\nINotions préliminaires39 définitions, 39 théorèmes et propositions, 40 exemples, 43 exercices numérotés, 24 applicationsSectionsÉléments de logiqueEnsemblesApplicationsRelations binairesEntiers naturels, ensembles finis, dénombrementLois de composition interneGroupesAnneauxCorpsIIEspaces vectoriels11 définitions, 24 théorèmes et propositions, 28 exemples, 45 exercices numérotés, 21 applicationsSectionsEspaces vectorielsSous-espaces vectorielsSous-espace engendréFamilles libres, génératrices, basesDimension finieSomme de sous-espaces, sommes directesRang d’une famille de vecteursSuites récurrentes linéaires d’ordre 2IIINombres complexes6 définitions, 19 théorèmes et propositions, 22 exemples, 30 exercices numérotés, 12 applicationsSectionsLe corps des nombres complexesConjugué et moduleLe plan complexeForme trigonométrique et notation exponentielleFormules de Moivre et d’EulerRacines n-ièmesRacines carrées et équation du second degréNombres complexes et géométrieProlongement : matrices à coefficients complexesIVPolynômes et fractions rationnelles9 définitions, 28 théorèmes et propositions, 23 exemples, 37 exercices numérotés, 18 applicationsSectionsL’anneau des polynômesDivision des polynômesDérivation et racinesFactorisation dans ℂ[X] et dans ℝ[X]Fractions rationnellesVApplications linéaires10 définitions, 25 théorèmes et propositions, 22 exemples, 42 exercices numérotés, 17 applicationsSectionsApplications linéaires : définitions et premiers exemplesOpérations sur les applications linéairesApplications linéaires en dimension finieRang et théorème du rangProjecteurs, symétries et sous-espaces stablesVIMatrices et déterminants9 définitions, 22 théorèmes et propositions, 18 exemples, 50 exercices numérotés, 14 applicationsSectionsMatrice d’une application linéaireMatrices carrées et matrices inversiblesChangement de baseRang d’une matriceDéterminantsVIISystèmes d’équations linéaires5 définitions, 17 théorèmes et propositions, 18 exemples, 37 exercices numérotés, 13 applicationsSectionsGénéralitésSystèmes de CramerLe pivot de GaussCompatibilité : le théorème de Rouché-FontenéSystèmes sur un corps quelconqueVIIIValeurs propres et diagonalisation6 définitions, 21 théorèmes et propositions, 22 exemples, 45 exercices numérotés, 15 applicationsSectionsValeurs propres et vecteurs propresLe polynôme caractéristiqueDiagonalisationApplications : puissances, récurrences, systèmes différentiels"
+  },
+  {
+    "objectID": "manuels/algebre-1/index.html#ce-qui-accompagne-le-manuel",
+    "href": "manuels/algebre-1/index.html#ce-qui-accompagne-le-manuel",
+    "title": "Algèbre I",
+    "section": "Ce qui accompagne le manuel",
+    "text": "Ce qui accompagne le manuel\n\n\n\nRessource\nÉtat\n\n\n\n\nManuel en PDF\nAchevé, mise en ligne à venir\n\n\nPrésentations Beamer, claires et sombres\nÀ produire\n\n\nFigures animées\nValeurs propres\n\n\nCodes R et Python par chapitre\nÀ extraire du manuel"
+  },
+  {
+    "objectID": "figures/index.html",
+    "href": "figures/index.html",
+    "title": "Figures",
+    "section": "",
+    "text": "Question. Quelles directions du plan une matrice laisse-t-elle fixes ?\nOn cherche u≠0u\\neq0 et λ\\lambda tels que Au=λuAu=\\lambda u. Pour A=(abcd)A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}, λ\\lambda est racine de λ2−(a+d)λ+(ad−bc)=0.\\lambda^2-(a+d)\\lambda+(ad-bc)=0.\n\n\n\nÀ la main, avec A=(2112)A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix} : la trace vaut 44, le déterminant 33, donc λ2−4λ+3=(λ−1)(λ−3)\\lambda^2-4\\lambda+3=(\\lambda-1)(\\lambda-3). Pour λ=3\\lambda=3, u=(1,1)u=(1,1) ; pour λ=1\\lambda=1, u=(1,−1)u=(1,-1).\n\nRPython\n\n\nA &lt;- matrix(c(2, 1, 1, 2), 2, byrow = TRUE)\neigen(A)$values\n#&gt; [1] 3 1\n\n\nimport numpy as np\nprint(np.linalg.eigvalsh([[2, 1], [1, 2]]))\n#&gt; [1. 3.]"
+  },
+  {
+    "objectID": "figures/index.html#valeurs-propres",
+    "href": "figures/index.html#valeurs-propres",
+    "title": "Figures",
+    "section": "",
+    "text": "Question. Quelles directions du plan une matrice laisse-t-elle fixes ?\nOn cherche u≠0u\\neq0 et λ\\lambda tels que Au=λuAu=\\lambda u. Pour A=(abcd)A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}, λ\\lambda est racine de λ2−(a+d)λ+(ad−bc)=0.\\lambda^2-(a+d)\\lambda+(ad-bc)=0.\n\n\n\nÀ la main, avec A=(2112)A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix} : la trace vaut 44, le déterminant 33, donc λ2−4λ+3=(λ−1)(λ−3)\\lambda^2-4\\lambda+3=(\\lambda-1)(\\lambda-3). Pour λ=3\\lambda=3, u=(1,1)u=(1,1) ; pour λ=1\\lambda=1, u=(1,−1)u=(1,-1).\n\nRPython\n\n\nA &lt;- matrix(c(2, 1, 1, 2), 2, byrow = TRUE)\neigen(A)$values\n#&gt; [1] 3 1\n\n\nimport numpy as np\nprint(np.linalg.eigvalsh([[2, 1], [1, 2]]))\n#&gt; [1. 3.]"
+  },
+  {
+    "objectID": "figures/index.html#limite-dune-suite",
+    "href": "figures/index.html#limite-dune-suite",
+    "title": "Figures",
+    "section": "Limite d’une suite",
+    "text": "Limite d’une suite\nQuestion. Que veut dire « unu_n tend vers ℓ\\ell » ?\n∀ε&gt;0,∃N∈ℕ,∀n≥N,|un−ℓ|&lt;ε.\\forall\\varepsilon&gt;0,\\ \\exists N\\in\\mathbb N,\\ \\forall n\\ge N,\\quad |u_n-\\ell|&lt;\\varepsilon.\nChoisissez ε\\varepsilon : la figure donne le plus petit rang NN.\n\n\n\nÀ la main, pour un=(−1)n/nu_n=(-1)^n/n et ℓ=0\\ell=0 : |un|=1/n&lt;ε|u_n|=1/n&lt;\\varepsilon équivaut à n&gt;1/εn&gt;1/\\varepsilon. Avec ε=0,2\\varepsilon=0{,}2, le plus petit rang est N=6N=6.\n\nRPython\n\n\nn &lt;- 1:1000; eps &lt;- 0.2\nmax(which(abs((-1)^n / n) &gt;= eps)) + 1\n#&gt; [1] 6\n\n\neps = 0.2\nprint(max(n for n in range(1, 1001) if 1 / n &gt;= eps) + 1)\n#&gt; 6"
+  },
+  {
+    "objectID": "figures/index.html#sécante-et-tangente",
+    "href": "figures/index.html#sécante-et-tangente",
+    "title": "Figures",
+    "section": "Sécante et tangente",
+    "text": "Sécante et tangente\nQuestion. D’où vient la pente de la tangente ?\nf′(x0)=limh→0f(x0+h)−f(x0)h.f'(x_0)=\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)}h.\nIci f=lnf=\\ln et x0=1,5x_0=1{,}5.\n\n\n\nÀ la main : ln(x0+h)−lnx0h=1hln(1+hx0)→1x0=23.\\dfrac{\\ln(x_0+h)-\\ln x_0}{h}=\\dfrac{1}{h}\\ln\\left(1+\\dfrac{h}{x_0}\\right)\\to\\dfrac{1}{x_0}=\\dfrac{2}{3}. En économie, c’est la raison pour laquelle une petite variation de lnx\\ln x mesure un taux de croissance.\n\nRPython\n\n\nh &lt;- c(1, 0.1, 0.001)\nround((log(1.5 + h) - log(1.5)) / h, 4)\n#&gt; [1] 0.5108 0.6454 0.6664\n\n\nfrom math import log\nprint([round((log(1.5 + h) - log(1.5)) / h, 4) for h in (1, 0.1, 0.001)])\n#&gt; [0.5108, 0.6454, 0.6664]"
+  },
+  {
+    "objectID": "figures/index.html#sommes-de-riemann",
+    "href": "figures/index.html#sommes-de-riemann",
+    "title": "Figures",
+    "section": "Sommes de Riemann",
+    "text": "Sommes de Riemann\nQuestion. Comment mesurer une aire sous une courbe, et une inégalité de revenus ?\nLa courbe de Lorenz L(p)L(p) donne la part du revenu détenue par la fraction pp la plus pauvre. L’indice de Gini est G=1−2∫01L(p)dpG=1-2\\int_0^1L(p)\\,dp. Pour LL croissante, 1n∑i=0n−1L(in)≤∫01L(p)dp≤1n∑i=1nL(in).\\frac1n\\sum_{i=0}^{n-1}L\\!\\left(\\tfrac in\\right)\\ \\le\\ \\int_0^1L(p)\\,dp\\ \\le\\ \\frac1n\\sum_{i=1}^{n}L\\!\\left(\\tfrac in\\right).\n\n\n\nÀ la main, avec L(p)=p5/2L(p)=p^{5/2} : ∫01p5/2dp=27\\int_0^1p^{5/2}dp=\\frac27, donc G=1−47=37≈0,4286G=1-\\frac47=\\frac37\\approx0{,}4286. Cette courbe est un exemple choisi pour le calcul, pas une donnée réelle.\n\nRPython\n\n\nn &lt;- 8; i &lt;- 0:n; L &lt;- (i / n)^2.5\nround(c(inf = sum(L[-(n + 1)]), sup = sum(L[-1])) / n, 4)\n#&gt;    inf    sup\n#&gt; 0.2265 0.3515\n\n\nn = 8\nL = [(i / n) ** 2.5 for i in range(n + 1)]\nprint(round(sum(L[:-1]) / n, 4), round(sum(L[1:]) / n, 4))\n#&gt; 0.2265 0.3515"
+  },
+  {
+    "objectID": "applications.html",
+    "href": "applications.html",
+    "title": "Applications",
+    "section": "",
+    "text": "Chaque nombre compte les applications rédigées dans les manuels parus. Pour l’instant, elles viennent toutes d’Algèbre I.\nDomaineIIIIIIIVVVIVIIVIIITotalBlockchain et cryptographie3124111Analyse entrées-sorties2114Apprentissage automatique et profond623131117Économétrie3113474234Statistique et analyse des données411422519Finance121329Microéconomie31116Macroéconomie112127Économie générale12421414Informatique et calcul1114113113Blockchain et cryptographieCryptographie et blockchain Algèbre I, chap. IL’échange de clés de Diffie et Hellman Algèbre I, chap. ILa preuve de Merkle Algèbre I, chap. IBlockchain et réseaux Algèbre I, chap. IILes corps finis en cryptographie Algèbre I, chap. IIILa menace quantique Algèbre I, chap. IIIRéseaux et blockchain Algèbre I, chap. IVL’inverse modulaire Algèbre I, chap. IVLe corps de l’AES Algèbre I, chap. IVLes engagements polynomiaux Algèbre I, chap. IVLe minage serait un système linéaire Algèbre I, chap. VIIAnalyse entrées-sortiesLiens intersectoriels Algèbre I, chap. ILe multiplicateur de Leontief Algèbre I, chap. ILa rétroaction entre régions Algèbre I, chap. VILe modèle de Leontief Algèbre I, chap. VIIApprentissage automatique et profondLe perceptron Algèbre I, chap. ILes systèmes à règles Algèbre I, chap. ICompter les modèles Algèbre I, chap. ILa fonction softmax Algèbre I, chap. IL’élagage Algèbre I, chap. IExpliquer une prévision Algèbre I, chap. ICompter les paramètres Algèbre I, chap. IICe que les données ne fixent pas Algèbre I, chap. IIDistances entre observations Algèbre I, chap. IIIEncoder une variable cyclique Algèbre I, chap. IIIL’augmentation de données Algèbre I, chap. IIIPourquoi des non-linéarités ? Algèbre I, chap. VSommes de produits extérieurs Algèbre I, chap. VIStocker une matrice creuse Algèbre I, chap. VILa rétropropagation Algèbre I, chap. VIPourquoi normaliser Algèbre I, chap. VIICombien de nombres faut-il garder ? Algèbre I, chap. VIIIÉconométrieVariables muettes et interaction Algèbre I, chap. IEmpiler les données Algèbre I, chap. ISaisonnalité Algèbre I, chap. IUne contrainte linéaire sur les coefficients Algèbre I, chap. IIRépliquer, ajuster Algèbre I, chap. IITendances et matrice des régresseurs Algèbre I, chap. IILa saisonnalité par les fonctions trigonométriques Algèbre I, chap. IIDeux spécifications équivalentes Algèbre I, chap. IIFormes quadratiques Algèbre I, chap. IICycles et processus AR(2) Algèbre I, chap. IIDifférencier une tendance Algèbre I, chap. IIHypothèses linéaires Algèbre I, chap. IILa représentation en moyenne mobile infinie Algèbre I, chap. IIDésaisonnaliser, c’est projeter Algèbre I, chap. IILa saisonnalité somme à zéro Algèbre I, chap. IIILes fréquences saisonnières Algèbre I, chap. IIILa matrice spectrale Algèbre I, chap. IIIL’ordre d’intégration Algèbre I, chap. IVLe degré d’une tendance Algèbre I, chap. IVTester la stationnarité Algèbre I, chap. IVLa méthode d’Almon Algèbre I, chap. IVIdentification et multicolinéarité Algèbre I, chap. VLa différenciation Algèbre I, chap. VVectoriser une matrice Algèbre I, chap. VLa régression et les quatre sous-espaces Algèbre I, chap. VSéparer deux composantes Algèbre I, chap. VPourquoi projeter en biais ? Algèbre I, chap. VLes effets fixes à deux dimensions Algèbre I, chap. VLa matrice XᵀX Algèbre I, chap. VIChanger d’unités sans changer le modèle Algèbre I, chap. VIMulticolinéarité Algèbre I, chap. VIIdentifier les chocs Algèbre I, chap. VIStationnarité Algèbre I, chap. VIIILa matrice chapeau Algèbre I, chap. VIIIStatistique et analyse des donnéesL’inégalité de Boole et les tests multiples Algèbre I, chap. IDu déterminant aux tests de permutation Algèbre I, chap. IVitesses relativistes et transformation de Fisher Algèbre I, chap. ILe tau de Kendall Algèbre I, chap. ICentrer les données Algèbre I, chap. IIL’aplatissement d’une sinusoïde Algèbre I, chap. IIICompléter et prévoir Algèbre I, chap. IVTrace et déterminant Algèbre I, chap. IVLa somme de deux durées exponentielles Algèbre I, chap. IVConstante de normalisation Algèbre I, chap. IVL’espérance est linéaire, la variance non Algèbre I, chap. VCentrer, c’est projeter Algèbre I, chap. VLes coordonnées factorielles Algèbre I, chap. VILe modèle à un facteur Algèbre I, chap. VIParts de marché à long terme Algèbre I, chap. VIIILe spectre d’une matrice de transition Algèbre I, chap. VIIILa corrélation équicorrélée Algèbre I, chap. VIIIL’analyse factorielle des correspondances Algèbre I, chap. VIIIComparer deux ACP Algèbre I, chap. VIIIFinanceLes comptes bancaires internationaux Algèbre I, chap. ILa cible de Ledoit et Wolf Algèbre I, chap. IILa théorie de l’arbitrage Algèbre I, chap. IIPortefeuilles d’arbitrage Algèbre I, chap. VMarchés complets Algèbre I, chap. VIIAbsence d’arbitrage Algèbre I, chap. VIILe risque systémique Algèbre I, chap. VIILe facteur de marché Algèbre I, chap. VIIISimuler des rendements corrélés Algèbre I, chap. VIIIMicroéconomieDemande et demande inverse Algèbre I, chap. IClasses d’indifférence Algèbre I, chap. IOptimum de Pareto Algèbre I, chap. IL’analyse des activités Algèbre I, chap. IILa droite de budget Algèbre I, chap. VInteraction stratégique Algèbre I, chap. VIIMacroéconomieCroissance composée Algèbre I, chap. ITaux de croissance et logarithmes Algèbre I, chap. IICycles en temps continu Algèbre I, chap. IIIRacines d’un système dynamique Algèbre I, chap. IIIMultiplicateurs et cofacteurs Algèbre I, chap. VIMultiplicateurs Algèbre I, chap. VIILa loi de Walras Algèbre I, chap. VIIÉconomie généraleLa loi de Walras et les degrés de liberté Algèbre I, chap. IIL’approximation locale Algèbre I, chap. IVCombien d’équilibres ? Algèbre I, chap. IVCalibrer sur des scénarios Algèbre I, chap. VPrix des actifs de base Algèbre I, chap. VSéparer deux régimes Algèbre I, chap. VMémoire courte et mémoire longue Algèbre I, chap. VEffets directs et indirects Algèbre I, chap. VIStatique comparative Algèbre I, chap. VILe multiplicateur a une durée Algèbre I, chap. VIILa racine double Algèbre I, chap. VIIIModes propres Algèbre I, chap. VIIIVitesse d’ajustement Algèbre I, chap. VIIIStabilité d’un équilibre Algèbre I, chap. VIIIInformatique et calculClés de contrôle et codes correcteurs Algèbre I, chap. ICodes correcteurs d’erreurs Algèbre I, chap. IICartes, images satellites et vision par ordinateur Algèbre I, chap. IIIL’arithmétique des machines Algèbre I, chap. IVPuissances d’une matrice Algèbre I, chap. IVLe filtre de Butterworth Algèbre I, chap. IVLes codes de Reed-Solomon Algèbre I, chap. IVCorriger un inverse au lieu de tout refaire Algèbre I, chap. VLe coût du calcul Algèbre I, chap. VILe pivot partiel Algèbre I, chap. VIIPositions de deux droites par deux rangs Algèbre I, chap. VIICodes détecteurs d’erreurs Algèbre I, chap. VIIPolynômes de matrices Algèbre I, chap. VIII"
+  },
+  {
+    "objectID": "manuels/analyse-1/index.html",
+    "href": "manuels/analyse-1/index.html",
+    "title": "Analyse I",
+    "section": "",
+    "text": "Le programme suit huit chapitres, des nombres réels aux équations différentielles. Le socle est le programme classique de première année. Les prolongements sont les ajouts propres à ce manuel. Les applications relient chaque chapitre à l’économie, à la statistique ou à l’apprentissage automatique."
+  },
+  {
+    "objectID": "manuels/analyse-1/index.html#programme",
+    "href": "manuels/analyse-1/index.html#programme",
+    "title": "Analyse I",
+    "section": "Programme",
+    "text": "Programme\n\nIPropriétés des nombres réelsSocleCorps ordonné, borne supérieure, intervalles, valeur absolue, densité de ℚ, adhérence, points d’accumulation, Bolzano-WeierstrassProlongementsConstruction de ℝ, développement décimal, inégalités classiques, ouverts, fermés et compacts de ℝApplicationsPréférences et utilité continue, arrondis et arithmétique des machinesIISuites numériquesSocleSuites monotones, bornées, adjacentes, de Cauchy, critères de convergence, sous-suites, valeurs d’adhérenceProlongementsLimites supérieure et inférieure, moyennes de Cesàro, point fixe, vitesse de convergenceApplicationsActualisation, modèle du cobweb, descente de gradient, règle de Taylor en récurrenceIIILimites et continuitéSocleLimites, continuité, valeurs intermédiaires, continuité uniforme, théorème de Heine, fonctions monotones, arcsinus et arccosinusProlongementsFonctions lipschitziennes, convexité et continuité, dichotomieApplicationsExistence d’un prix d’équilibre, fonctions de répartition, fonctions d’activationIVDérivationSocleDérivées, Rolle, accroissements finis, règle de L’Hôpital, dérivées successives, Leibniz, formules de TaylorProlongementsFonctions convexes, extrema, méthode de Newton, dérivation automatiqueApplicationsCoût marginal, élasticités, maximum de vraisemblance, rétropropagationVFonctions élémentairesSocleLogarithmes, exponentielles, puissances, croissances comparées, fonctions hyperboliques et leurs réciproquesProlongementsTrigonométrie complète, fonction logistique, entropieApplicationsModèle log-linéaire, logit, Cobb-Douglas et CES, rendements logarithmiquesVIDéveloppements limitésSocleÉquivalents, notations de Landau, développements limités et opérations, étude des courbesProlongementsDéveloppements asymptotiques, formule de Stirling, ordre d’une méthode numériqueApplicationsLog-linéarisation, méthode delta, duration et convexité d’une obligationVIIIntégralesSocleFonctions en escalier, intégrale de Riemann, formules de la moyenne, Cauchy-Schwarz, primitives, parties, changement de variableProlongementsSommes de Riemann, quadratures, introduction aux intégrales généraliséesApplicationsSurplus du consommateur, courbe de Lorenz et indice de Gini, densités et espérancesVIIIÉquations différentiellesSocleVariables séparables, équations homogènes, linéaires du premier ordre, Bernoulli, linéaires du second ordre à coefficients constantsProlongementsProblème de Cauchy, méthode d’Euler, stabilité, lien avec les valeurs propres d’Algèbre IApplicationsModèle de Solow, dynamique de la dette, diffusion logistique, ajustement des prix"
+  },
+  {
+    "objectID": "manuels/analyse-1/index.html#figures-déjà-disponibles",
+    "href": "manuels/analyse-1/index.html#figures-déjà-disponibles",
+    "title": "Analyse I",
+    "section": "Figures déjà disponibles",
+    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
+  },
+  {
+    "objectID": "parcours.html",
+    "href": "parcours.html",
+    "title": "Parcours",
+    "section": "",
+    "text": "L1Algèbre IEnsembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisationAnalyse INombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentiellesL2Algèbre IIDualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulièresAnalyse IISéries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variablesGéométrie IGéométrie affine, euclidienne et projective, coniques, convexitéCombinatoire IDénombrement, séries génératrices, récurrencesProbabilités IEspaces finis et dénombrables, variables aléatoires, lois usuellesStatistique IStatistique descriptive, estimation, tests usuelsL3Algèbre IIIGroupes, anneaux, corps, modules, introduction à la théorie de GaloisAnalyse IIICalcul différentiel, intégrales multiples, systèmes différentiels, fonctions d’une variable complexeGéométrie IICourbes et surfaces, courbure, première et seconde forme fondamentaleTopologie IEspaces métriques, compacité, complétude, points fixesCombinatoire IIGraphes, flots, couplages, réseauxNumériqueAnalyse numérique : erreurs, systèmes, quadrature, équations différentiellesM1Géométrie IIIVariétés, géométrie riemannienne, géométrie de l’informationTopologie IITopologie générale, connexité, espaces de fonctionsProbabilités IIProbabilités et mesure, convergences, théorèmes limites, martingalesStatistique IIStatistique mathématique, exhaustivité, vraisemblance, théorie des testsMesureMesure et intégrale de Lebesgue, espaces de fonctions intégrablesFonctionnelleEspaces de Banach et de Hilbert, opérateurs, dualitéOptimisationConvexité, conditions KKT, dualité, programmation dynamiqueM2Topologie IIIHomotopie, homologie, topologie des donnéesProbabilités IIIProcessus stochastiques, mouvement brownien, calcul d’ItôStatistique IIIThéorie asymptotique, méthodes non paramétriques, grande dimensionDoctoratMatrices aléatoiresSpectres limites, covariances en grande dimensionTransport optimalProblème de Monge-Kantorovitch, distances de Wasserstein, appariement en économiePost-doctoratPreuves formellesMathématiques vérifiées par ordinateur avec Lean"
+  }
+]

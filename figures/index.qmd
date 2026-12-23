@@ -1,0 +1,131 @@
+---
+title: "Figures"
+description: "Des figures à manipuler. Pour chacune : la question, la formule, le calcul à la main, puis R et Python."
+css: [../polices/polices.css, ../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../js/bibliotheque.js"></script>'
+---
+
+## Valeurs propres
+
+**Question.** Quelles directions du plan une matrice laisse-t-elle fixes ?
+
+On cherche $u\neq0$ et $\lambda$ tels que $Au=\lambda u$. Pour
+$A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, $\lambda$ est racine de
+$$\lambda^2-(a+d)\lambda+(ad-bc)=0.$$
+
+::: {.figure-vive data-figure="propre"}
+:::
+
+**À la main**, avec $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$ : la trace vaut
+$4$, le déterminant $3$, donc $\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$.
+Pour $\lambda=3$, $u=(1,1)$ ; pour $\lambda=1$, $u=(1,-1)$.
+
+::: {.panel-tabset}
+### R
+```r
+A <- matrix(c(2, 1, 1, 2), 2, byrow = TRUE)
+eigen(A)$values
+#> [1] 3 1
+```
+### Python
+```python
+import numpy as np
+print(np.linalg.eigvalsh([[2, 1], [1, 2]]))
+#> [1. 3.]
+```
+:::
+
+## Limite d'une suite
+
+**Question.** Que veut dire « $u_n$ tend vers $\ell$ » ?
+
+$$\forall\varepsilon>0,\ \exists N\in\mathbb N,\ \forall n\ge N,\quad |u_n-\ell|<\varepsilon.$$
+
+Choisissez $\varepsilon$ : la figure donne le plus petit rang $N$.
+
+::: {.figure-vive data-figure="suite"}
+:::
+
+**À la main**, pour $u_n=(-1)^n/n$ et $\ell=0$ : $|u_n|=1/n<\varepsilon$
+équivaut à $n>1/\varepsilon$. Avec $\varepsilon=0{,}2$, le plus petit rang est
+$N=6$.
+
+::: {.panel-tabset}
+### R
+```r
+n <- 1:1000; eps <- 0.2
+max(which(abs((-1)^n / n) >= eps)) + 1
+#> [1] 6
+```
+### Python
+```python
+eps = 0.2
+print(max(n for n in range(1, 1001) if 1 / n >= eps) + 1)
+#> 6
+```
+:::
+
+## Sécante et tangente
+
+**Question.** D'où vient la pente de la tangente ?
+
+$$f'(x_0)=\lim_{h\to0}\frac{f(x_0+h)-f(x_0)}h.$$
+
+Ici $f=\ln$ et $x_0=1{,}5$.
+
+::: {.figure-vive data-figure="tangente"}
+:::
+
+**À la main** : $\dfrac{\ln(x_0+h)-\ln x_0}{h}=\dfrac{1}{h}\ln\left(1+\dfrac{h}{x_0}\right)\to\dfrac{1}{x_0}=\dfrac{2}{3}.$
+En économie, c'est la raison pour laquelle une petite variation de $\ln x$
+mesure un taux de croissance.
+
+::: {.panel-tabset}
+### R
+```r
+h <- c(1, 0.1, 0.001)
+round((log(1.5 + h) - log(1.5)) / h, 4)
+#> [1] 0.5108 0.6454 0.6664
+```
+### Python
+```python
+from math import log
+print([round((log(1.5 + h) - log(1.5)) / h, 4) for h in (1, 0.1, 0.001)])
+#> [0.5108, 0.6454, 0.6664]
+```
+:::
+
+## Sommes de Riemann
+
+**Question.** Comment mesurer une aire sous une courbe, et une inégalité de
+revenus ?
+
+La courbe de Lorenz $L(p)$ donne la part du revenu détenue par la fraction $p$
+la plus pauvre. L'indice de Gini est $G=1-2\int_0^1L(p)\,dp$. Pour
+$L$ croissante,
+$$\frac1n\sum_{i=0}^{n-1}L\!\left(\tfrac in\right)\ \le\ \int_0^1L(p)\,dp\ \le\ \frac1n\sum_{i=1}^{n}L\!\left(\tfrac in\right).$$
+
+::: {.figure-vive data-figure="riemann"}
+:::
+
+**À la main**, avec $L(p)=p^{5/2}$ : $\int_0^1p^{5/2}dp=\frac27$, donc
+$G=1-\frac47=\frac37\approx0{,}4286$. Cette courbe est un exemple choisi pour
+le calcul, pas une donnée réelle.
+
+::: {.panel-tabset}
+### R
+```r
+n <- 8; i <- 0:n; L <- (i / n)^2.5
+round(c(inf = sum(L[-(n + 1)]), sup = sum(L[-1])) / n, 4)
+#>    inf    sup
+#> 0.2265 0.3515
+```
+### Python
+```python
+n = 8
+L = [(i / n) ** 2.5 for i in range(n + 1)]
+print(round(sum(L[:-1]) / n, 4), round(sum(L[1:]) / n, 4))
+#> 0.2265 0.3515
+```
+:::

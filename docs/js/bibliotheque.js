@@ -1,0 +1,96 @@
+(function(){
+const doux = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ---------- rayonnage ---------- */
+document.querySelectorAll('.rayonnage').forEach(r=>{
+  const f=r.nextElementSibling, dos=[...r.querySelectorAll('.dos')];
+  const voir=b=>{dos.forEach(d=>d.setAttribute('aria-pressed',d===b));const d=b.dataset;
+    f.innerHTML='<h2></h2><p></p><span></span><p class="meta"></p>';
+    f.querySelector('h2').textContent=d.titre;f.querySelector('p').textContent=d.sujet+'.';
+    f.querySelector('.meta').textContent=d.etat+', niveau '+d.niveau+(d.pages?', '+d.pages+' pages':'');
+    if(d.lien){const a=document.createElement('a');a.href=d.lien;a.textContent=d.etat==='Achevé'?'Voir le manuel':'Voir le programme';f.querySelector('span').replaceWith(a);}};
+  dos.forEach(b=>b.addEventListener('click',()=>voir(b)));
+  if(dos[0])voir(dos[0]);
+});
+/* ---------- filtres du catalogue ---------- */
+document.querySelectorAll('.tri').forEach(t=>t.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.collection').forEach(c=>{let n=0;
+    c.querySelectorAll('li').forEach(l=>{const ok=!b.value||l.dataset.etat===b.value;l.hidden=!ok;l.style.display=ok?'':'none';n+=ok;});c.hidden=!n;});
+}));
+/* ---------- figures ---------- */
+const C={encre:'#1C2541',prune:'#5B3F8C',or:'#B0852A',vert:'#1F7A55',rouge:'#B0472F',grille:'#E6DFF0',axe:'#8a7ba6'};
+const nb=(x,d=2)=>(Math.abs(x)<.5*10**-d?0:x).toFixed(d).replace('.',',').replace('-','\u2212');
+function Plan(cv,x0,x1,y0,y1,ratio,egal){
+  const g=cv.getContext('2d'),P={g};
+  P.prep=()=>{const w=cv.clientWidth,h=Math.max(260,Math.round(w*ratio)),k=devicePixelRatio||1;
+    cv.width=w*k;cv.height=h*k;cv.style.height=h+'px';g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,w,h);P.w=w;P.h=h;
+    P.x0=x0;P.x1=x1;P.y0=y0;P.y1=y1;
+    if(egal){const u=h/(y1-y0),l=w/u/2;P.x0=-l;P.x1=l;}
+    P.X=x=>(x-P.x0)/(P.x1-P.x0)*w;P.Y=y=>h-(y-P.y0)/(P.y1-P.y0)*h;P.ix=p=>P.x0+p/w*(P.x1-P.x0);P.iy=p=>P.y0+(h-p)/h*(P.y1-P.y0);};
+  P.ligne=(a,b,c,d,col,l=1,t=[])=>{g.beginPath();g.moveTo(P.X(a),P.Y(b));g.lineTo(P.X(c),P.Y(d));g.strokeStyle=col;g.lineWidth=l;g.setLineDash(t);g.stroke();g.setLineDash([]);};
+  P.courbe=(f,a,b,col,l=2.5)=>{g.beginPath();for(let i=0;i<=400;i++){const x=a+(b-a)*i/400,y=f(x);i?g.lineTo(P.X(x),P.Y(y)):g.moveTo(P.X(x),P.Y(y));}g.strokeStyle=col;g.lineWidth=l;g.stroke();};
+  P.fleche=(x,y,col,l=3)=>{const X=P.X(x),Y=P.Y(y),X0=P.X(0),Y0=P.Y(0),t=Math.atan2(Y-Y0,X-X0);if(Math.hypot(X-X0,Y-Y0)<4)return;g.strokeStyle=g.fillStyle=col;g.lineWidth=l;g.beginPath();g.moveTo(X0,Y0);g.lineTo(X-9*Math.cos(t),Y-9*Math.sin(t));g.stroke();g.beginPath();g.moveTo(X,Y);g.lineTo(X-12*Math.cos(t-.4),Y-12*Math.sin(t-.4));g.lineTo(X-12*Math.cos(t+.4),Y-12*Math.sin(t+.4));g.fill();};
+  P.point=(x,y,col,r=4)=>{g.beginPath();g.arc(P.X(x),P.Y(y),r,0,7);g.fillStyle=col;g.fill();};
+  P.texte=(s,x,y,col,al='left',it=true)=>{g.font=(it?'italic ':'')+'17px "Libertinus Serif",serif';g.textAlign=al;g.lineWidth=4;g.strokeStyle='#fff';g.strokeText(s,x,y);g.fillStyle=col;g.fillText(s,x,y);};
+  return P;}
+const cadre=(el,regl)=>{el.innerHTML='<canvas role="img"></canvas><div class="regl">'+regl+'</div><p class="lecture" aria-live="polite"></p>';
+  const q=s=>el.querySelector(s);return{q,cv:q('canvas'),dire:h=>{q('.lecture').innerHTML=h;},v:n=>+q('[name='+n+']').value};};
+const curs=(n,lab,a,b,p,v)=>`<label>${lab} <input type="range" name="${n}" min="${a}" max="${b}" step="${p}" value="${v}"><output></output></label>`;
+function lancer(el,o,dessin){const maj=()=>{el.querySelectorAll('label').forEach(l=>{const i=l.querySelector('input'),u=l.querySelector('output');if(i&&u)u.textContent=(i.dataset.f?window.MF[i.dataset.f](+i.value):nb(+i.value,(i.step.split('.')[1]||'').length));});dessin();};
+  el.addEventListener('input',maj);new ResizeObserver(maj).observe(el);document.fonts&&document.fonts.ready.then(maj);maj();return maj;}
+function jouer(btn,pas,fin){let id=0;const stop=()=>{cancelAnimationFrame(id);id=0;btn.textContent='Animer';};
+  btn.addEventListener('click',()=>{if(id)return stop();btn.textContent='Arrêter';const t0=performance.now();const f=t=>{const s=(t-t0)/fin;pas(Math.min(1,s));if(s<1)id=requestAnimationFrame(f);else stop();};id=requestAnimationFrame(f);});}
+const FIG={
+ propre(el){let th=.35;const o=cadre(el,curs('a','a',-2,3,.1,2)+curs('b','b',-2,2,.1,1)+curs('c','c',-2,2,.1,1)+curs('d','d',-2,3,.1,2)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Un vecteur u et son image Au. Les directions propres sont en or.');
+  const P=Plan(o.cv,-4,4,-3.3,3.3,.56,true);
+  const maj=lancer(el,o,()=>{P.prep();const a=o.v('a'),b=o.v('b'),c=o.v('c'),d=o.v('d'),L=9;
+   for(let k=-L;k<=L;k++){P.ligne(a*k-b*L,c*k-d*L,a*k+b*L,c*k+d*L,C.grille,1.5);P.ligne(-a*L+b*k,-c*L+d*k,a*L+b*k,c*L+d*k,C.grille,1.5);}
+   P.ligne(-20,0,20,0,C.axe);P.ligne(0,-20,0,20,C.axe);
+   const T=a+d,D=a*d-b*c,De=T*T-4*D;let txt,pr=[];
+   if(De>=0){const s=Math.sqrt(De);[(T+s)/2,(T-s)/2].forEach((l,i)=>{let v=Math.abs(b)>1e-9?[b,l-a]:Math.abs(c)>1e-9?[l-d,c]:(i?[a>=d?0:1,a>=d?1:0]:[a>=d?1:0,a>=d?0:1]);const n=Math.hypot(...v);pr.push([l,v[0]/n,v[1]/n]);});
+     if(Math.abs(b)<1e-9&&Math.abs(c)<1e-9&&Math.abs(a-d)<1e-9)txt=`Ici A = ${nb(a,1)} I : tout vecteur non nul est propre.`;
+     else{pr.forEach(p=>P.ligne(-9*p[1],-9*p[2],9*p[1],9*p[2],C.or,2.5));
+      txt=De<1e-9?`Une seule valeur propre, λ = ${nb(pr[0][0])}, et une seule direction propre : A n'est pas diagonalisable.`:`Valeurs propres : λ₁ = ${nb(pr[0][0])} et λ₂ = ${nb(pr[1][0])}. Leur somme est la trace (${nb(T,1)}), leur produit le déterminant (${nb(D)}).`;}}
+   else txt=`Discriminant négatif : aucune direction réelle n'est conservée. Les valeurs propres sont complexes, ${nb(T/2)} ± ${nb(Math.sqrt(-De)/2)} i.`;
+   P.g.beginPath();P.g.arc(P.X(0),P.Y(0),P.X(1)-P.X(0),0,7);P.g.strokeStyle=C.axe;P.g.setLineDash([3,4]);P.g.lineWidth=1;P.g.stroke();P.g.setLineDash([]);
+   const ux=Math.cos(th),uy=Math.sin(th),vx=a*ux+b*uy,vy=c*ux+d*uy;
+   const col=pr.some(p=>Math.abs(p[1]*uy-p[2]*ux)<.02);
+   P.fleche(vx,vy,col?C.or:C.vert,4);P.fleche(ux,uy,C.prune,4);
+   P.texte('u',P.X(ux)+8,P.Y(uy)-8,C.prune);P.texte('Au',Math.min(P.w-34,Math.max(8,P.X(vx)+10)),Math.min(P.h-10,Math.max(20,P.Y(vy)+4)),col?C.or:C.vert);
+   o.dire(txt+(col?' <strong>u est sur une direction propre : Au lui est colinéaire.</strong>':''));});
+  const pt=e=>{const r=o.cv.getBoundingClientRect();th=Math.atan2(P.iy(e.clientY-r.top),P.ix(e.clientX-r.left));maj();};
+  let on=false;o.cv.addEventListener('pointerdown',e=>{on=true;o.cv.setPointerCapture(e.pointerId);pt(e);});o.cv.addEventListener('pointermove',e=>on&&pt(e));['pointerup','pointercancel'].forEach(k=>o.cv.addEventListener(k,()=>on=false));
+  jouer(o.q('button'),s=>{th=.35+2*Math.PI*s;maj();},9000);},
+ suite(el){const S={e:{n:'(1 + 1/n)ⁿ',f:n=>(1+1/n)**n,l:Math.E,y:[1.8,3.2]},a:{n:'(−1)ⁿ/n',f:n=>(n%2?-1:1)/n,l:0,y:[-1.1,1.1]},d:{n:'(−1)ⁿ',f:n=>n%2?-1:1,l:1,y:[-1.6,1.9]}};
+  const o=cadre(el,`<label>Suite <select name="s">${Object.entries(S).map(([k,s])=>`<option value="${k}">${s.n}</option>`).join('')}</select></label>`+curs('e','ε',.02,.6,.01,.2));
+  o.cv.setAttribute('aria-label','Termes de la suite et bande de largeur 2ε autour de la limite.');
+  const P=Plan(o.cv,-3,62,0,1,.42);
+  lancer(el,o,()=>{const s=S[o.q('select').value],e=o.v('e');P.prep();P.y0=s.y[0];P.y1=s.y[1];
+   P.g.fillStyle='#E3F1EA';P.g.fillRect(0,P.Y(s.l+e),P.w,P.Y(s.l-e)-P.Y(s.l+e));P.ligne(P.x0,s.l,P.x1,s.l,C.vert,1.5,[6,5]);
+   let N=0;for(let n=1;n<=4000;n++)if(Math.abs(s.f(n)-s.l)>=e)N=n;const ok=N<3999;
+   if(ok&&N+1<=60)P.ligne(N+.5,P.y0,N+.5,P.y1,C.prune,1.5,[3,4]);
+   for(let n=1;n<=60;n++)P.point(n,s.f(n),Math.abs(s.f(n)-s.l)<e?C.vert:C.rouge,P.w<500?2.6:4);
+   P.texte('ℓ',8,P.Y(s.l)-6,C.vert);
+   o.dire(ok?`Avec ε = ${nb(e)}, tous les termes sont dans la bande à partir de n = <strong>${N+1}</strong>.${N+1>60?' (Ce rang est au-delà des 60 termes dessinés.)':''} Réduisez ε : ce rang augmente, mais il existe toujours.`:`La suite prend sans fin la valeur −1. Pour ε = ${nb(e)}, <strong>aucun rang ne convient</strong> : 1 est une valeur d'adhérence, pas la limite.`);});},
+ tangente(el){const f=x=>Math.log(x),x0=1.5,o=cadre(el,curs('h','h',.02,3,.02,2.2)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','La sécante tend vers la tangente à la courbe du logarithme.');
+  const P=Plan(o.cv,-.4,5.4,-1.1,2.1,.46);
+  const maj=lancer(el,o,()=>{P.prep();const h=o.v('h'),m=(f(x0+h)-f(x0))/h;P.ligne(-1,0,6,0,C.axe);P.ligne(0,-3,0,3,C.axe);
+   const dr=(m,c,l,t)=>P.ligne(-1,f(x0)+m*(-1-x0),6,f(x0)+m*(6-x0),c,l,t);dr(1/x0,C.or,2.5);dr(m,C.vert,2,[7,5]);P.courbe(f,.2,5.4,C.prune);
+   P.point(x0,f(x0),C.prune,5);P.point(x0+h,f(x0+h),C.vert,5);P.texte('y = ln x',P.w-14,P.Y(f(5.3))+26,C.prune,'right');
+   o.dire(`Pente de la sécante : ${nb(m,4)}. Pente de la tangente : 1/x₀ = ${nb(1/x0,4)}. Écart : ${nb(Math.abs(m-1/x0),4)}.`);});
+  jouer(o.q('button'),s=>{o.q('input').value=3-2.98*s;maj();},5000);},
+ riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
+  const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);
+  const maj=lancer(el,o,()=>{P.prep();const n=o.v('n');let s=0,S=0;
+   for(let i=0;i<n;i++){const a=i/n,b=(i+1)/n,X=P.X(a),W=P.X(b)-X;s+=f(a)/n;S+=f(b)/n;P.g.fillStyle='#F3DDD6';P.g.fillRect(X,P.Y(f(b)),W,P.Y(0)-P.Y(f(b)));P.g.fillStyle='#CFE6DA';P.g.fillRect(X,P.Y(f(a)),W,P.Y(0)-P.Y(f(a)));if(n<45){P.g.strokeStyle='#fff';P.g.lineWidth=1;P.g.strokeRect(X,P.Y(f(b)),W,P.Y(0)-P.Y(f(b)));}}
+   P.ligne(-.06,0,1.06,0,C.axe);P.ligne(0,-.06,0,1.06,C.axe);P.ligne(0,0,1,1,C.or,1.5,[6,5]);P.courbe(f,0,1,C.prune);
+   P.texte('L(p)',P.X(.8)+10,P.Y(f(.8))+22,C.prune);const I=2/7;
+   o.dire(`Somme inférieure : ${nb(s,4)}. Somme supérieure : ${nb(S,4)}. Leur écart vaut 1/n = ${nb(1/n,4)}. L'intégrale vaut 2/7 ≈ ${nb(I,4)}, donc l'indice de Gini est 1 − 2 × 2/7 = 3/7 ≈ ${nb(3/7,4)}.`);});
+  jouer(o.q('button'),s=>{o.q('input').value=Math.round(2+78*s*s);maj();},6000);}
+};
+document.querySelectorAll('.figure-vive[data-figure]').forEach(e=>FIG[e.dataset.figure]&&FIG[e.dataset.figure](e));
+})();
