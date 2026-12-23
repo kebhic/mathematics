@@ -144,6 +144,10 @@ pages:
       page: 192
     - titre: Exercices corrigés
       page: 192
+    - titre: Exercices complémentaires
+      page: 195
+    - titre: Banque d'exercices et de sujets
+      page: 201
   - num: VI
     page: 0
     sections: []

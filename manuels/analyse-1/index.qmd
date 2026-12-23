@@ -20,7 +20,7 @@ ou à l'apprentissage automatique.
 | [II. Suites numériques](../../telechargements/Analyse-I.pdf#page=43) | 21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Limites et continuité](../../telechargements/Analyse-I.pdf#page=97) | 16 théorèmes et propositions, 34 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Dérivation](../../telechargements/Analyse-I.pdf#page=139) | 19 théorèmes et propositions, 37 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Fonctions élémentaires](../../telechargements/Analyse-I.pdf#page=181) | 11 théorèmes et propositions, 7 exercices corrigés |
+| [V. Fonctions élémentaires](../../telechargements/Analyse-I.pdf#page=181) | 11 théorèmes et propositions, 21 exercices corrigés, deux interrogations, un examen, un problème |
 
 [Télécharger les chapitres I à V (PDF)](../../telechargements/Analyse-I.pdf){.action}
 
