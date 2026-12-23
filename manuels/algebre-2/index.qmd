@@ -14,9 +14,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 | Chapitre | Contenu |
 |:--|:--|
 | [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | Cours complet : Cayley-Hamilton, lemme des noyaux, récurrences, méthode de Krylov ; 14 exercices corrigés |
+| [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 67 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 77 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
