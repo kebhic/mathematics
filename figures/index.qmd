@@ -281,6 +281,38 @@ for k in range(4):
 ```
 :::
 
+## Softmax et température
+
+**Question.** Comment transformer des scores en probabilités, pour prévoir un choix
+ou pour tirer le mot suivant d'un modèle de langage ?
+
+À des scores $s_1,\dots,s_n$, on associe
+$$p_i=\frac{e^{s_i/T}}{\sum_j e^{s_j/T}},\qquad T>0.$$
+Quand $T$ est petit, le meilleur score prend tout. Quand $T$ est grand, tous les choix se
+valent.
+
+::: {.figure-vive data-figure="softmax"}
+:::
+
+**À la main**, avec les scores $2,1,0$ et $T=1$ : la somme est
+$e^2+e+1\approx11{,}107$, donc $p_1\approx\frac{7{,}389}{11{,}107}\approx0{,}665$. Le rapport
+$\frac{p_1}{p_2}=e$ ne dépend pas du troisième choix.
+
+::: {.panel-tabset}
+### R
+```r
+s <- c(2, 1, 0); u <- exp(s - max(s)); round(u / sum(u), 3)
+#> 0.665 0.245 0.090
+```
+### Python
+```python
+from math import exp
+s = [2, 1, 0]; u = [exp(x - max(s)) for x in s]
+print([round(x / sum(u), 3) for x in u])
+#> [0.665, 0.245, 0.09]
+```
+:::
+
 ## Sommes de Riemann
 
 **Question.** Comment mesurer une aire sous une courbe, et une inégalité de

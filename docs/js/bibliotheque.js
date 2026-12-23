@@ -135,6 +135,15 @@ const FIG={
    P.point(x,0,C.vert,5);const e=Math.abs(x-F.l);
    o.dire(`Après ${n} pas : x = ${nb(x,8)}. Solution : ${nb(F.l,8)}. Écart : ${e<1e-8?'moins de 0,00000001':nb(e,8)}.`);});
   jouer(o.q('button'),s=>{kk.value=Math.round(8*s);maj();},7000);},
+ softmax(el){const N=['voiture','bus','marche'];
+  const o=cadre(el,N.map((n,i)=>curs('s'+i,n,-3,3,.1,2-i)).join('')+curs('t','T',.1,5,.1,1)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Les probabilités softmax de trois choix, sous forme de barres.');
+  const P=Plan(o.cv,-.6,2.6,-.16,1.12,.5),K=[C.prune,C.or,C.vert];
+  const maj=lancer(el,o,()=>{P.prep();const T=o.v('t'),s=N.map((_,i)=>o.v('s'+i)),m=Math.max(...s),u=s.map(x=>Math.exp((x-m)/T)),z=u.reduce((a,b)=>a+b),p=u.map(x=>x/z);
+   P.ligne(-.6,0,2.6,0,C.axe);P.ligne(-.6,1,2.6,1,C.axe,1,[4,4]);
+   p.forEach((q,i)=>{const X=P.X(i-.3);P.g.fillStyle=K[i];P.g.fillRect(X,P.Y(q),P.X(i+.3)-X,P.Y(0)-P.Y(q));P.texte(nb(q,3),P.X(i),P.Y(q)-8,K[i],'center');P.texte(N[i],P.X(i),P.Y(0)+20,C.prune,'center');});
+   o.dire(`Température ${nb(T,1)}. Voiture : ${nb(p[0],3)}. Bus : ${nb(p[1],3)}. Marche : ${nb(p[2],3)}. Rapport voiture/bus : ${nb(p[0]/p[1],3)}.`);});
+  const t=el.querySelector('input[name=t]');jouer(o.q('button'),s=>{t.value=.1+4.9*s;maj();},7000);},
  riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
   const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);

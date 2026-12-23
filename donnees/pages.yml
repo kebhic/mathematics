@@ -128,8 +128,22 @@ pages:
     - titre: Banque d'exercices et de sujets
       page: 174
   - num: V
-    page: 0
-    sections: []
+    page: 181
+    sections:
+    - titre: Construire l'exponentielle
+      page: 182
+    - titre: Logarithmes et puissances
+      page: 184
+    - titre: Fonctions hyperboliques
+      page: 187
+    - titre: Les réciproques des fonctions trigonométriques
+      page: 189
+    - titre: Du score à la probabilité
+      page: 190
+    - titre: Tableau récapitulatif des méthodes
+      page: 192
+    - titre: Exercices corrigés
+      page: 192
   - num: VI
     page: 0
     sections: []
