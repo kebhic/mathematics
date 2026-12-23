@@ -32,7 +32,7 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I et première version de son chapitre I."
+    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I et chapitre I. Cinq figures animées."
   },
   {
     "objectID": "manuels/index.html",
@@ -84,6 +84,13 @@
     "text": "Limite d’une suite\nQuestion. Que veut dire « unu_n tend vers ℓ\\ell » ?\n∀ε&gt;0,∃N∈ℕ,∀n≥N,|un−ℓ|&lt;ε.\\forall\\varepsilon&gt;0,\\ \\exists N\\in\\mathbb N,\\ \\forall n\\ge N,\\quad |u_n-\\ell|&lt;\\varepsilon.\nChoisissez ε\\varepsilon : la figure donne le plus petit rang NN.\n\n\n\nÀ la main, pour un=(−1)n/nu_n=(-1)^n/n et ℓ=0\\ell=0 : |un|=1/n&lt;ε|u_n|=1/n&lt;\\varepsilon équivaut à n&gt;1/εn&gt;1/\\varepsilon. Avec ε=0,2\\varepsilon=0{,}2, le plus petit rang est N=6N=6.\n\nRPython\n\n\nn &lt;- 1:1000; eps &lt;- 0.2\nmax(which(abs((-1)^n / n) &gt;= eps)) + 1\n#&gt; [1] 6\n\n\neps = 0.2\nprint(max(n for n in range(1, 1001) if 1 / n &gt;= eps) + 1)\n#&gt; 6"
   },
   {
+    "objectID": "figures/index.html#dichotomie",
+    "href": "figures/index.html#dichotomie",
+    "title": "Figures",
+    "section": "Dichotomie",
+    "text": "Dichotomie\nQuestion. Comment approcher un prix d’équilibre avec une précision garantie ?\nLa demande est D(p)=100p+1D(p)=\\frac{100}{p+1}, l’offre S(p)=2pS(p)=2p. La demande excédentaire z=D−Sz=D-S est strictement décroissante, positive en 00 et négative en 1010. On coupe l’intervalle en deux et l’on garde la moitié où zz change de signe. Après nn étapes, la longueur est b−a2n=102n.\\frac{b-a}{2^n}=\\frac{10}{2^n}.\n\n\n\nÀ la main : z(p)=0z(p)=0 équivaut à p2+p−50=0p^2+p-50=0, donc p*=−1+2012≈6,5887p^*=\\frac{-1+\\sqrt{201}}{2}\\approx6{,}5887. Pour une longueur inférieure à 0,010{,}01, il faut 2n&gt;10002^n&gt;1000 : n=10n=10 étapes.\n\nRPython\n\n\nz &lt;- function(p) 100 / (p + 1) - 2 * p\na &lt;- 0; b &lt;- 10\nfor (k in 1:10) { m &lt;- (a + b) / 2; if (z(m) &gt; 0) a &lt;- m else b &lt;- m }\nround(c(a, b), 4)\n#&gt; [1] 6.5820 6.5918\n\n\nz = lambda p: 100 / (p + 1) - 2 * p\na, b = 0, 10\nfor _ in range(10):\n    m = (a + b) / 2\n    a, b = (m, b) if z(m) &gt; 0 else (a, m)\nprint(round(a, 4), round(b, 4))\n#&gt; 6.582 6.5918"
+  },
+  {
     "objectID": "figures/index.html#sécante-et-tangente",
     "href": "figures/index.html#sécante-et-tangente",
     "title": "Figures",
@@ -116,7 +123,7 @@
     "href": "manuels/analyse-1/index.html#chapitre-i-en-lecture",
     "title": "Analyse I",
     "section": "Chapitre I en lecture",
-    "text": "Chapitre I en lecture\nLe premier chapitre, « Propriétés des nombres réels », est rédigé : cours démontré, 13 exercices corrigés, vrai ou faux.\nTélécharger le chapitre I (PDF)\nIl sera encore enrichi : exercices complémentaires, banque de sujets, développements récents."
+    "text": "Chapitre I en lecture\nLe premier chapitre, « Propriétés des nombres réels », est rédigé : 7 définitions, 17 théorèmes et propositions démontrés, 28 exercices corrigés, deux interrogations, un examen et un problème de synthèse.\nTélécharger le chapitre I (PDF)"
   },
   {
     "objectID": "manuels/analyse-1/index.html#programme",
@@ -130,7 +137,7 @@
     "href": "manuels/analyse-1/index.html#figures-déjà-disponibles",
     "title": "Analyse I",
     "section": "Figures déjà disponibles",
-    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
+    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nLa dichotomie et le prix d’équilibre\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
   },
   {
     "objectID": "parcours.html",

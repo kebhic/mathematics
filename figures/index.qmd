@@ -66,6 +66,44 @@ print(max(n for n in range(1, 1001) if 1 / n >= eps) + 1)
 ```
 :::
 
+## Dichotomie
+
+**Question.** Comment approcher un prix d'équilibre avec une précision garantie ?
+
+La demande est $D(p)=\frac{100}{p+1}$, l'offre $S(p)=2p$. La demande excédentaire
+$z=D-S$ est strictement décroissante, positive en $0$ et négative en $10$. On coupe
+l'intervalle en deux et l'on garde la moitié où $z$ change de signe. Après $n$
+étapes, la longueur est
+$$\frac{b-a}{2^n}=\frac{10}{2^n}.$$
+
+::: {.figure-vive data-figure="dichotomie"}
+:::
+
+**À la main** : $z(p)=0$ équivaut à $p^2+p-50=0$, donc
+$p^*=\frac{-1+\sqrt{201}}{2}\approx6{,}5887$. Pour une longueur inférieure à $0{,}01$,
+il faut $2^n>1000$ : $n=10$ étapes.
+
+::: {.panel-tabset}
+### R
+```r
+z <- function(p) 100 / (p + 1) - 2 * p
+a <- 0; b <- 10
+for (k in 1:10) { m <- (a + b) / 2; if (z(m) > 0) a <- m else b <- m }
+round(c(a, b), 4)
+#> [1] 6.5820 6.5918
+```
+### Python
+```python
+z = lambda p: 100 / (p + 1) - 2 * p
+a, b = 0, 10
+for _ in range(10):
+    m = (a + b) / 2
+    a, b = (m, b) if z(m) > 0 else (a, m)
+print(round(a, 4), round(b, 4))
+#> 6.582 6.5918
+```
+:::
+
 ## Sécante et tangente
 
 **Question.** D'où vient la pente de la tangente ?

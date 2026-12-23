@@ -14,13 +14,11 @@ ou à l'apprentissage automatique.
 
 ## Chapitre I en lecture
 
-Le premier chapitre, « Propriétés des nombres réels », est rédigé : cours
-démontré, 13 exercices corrigés, vrai ou faux.
+Le premier chapitre, « Propriétés des nombres réels », est rédigé : 7 définitions,
+17 théorèmes et propositions démontrés, 28 exercices corrigés, deux interrogations,
+un examen et un problème de synthèse.
 
 [Télécharger le chapitre I (PDF)](../../telechargements/Analyse-I_chapitre-1.pdf){.action}
-
-Il sera encore enrichi : exercices complémentaires, banque de sujets,
-développements récents.
 
 ## Programme
 
@@ -32,5 +30,6 @@ développements récents.
 ## Figures déjà disponibles
 
 - [La limite d'une suite et le rôle de $\varepsilon$](../../figures/index.qmd#limite-dune-suite)
+- [La dichotomie et le prix d'équilibre](../../figures/index.qmd#dichotomie)
 - [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
 - [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)

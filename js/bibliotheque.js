@@ -74,6 +74,16 @@ const FIG={
    for(let n=1;n<=60;n++)P.point(n,s.f(n),Math.abs(s.f(n)-s.l)<e?C.vert:C.rouge,P.w<500?2.6:4);
    P.texte('ℓ',8,P.Y(s.l)-6,C.vert);
    o.dire(ok?`Avec ε = ${nb(e)}, tous les termes sont dans la bande à partir de n = <strong>${N+1}</strong>.${N+1>60?' (Ce rang est au-delà des 60 termes dessinés.)':''} Réduisez ε : ce rang augmente, mais il existe toujours.`:`La suite prend sans fin la valeur −1. Pour ε = ${nb(e)}, <strong>aucun rang ne convient</strong> : 1 est une valeur d'adhérence, pas la limite.`);});},
+ dichotomie(el){const z=p=>100/(p+1)-2*p,pe=(Math.sqrt(201)-1)/2,o=cadre(el,curs('k','étapes',0,10,1,0)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Demande et offre ; intervalle qui contient le prix d’équilibre après k étapes de dichotomie.');
+  const P=Plan(o.cv,-.6,10.6,-3,34,.5);
+  const maj=lancer(el,o,()=>{P.prep();const k=o.v('k');let a=0,b=10;for(let i=0;i<k;i++){const m=(a+b)/2;z(m)>0?a=m:b=m;}
+   const L=Math.max(3,P.X(b)-P.X(a)),c=(P.X(a)+P.X(b))/2;P.g.fillStyle='#EDE7F6';P.g.fillRect(c-L/2,0,L,P.Y(0));
+   P.ligne(-1,0,11,0,C.axe);P.ligne(0,-3,0,40,C.axe);P.courbe(p=>100/(p+1),1.6,10.4,C.prune);P.courbe(p=>2*p,0,10.4,C.vert);
+   P.ligne(a,0,a,34,C.or,1.5);P.ligne(b,0,b,34,C.or,1.5);P.point(pe,2*pe,C.rouge,5);
+   P.texte('demande D(p)',P.X(3.1)+8,P.Y(100/4.1)-4,C.prune);P.texte('offre S(p)',P.X(2.4)+10,P.Y(4.8)+18,C.vert);
+   o.dire(`Après ${k} étape${k>1?'s':''} : ${nb(a,4)} ≤ p* ≤ ${nb(b,4)}. Longueur : 10/2<sup>${k}</sup> = ${nb(b-a,4)}. Valeur exacte : ${nb(pe,4)}.`);});
+  jouer(o.q('button'),s=>{o.q('input').value=Math.round(10*s);maj();},7000);},
  tangente(el){const f=x=>Math.log(x),x0=1.5,o=cadre(el,curs('h','h',.02,3,.02,2.2)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','La sécante tend vers la tangente à la courbe du logarithme.');
   const P=Plan(o.cv,-.4,5.4,-1.1,2.1,.46);
