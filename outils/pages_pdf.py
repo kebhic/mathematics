@@ -74,3 +74,11 @@ for c, r in zip(an, sortie["analyse1"]):
         t = re.sub(r"(?m)^\| (?:\[" + re.escape(nom) + r"\]\([^)]*\)|" + re.escape(nom) + r") \|",
                    f"| [{nom}](../../{B}#page={r['page']}) |", t)
 open(f, "w", encoding="utf8").write(t)
+
+# Tableau du manuel Analyse I : chaque ligne suit la vraie première page du chapitre.
+f = "manuels/analyse-1/index.qmd"; s = open(f, encoding="utf8").read()
+for _, x, p in signets(B):
+    t = norme(re.sub(r"^\d+\s*", "", x))
+    s = re.sub(r"(\| \[[IVX]+\. ([^\]]+)\]\([^)]*Analyse-I\.pdf#page=)\d+",
+               lambda m: m[1] + (str(p) if norme(m[2]) == t else m[0][len(m[1]):]), s)
+open(f, "w", encoding="utf8").write(s)

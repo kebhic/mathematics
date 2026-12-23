@@ -38,156 +38,160 @@ pages:
     applications: 773 777 779 783 784 788 793 794 798 801 803 806 808 864 865
   analyse1:
   - num: I
-    page: 7
+    page: 9
     sections:
     - titre: Un corps totalement ordonné
-      page: 8
+      page: 10
     - titre: Valeur absolue et intervalles
-      page: 11
-    - titre: La borne supérieure
       page: 13
+    - titre: La borne supérieure
+      page: 15
     - titre: Entiers, rationnels et réels
-      page: 16
+      page: 18
     - titre: Voisinages, points adhérents, segments
-      page: 19
+      page: 21
     - titre: Tableau récapitulatif des méthodes
-      page: 23
+      page: 25
     - titre: Exercices corrigés
-      page: 23
+      page: 25
     - titre: Exercices complémentaires
-      page: 28
+      page: 30
     - titre: Banque d'exercices et de sujets
-      page: 37
+      page: 39
   - num: II
-    page: 43
+    page: 45
     sections:
     - titre: La notion de limite
-      page: 45
+      page: 47
     - titre: Calculer des limites
-      page: 48
+      page: 50
     - titre: Suites monotones et suites adjacentes
-      page: 51
+      page: 53
     - titre: Suites extraites et valeurs d'adhérence
-      page: 55
-    - titre: Le critère de Cauchy
       page: 57
-    - titre: Suites récurrentes
+    - titre: Le critère de Cauchy
       page: 59
+    - titre: Suites récurrentes
+      page: 61
     - titre: Moyennes et comparaison
-      page: 66
+      page: 68
     - titre: Tableau récapitulatif des méthodes
-      page: 68
+      page: 70
     - titre: Exercices corrigés
-      page: 68
+      page: 70
     - titre: Exercices complémentaires
-      page: 81
+      page: 83
     - titre: Banque d'exercices et de sujets
-      page: 90
+      page: 92
   - num: III
-    page: 97
+    page: 99
     sections:
     - titre: Limite d'une fonction
-      page: 98
+      page: 100
     - titre: Fonctions continues
-      page: 102
+      page: 104
     - titre: Fonctions continues sur un segment
-      page: 103
+      page: 105
     - titre: Fonctions monotones et réciproques
-      page: 106
+      page: 108
     - titre: Continuité uniforme
-      page: 110
+      page: 112
     - titre: Tableau récapitulatif des méthodes
-      page: 114
+      page: 116
     - titre: Exercices corrigés
-      page: 114
+      page: 116
     - titre: Exercices complémentaires
-      page: 124
+      page: 126
     - titre: Banque d'exercices et de sujets
-      page: 132
+      page: 134
   - num: IV
-    page: 139
+    page: 141
     sections:
     - titre: La dérivée
-      page: 140
-    - titre: Calculer des dérivées
       page: 142
+    - titre: Calculer des dérivées
+      page: 144
     - titre: Les accroissements finis
-      page: 146
+      page: 148
     - titre: Les formules de Taylor
-      page: 149
+      page: 151
     - titre: Fonctions convexes
-      page: 152
-    - titre: La méthode de Newton
       page: 154
+    - titre: La méthode de Newton
+      page: 156
     - titre: Tableau récapitulatif des méthodes
-      page: 157
+      page: 159
     - titre: Exercices corrigés
-      page: 157
+      page: 159
     - titre: Exercices complémentaires
-      page: 167
+      page: 169
     - titre: Banque d'exercices et de sujets
-      page: 174
+      page: 176
   - num: V
-    page: 181
+    page: 183
     sections:
     - titre: Construire l'exponentielle
-      page: 182
-    - titre: Logarithmes et puissances
       page: 184
+    - titre: Logarithmes et puissances
+      page: 186
     - titre: Fonctions hyperboliques
-      page: 187
-    - titre: Les réciproques des fonctions trigonométriques
       page: 189
+    - titre: Les réciproques des fonctions trigonométriques
+      page: 191
     - titre: Du score à la probabilité
-      page: 190
+      page: 192
     - titre: Tableau récapitulatif des méthodes
-      page: 192
+      page: 194
     - titre: Exercices corrigés
-      page: 192
+      page: 194
     - titre: Exercices complémentaires
-      page: 195
+      page: 197
     - titre: Banque d'exercices et de sujets
-      page: 201
+      page: 203
   - num: VI
-    page: 207
+    page: 209
     sections:
     - titre: Comparer deux fonctions
-      page: 208
+      page: 210
     - titre: Développer
-      page: 209
-    - titre: Calculer des développements
       page: 211
-    - titre: Étudier une fonction
+    - titre: Calculer des développements
       page: 213
-    - titre: 'Approcher : économie et statistique'
+    - titre: Étudier une fonction
       page: 215
+    - titre: 'Approcher : économie et statistique'
+      page: 217
     - titre: Tableau récapitulatif des méthodes
-      page: 218
+      page: 220
     - titre: Exercices corrigés
-      page: 218
+      page: 220
     - titre: Exercices complémentaires
-      page: 225
+      page: 227
     - titre: Banque d'exercices et de sujets
-      page: 231
+      page: 233
   - num: VII
-    page: 237
+    page: 239
     sections:
     - titre: Construire l'intégrale
-      page: 238
-    - titre: Propriétés
       page: 240
-    - titre: Le théorème fondamental
+    - titre: Propriétés
       page: 242
-    - titre: Intégrer jusqu'à l'infini
+    - titre: Le théorème fondamental
       page: 244
+    - titre: Intégrer jusqu'à l'infini
+      page: 246
     - titre: Calculer quand il n'y a pas de formule
-      page: 245
-    - titre: L'intégrale au travail
       page: 247
-    - titre: Tableau récapitulatif des méthodes
+    - titre: L'intégrale au travail
       page: 249
+    - titre: Tableau récapitulatif des méthodes
+      page: 251
     - titre: Exercices corrigés
-      page: 250
+      page: 252
+    - titre: Exercices complémentaires
+      page: 261
+    - titre: Banque d'exercices et de sujets
+      page: 269
   - num: VIII
     page: 0
     sections: []
