@@ -25,7 +25,7 @@ ou à l'apprentissage automatique.
 | [VII. Intégrales](../../telechargements/Analyse-I.pdf#page=241) | 10 théorèmes et propositions, 35 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Équations différentielles](../../telechargements/Analyse-I.pdf#page=277) | 8 théorèmes et propositions, 31 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 313 pages)](../../telechargements/Analyse-I.pdf){.action}
+[Télécharger le manuel (PDF, 315 pages)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 
