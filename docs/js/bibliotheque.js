@@ -155,6 +155,19 @@ const FIG={
    const y=F.f(x),q=p(x),ok=Number.isFinite(y)&&!(F.h&&x>=1);if(ok)P.point(x,y,C.prune,4.5);P.point(x,q,C.or,4.5);
    o.dire(ok?`En x = ${nb(x,2)} : fonction ${nb(y,5)}, polynôme ${nb(q,5)}, écart ${nb(Math.abs(y-q),5)}.`:`En x = ${nb(x,2)}, la fonction n'est pas définie, ou l'on a dépassé le point où elle explose. Le polynôme, lui, vaut ${nb(q,3)}.`);});
   jouer(o.q('button'),s=>{kk.value=Math.round(12*s);maj();},8000);},
+ quadrature(el){const f=x=>4/(1+x*x),M={r:'rectangles à gauche',t:'trapèzes',s:'Simpson',h:'tirage au sort'};
+  const o=cadre(el,`<label>Méthode <select name="s">${Object.entries(M).map(([k,n])=>`<option value="${k}"${k==='t'?' selected':''}>${n}</option>`).join('')}</select></label>`+curs('n','n',2,200,2,4)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Quatre façons de calculer pi comme une aire.');
+  const P=Plan(o.cv,-.06,1.06,-.35,4.4,.52),sel=o.q('select'),kk=el.querySelector('input[name=n]');
+  let g=20261223;const U=[...Array(200)].map(()=>{g=(g*48271)%2147483647;return g/2147483647;});
+  const maj=lancer(el,o,()=>{P.prep();const n=o.v('n'),k=sel.value,h=1/n,c=P.g;let I=0;c.fillStyle='#CFE6DA';
+   const aire=(a,b,q)=>{c.beginPath();c.moveTo(P.X(a),P.Y(0));for(let j=0;j<=12;j++){const x=a+(b-a)*j/12;c.lineTo(P.X(x),P.Y(q(x)));}c.lineTo(P.X(b),P.Y(0));c.closePath();c.fill();if(n<60){c.strokeStyle='#1F7A55';c.lineWidth=1;c.stroke();}};
+   if(k==='h'){for(let i=0;i<n;i++){I+=f(U[i])/n;P.ligne(U[i],0,U[i],f(U[i]),C.vert,1);}}
+   else if(k==='s'){for(let i=0;i<n;i+=2){const a=i*h,m=a+h,b=a+2*h,A=f(a),B=f(m),D=f(b);I+=h/3*(A+4*B+D);aire(a,b,x=>{const t=(x-m)/h;return B+t*(D-A)/2+t*t*(A+D-2*B)/2;});}}
+   else for(let i=0;i<n;i++){const a=i*h,b=a+h;I+=h*(k==='r'?f(a):(f(a)+f(b))/2);aire(a,b,k==='r'?()=>f(a):x=>f(a)+(f(b)-f(a))*(x-a)/h);}
+   P.ligne(-.06,0,1.06,0,C.axe);P.ligne(0,-1,0,5,C.axe);P.courbe(f,0,1,C.prune);
+   const e=Math.abs(I-Math.PI);o.dire(`${M[k][0].toUpperCase()+M[k].slice(1)}, n = ${n} : ${nb(I,8)}. Écart avec π : ${e<1e-8?'moins de 0,00000001':nb(e,8)}.`);});
+  jouer(o.q('button'),s=>{kk.value=2+2*Math.round(99*s*s);maj();},8000);},
  riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
   const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);

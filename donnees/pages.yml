@@ -170,8 +170,24 @@ pages:
     - titre: Banque d'exercices et de sujets
       page: 231
   - num: VII
-    page: 0
-    sections: []
+    page: 237
+    sections:
+    - titre: Construire l'intégrale
+      page: 238
+    - titre: Propriétés
+      page: 240
+    - titre: Le théorème fondamental
+      page: 242
+    - titre: Intégrer jusqu'à l'infini
+      page: 244
+    - titre: Calculer quand il n'y a pas de formule
+      page: 245
+    - titre: L'intégrale au travail
+      page: 247
+    - titre: Tableau récapitulatif des méthodes
+      page: 249
+    - titre: Exercices corrigés
+      page: 250
   - num: VIII
     page: 0
     sections: []

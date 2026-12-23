@@ -382,3 +382,37 @@ print(round(sum(L[:-1]) / n, 4), round(sum(L[1:]) / n, 4))
 #> 0.2265 0.3515
 ```
 :::
+
+## Quatre façons de mesurer une aire
+
+**Question.** Comment calculer une intégrale quand on n'a pas de formule, et avec
+quelle erreur ?
+
+On coupe $[a,b]$ en $n$ morceaux de longueur $h$. Les trapèzes remplacent la courbe par ses
+cordes, Simpson par des arcs de parabole :
+$$\Bigl|\int_a^bf-T_n\Bigr|\le\frac{M(b-a)^3}{12\,n^2},\qquad|f''|\le M.$$
+Le tirage au sort fait la moyenne de $f$ en des points choisis au hasard ; son erreur est de
+l'ordre de $\frac1{\sqrt n}$.
+
+::: {.figure-vive data-figure="quadrature"}
+:::
+
+**À la main**, avec $\pi=\int_0^1\frac4{1+x^2}dx$ : $T_1=3$, $T_2=\frac{3+3{,}2}2=3{,}1$, et
+$\frac{4T_2-T_1}3\approx3{,}1333$.
+
+::: {.panel-tabset}
+### R
+```r
+f <- function(x) 4 / (1 + x^2)
+trap <- function(n) { y <- f((0:n) / n); (sum(y) - (y[1] + y[n + 1]) / 2) / n }
+round(c(trap(2), trap(4), (4 * trap(4) - trap(2)) / 3), 5)
+#> 3.10000 3.13118 3.14157
+```
+### Python
+```python
+f = lambda x: 4 / (1 + x**2)
+trap = lambda n: (sum(f(i / n) for i in range(n + 1)) - (f(0) + f(1)) / 2) / n
+print(round(trap(2), 5), round(trap(4), 5), round((4 * trap(4) - trap(2)) / 3, 5))
+#> 3.1 3.13118 3.14157
+```
+:::
