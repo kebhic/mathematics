@@ -165,6 +165,10 @@ pages:
       page: 218
     - titre: Exercices corrigés
       page: 218
+    - titre: Exercices complémentaires
+      page: 225
+    - titre: Banque d'exercices et de sujets
+      page: 231
   - num: VII
     page: 0
     sections: []
