@@ -15,8 +15,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 |:--|:--|
 | [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
 | [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=75) | Cours complet : nilpotents, forme de Jordan, exponentielle, stabilité, chemin de selle et modèles VAR ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 77 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 97 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
