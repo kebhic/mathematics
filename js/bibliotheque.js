@@ -105,6 +105,16 @@ const FIG={
    const s=14*h,lim=2*(1+m),t=s<lim-1e-9?'<strong>Converge</strong>':Math.abs(s-lim)<1e-9?'<strong>Cas limite</strong>':'<strong>Diverge</strong>';
    o.dire(`${t} : 14η = ${nb(s,2)}, limite 2(1+μ) = ${nb(lim,2)}. Après ${k} étape${k>1?'s':''}, β = ${Math.abs(b)<1e6?nb(b,4):'hors du cadre'} ; solution exacte 29/14 = ${nb(B,4)}.`);});
   const kk=el.querySelector('input[name=k]');jouer(o.q('button'),s=>{kk.value=Math.round(20*s);maj();},8000);},
+ relu(el){const S={c:{n:'x²',f:x=>x*x,y:[-.12,1.12]},s:{n:'½ + ½ sin(2πx)',f:x=>.5+.5*Math.sin(2*Math.PI*x),y:[-.12,1.12]},r:{n:'√x',f:x=>Math.sqrt(Math.max(x,0)),y:[-.12,1.12]}};
+  const o=cadre(el,`<label>Fonction <select name="s">${Object.entries(S).map(([k,s])=>`<option value="${k}">${s.n}</option>`).join('')}</select></label>`+curs('n','neurones',1,24,1,2)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Une fonction continue et son approximation affine par morceaux.');
+  const P=Plan(o.cv,-.06,1.06,-.12,1.12,.55);
+  const maj=lancer(el,o,()=>{P.prep();const F=S[o.q('select').value].f,n=o.v('n'),t=[...Array(n+1)].map((_,i)=>i/n),v=t.map(F);
+   P.ligne(-1,0,2,0,C.axe);P.ligne(0,-1,0,2,C.axe);P.courbe(F,0,1,C.prune);
+   for(let i=1;i<=n;i++)P.ligne(t[i-1],v[i-1],t[i],v[i],C.or,2.2);t.forEach((x,i)=>P.point(x,v[i],C.or,n>12?3:4.5));
+   let e=0;for(let j=0;j<=4800;j++){const x=j/4800,i=Math.min(n-1,Math.floor(x*n)),g=v[i]+(x-t[i])*n*(v[i+1]-v[i]);e=Math.max(e,Math.abs(F(x)-g));}
+   o.dire(`Avec ${n} neurone${n>1?'s':''} dans la couche cachée, l'erreur maximale est ${nb(e,5)}. En violet, la fonction ; en or, le réseau.`);});
+  const kk=el.querySelector('input[name=n]');jouer(o.q('button'),s=>{kk.value=1+Math.round(23*s);maj();},9000);},
  tangente(el){const f=x=>Math.log(x),x0=1.5,o=cadre(el,curs('h','h',.02,3,.02,2.2)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','La sécante tend vers la tangente à la courbe du logarithme.');
   const P=Plan(o.cv,-.4,5.4,-1.1,2.1,.46);

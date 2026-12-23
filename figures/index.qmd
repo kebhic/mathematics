@@ -176,6 +176,41 @@ print(round(a, 4), round(b, 4))
 ```
 :::
 
+## Réseau de neurones
+
+**Question.** Pourquoi un réseau de neurones peut-il imiter n'importe quelle courbe continue ?
+
+Soit $f$ continue sur $[0,1]$. On la remplace par une ligne brisée $g$ qui passe par les points
+$(t_i,f(t_i))$, $t_i=\frac in$. D'après le théorème de Heine, l'erreur tend vers $0$ quand $n$ augmente. Et
+une ligne brisée de pentes $s_1,\dots,s_n$ s'écrit avec la seule fonction $\sigma(x)=\max(x,0)$ :
+$$g(x)=f(0)+s_1\,\sigma(x)+\sum_{i=2}^n(s_i-s_{i-1})\,\sigma(x-t_{i-1}).$$
+C'est un réseau à une couche cachée de $n$ neurones.
+
+::: {.figure-vive data-figure="relu"}
+:::
+
+**À la main**, pour $x^2$ et $n=2$ : les pentes sont $\frac12$ et $\frac32$, donc
+$g(x)=\frac12\sigma(x)+\sigma\left(x-\frac12\right)$. Entre deux points voisins $u<v$,
+$g(x)-x^2=(x-u)(v-x)$, au plus $\frac{(v-u)^2}4$ : l'erreur est $\frac1{4n^2}=\frac1{16}$.
+
+::: {.panel-tabset}
+### R
+```r
+sigma <- function(x) pmax(x, 0)
+g <- function(x) sigma(x) / 2 + sigma(x - 1/2)
+x <- seq(0, 1, by = 1/8)
+max(abs(g(x) - x^2))
+#> [1] 0.0625
+```
+### Python
+```python
+sigma = lambda x: max(x, 0)
+g = lambda x: sigma(x) / 2 + sigma(x - 1/2)
+print(max(abs(g(k / 8) - (k / 8) ** 2) for k in range(9)))
+#> 0.0625
+```
+:::
+
 ## Sécante et tangente
 
 **Question.** D'où vient la pente de la tangente ?

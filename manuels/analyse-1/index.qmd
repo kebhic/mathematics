@@ -18,8 +18,9 @@ ou à l'apprentissage automatique.
 |:--|:--|
 | I. Propriétés des nombres réels | 17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème |
 | II. Suites numériques | 21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème |
+| III. Limites et continuité | 16 théorèmes et propositions, 19 exercices corrigés, prix d'équilibre, quantiles, approximation par un réseau de neurones |
 
-[Télécharger les chapitres I et II (PDF)](../../telechargements/Analyse-I.pdf){.action}
+[Télécharger les chapitres I à III (PDF)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 
@@ -34,5 +35,6 @@ ou à l'apprentissage automatique.
 - [Le cobweb, ou la stabilité d'un marché](../../figures/index.qmd#cobweb)
 - [La descente de gradient](../../figures/index.qmd#descente-de-gradient)
 - [La dichotomie et le prix d'équilibre](../../figures/index.qmd#dichotomie)
+- [Un réseau de neurones calculé à la main](../../figures/index.qmd#réseau-de-neurones)
 - [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
 - [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)
