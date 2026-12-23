@@ -1,0 +1,31 @@
+---
+title: "Algèbre II"
+description: "Licence 2. Huit chapitres, de la dualité aux valeurs singulières. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume continue [Algèbre I](../algebre-1/index.qmd), qui s'arrête à la
+diagonalisation. Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | Cours complet, dont le lemme de Farkas et la dualité en programmation linéaire, et 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 35 pages)](../../telechargements/Algebre-II.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Dualité | Formes linéaires, bidual, annulateurs, transposée, inégalités | Prix cachés, arbitrage, rétropropagation |
+| II. Polynômes d'endomorphismes | Cayley-Hamilton, polynôme minimal, lemme des noyaux | Modèles autorégressifs |
+| III. Réduction de Jordan | Trigonalisation, nilpotents, exponentielle de matrice | Systèmes dynamiques, modèles VAR |
+| IV. Formes quadratiques | Réduction de Gauss, loi d'inertie de Sylvester | Conditions du second ordre |
+| V. Espaces euclidiens | Projection, Gram-Schmidt, décomposition QR | Moindres carrés |
+| VI. Théorème spectral | Matrices symétriques, positivité, Cholesky | Analyse en composantes principales, portefeuille |
+| VII. Espaces hermitiens | Matrices unitaires et normales | Transformée de Fourier, séries temporelles |
+| VIII. Valeurs singulières et matrices positives | Décomposition en valeurs singulières, Perron-Frobenius | Compression, Leontief, PageRank |
