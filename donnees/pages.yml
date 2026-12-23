@@ -193,5 +193,21 @@ pages:
     - titre: Banque d'exercices et de sujets
       page: 269
   - num: VIII
-    page: 0
-    sections: []
+    page: 275
+    sections:
+    - titre: Une pente en chaque point
+      page: 276
+    - titre: Équations du premier ordre
+      page: 278
+    - titre: Équations linéaires du second ordre
+      page: 280
+    - titre: Prévoir sans résoudre
+      page: 282
+    - titre: Avancer pas à pas
+      page: 283
+    - titre: Quatre dynamiques économiques
+      page: 285
+    - titre: Tableau récapitulatif des méthodes
+      page: 288
+    - titre: Exercices corrigés
+      page: 288

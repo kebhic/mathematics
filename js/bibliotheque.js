@@ -168,6 +168,23 @@ const FIG={
    P.ligne(-.06,0,1.06,0,C.axe);P.ligne(0,-1,0,5,C.axe);P.courbe(f,0,1,C.prune);
    const e=Math.abs(I-Math.PI);o.dire(`${M[k][0].toUpperCase()+M[k].slice(1)}, n = ${n} : ${nb(I,8)}. Écart avec π : ${e<1e-8?'moins de 0,00000001':nb(e,8)}.`);});
   jouer(o.q('button'),s=>{kk.value=2+2*Math.round(99*s*s);maj();},8000);},
+ champ(el){const E={
+   logistique:{n:"innovation : y' = y(1 − y)",f:(x,y)=>y*(1-y),b:[0,8,-.05,1.6],y0:.05,ex:y0=>x=>1/(1+(1-y0)/y0*Math.exp(-x))},
+   solow:{n:"capital de Solow : y' = 0,24 y^(1/3) − 0,06 y",f:(x,y)=>.24*Math.cbrt(y)-.06*y,b:[0,80,-.4,13],y0:1,ex:y0=>x=>Math.pow(4+(Math.cbrt(y0*y0)-4)*Math.exp(-.04*x),1.5)},
+   prix:{n:"prix : y' = 10 − 0,5 y",f:(x,y)=>10-.5*y,b:[0,12,-1,42],y0:4,ex:y0=>x=>20+(y0-20)*Math.exp(-x/2)},
+   bulle:{n:"dette instable : y' = 0,02 y − 0,5",f:(x,y)=>.02*y-.5,b:[0,40,-3,130],y0:60,ex:y0=>x=>25+(y0-25)*Math.exp(.02*x)}};
+  const o=cadre(el,`<label>Règle <select name="s" style="max-width:62vw">${Object.entries(E).map(([k,e])=>`<option value="${k}">${e.n}</option>`).join('')}</select></label>`+curs('d','départ (%)',2,98,1,4)+curs('n','pas',2,60,1,6)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label',"Champ de directions, solution exacte et méthode d'Euler.");
+  const sel=o.q('select'),kk=el.querySelector('input[name=n]'),dd=el.querySelector('input[name=d]');
+  sel.addEventListener('change',()=>{const e=E[sel.value];dd.value=Math.round(100*e.y0/e.b[3]);});
+  dd.value=Math.round(100*E.logistique.y0/E.logistique.b[3]);
+  const maj=lancer(el,o,()=>{const e=E[sel.value],[x0,x1,y0,y1]=e.b,m=(x1-x0)*.02,P=Plan(o.cv,x0-m,x1+m,y0,y1,.52);P.prep();
+   const n=o.v('n'),d=o.v('d')/100*y1,ux=P.X(1)-P.X(0),uy=P.Y(0)-P.Y(1),c=P.g;
+   c.strokeStyle='#B9AFCB';c.lineWidth=1.2;for(let i=0;i<22;i++)for(let j=0;j<12;j++){const x=x0+(x1-x0)*(i+.5)/22,y=y1*(j+.5)/12,a=Math.atan2(e.f(x,y)*uy,ux);c.beginPath();c.moveTo(P.X(x)-7*Math.cos(a),P.Y(y)+7*Math.sin(a));c.lineTo(P.X(x)+7*Math.cos(a),P.Y(y)-7*Math.sin(a));c.stroke();}
+   P.ligne(x0-m,0,x1+m,0,C.axe);P.ligne(0,y0,0,y1,C.axe);const F=e.ex(d);P.courbe(F,x0,x1,C.prune);
+   let x=x0,y=d,h=(x1-x0)/n;for(let k=0;k<n;k++){const z=y+h*e.f(x,y);P.ligne(x,y,x+h,z,C.vert,2);x+=h;y=z;}
+   o.dire(`Départ ${nb(d,2)}. À la fin, solution exacte : ${nb(F(x1),3)} ; Euler avec ${n} pas : ${nb(y,3)}. Écart : ${nb(Math.abs(y-F(x1)),3)}.`);});
+  sel.addEventListener('change',maj);jouer(o.q('button'),s=>{kk.value=2+Math.round(58*s*s);maj();},7000);},
  riemann(el){const f=x=>x**2.5,o=cadre(el,curs('n','n',2,80,1,8)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','Sommes inférieure et supérieure sous la courbe de Lorenz L(p) = p puissance 2,5.');
   const P=Plan(o.cv,-.06,1.06,-.06,1.06,.52);

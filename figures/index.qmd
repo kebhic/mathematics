@@ -416,3 +416,42 @@ print(round(trap(2), 5), round(trap(4), 5), round((4 * trap(4) - trap(2)) / 3, 5
 #> 3.1 3.13118 3.14157
 ```
 :::
+
+## Suivre une pente, pas à pas
+
+**Question.** On connaît la règle du changement, $y'=h(x,y)$, et le point de départ. Où
+va-t-on arriver ?
+
+L'équation donne une pente en chaque point : ce sont les petits traits. La solution les suit.
+La méthode d'Euler avance tout droit pendant un temps $\eta$, puis regarde la nouvelle pente :
+$$y_{k+1}=y_k+\eta\,h(x_k,y_k),\qquad\text{erreur}=O(\eta).$$
+
+::: {.figure-vive data-figure="champ"}
+:::
+
+En violet, la solution exacte ; en vert, Euler. Avec trop peu de pas, Euler peut dépasser
+l'équilibre et osciller autour de lui.
+
+**À la main**, pour le prix $y'=10-0{,}5y$, $y(0)=4$ et $\eta=2$ : le facteur
+$1-0{,}5\cdot2$ est nul, donc $y_1=4+2\cdot8=20$. On tombe par chance sur l'équilibre. Avec $\eta=1$ :
+$4\to12\to16$, alors que la solution exacte vaut $y(2)=20-16e^{-1}\approx14{,}11$.
+
+::: {.panel-tabset}
+### R
+```r
+y <- 4
+for (k in 1:2) y <- y + 1 * (10 - 0.5 * y)
+c(euler = y, exact = round(20 - 16 * exp(-1), 2))
+#> euler exact
+#> 16.00 14.11
+```
+### Python
+```python
+import math
+y = 4
+for _ in range(2):
+    y += 1 * (10 - 0.5 * y)
+print(y, round(20 - 16 * math.exp(-1), 2))
+#> 16.0 14.11
+```
+:::
