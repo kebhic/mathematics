@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: outils/racine.lua
   render: ["*.qmd", "manuels/**/*.qmd", "figures/*.qmd", "projet/*.qmd"]
   resources: ["polices/*", "images/*", "telechargements/*", "js/*", "theme/*.css", ".nojekyll"]
 metadata-files: [donnees/catalogue.yml, donnees/algebre1.yml, donnees/analyse1.yml]
