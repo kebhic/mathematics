@@ -32,7 +32,7 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I et chapitre I. Cinq figures animées."
+    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I, chapitres I et II. Six figures animées."
   },
   {
     "objectID": "manuels/index.html",
@@ -84,6 +84,13 @@
     "text": "Limite d’une suite\nQuestion. Que veut dire « unu_n tend vers ℓ\\ell » ?\n∀ε&gt;0,∃N∈ℕ,∀n≥N,|un−ℓ|&lt;ε.\\forall\\varepsilon&gt;0,\\ \\exists N\\in\\mathbb N,\\ \\forall n\\ge N,\\quad |u_n-\\ell|&lt;\\varepsilon.\nChoisissez ε\\varepsilon : la figure donne le plus petit rang NN.\n\n\n\nÀ la main, pour un=(−1)n/nu_n=(-1)^n/n et ℓ=0\\ell=0 : |un|=1/n&lt;ε|u_n|=1/n&lt;\\varepsilon équivaut à n&gt;1/εn&gt;1/\\varepsilon. Avec ε=0,2\\varepsilon=0{,}2, le plus petit rang est N=6N=6.\n\nRPython\n\n\nn &lt;- 1:1000; eps &lt;- 0.2\nmax(which(abs((-1)^n / n) &gt;= eps)) + 1\n#&gt; [1] 6\n\n\neps = 0.2\nprint(max(n for n in range(1, 1001) if 1 / n &gt;= eps) + 1)\n#&gt; 6"
   },
   {
+    "objectID": "figures/index.html#cobweb",
+    "href": "figures/index.html#cobweb",
+    "title": "Figures",
+    "section": "Cobweb",
+    "text": "Cobweb\nQuestion. Un marché agricole revient-il toujours vers son prix d’équilibre ?\nLes producteurs décident d’après le prix de l’année passée. Demande : Dt=α−βptD_t=\\alpha-\\beta p_t. Offre : St=γ+δpt−1S_t=\\gamma+\\delta p_{t-1}. L’égalité Dt=StD_t=S_t donne pt=α−γβ−δβpt−1,pt−p*=(−δβ)t(p0−p*).p_t=\\frac{\\alpha-\\gamma}{\\beta}-\\frac{\\delta}{\\beta}\\,p_{t-1},\\qquad\np_t-p^*=\\left(-\\frac{\\delta}{\\beta}\\right)^{t}(p_0-p^*). Le prix converge pour tout p0p_0 si et seulement si δ&lt;β\\delta&lt;\\beta.\n\n\n\nÀ la main : avec D=100−4pD=100-4p et S=10+2p−1S=10+2p_{-1}, on a pt=22,5−0,5pt−1p_t=22{,}5-0{,}5\\,p_{t-1} et p*=15p^*=15. À partir de 2020 : 12,512{,}5 ; 16,2516{,}25 ; 14,37514{,}375 ; 15,312515{,}3125. L’écart à 1515 est divisé par 22 chaque année.\n\nRPython\n\n\np &lt;- 20\nfor (t in 1:4) p[t + 1] &lt;- 22.5 - 0.5 * p[t]\np\n#&gt; [1] 20.0000 12.5000 16.2500 14.3750 15.3125\n\n\np = [20]\nfor _ in range(4):\n    p.append(22.5 - 0.5 * p[-1])\nprint(p)\n#&gt; [20, 12.5, 16.25, 14.375, 15.3125]"
+  },
+  {
     "objectID": "figures/index.html#dichotomie",
     "href": "figures/index.html#dichotomie",
     "title": "Figures",
@@ -119,11 +126,11 @@
     "text": "Le programme suit huit chapitres, des nombres réels aux équations différentielles. Le socle est le programme classique de première année. Les prolongements sont les ajouts propres à ce manuel. Les applications relient chaque chapitre à l’économie, à la statistique ou à l’apprentissage automatique."
   },
   {
-    "objectID": "manuels/analyse-1/index.html#chapitre-i-en-lecture",
-    "href": "manuels/analyse-1/index.html#chapitre-i-en-lecture",
+    "objectID": "manuels/analyse-1/index.html#chapitres-en-lecture",
+    "href": "manuels/analyse-1/index.html#chapitres-en-lecture",
     "title": "Analyse I",
-    "section": "Chapitre I en lecture",
-    "text": "Chapitre I en lecture\nLe premier chapitre, « Propriétés des nombres réels », est rédigé : 7 définitions, 17 théorèmes et propositions démontrés, 28 exercices corrigés, deux interrogations, un examen et un problème de synthèse.\nTélécharger le chapitre I (PDF)"
+    "section": "Chapitres en lecture",
+    "text": "Chapitres en lecture\n\n\n\n\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Propriétés des nombres réels\n17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Suites numériques\n21 théorèmes et propositions, 25 exercices corrigés, cobweb, descente de gradient, chaîne des commandes\n\n\n\nTélécharger les chapitres I et II (PDF)"
   },
   {
     "objectID": "manuels/analyse-1/index.html#programme",
@@ -137,7 +144,7 @@
     "href": "manuels/analyse-1/index.html#figures-déjà-disponibles",
     "title": "Analyse I",
     "section": "Figures déjà disponibles",
-    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nLa dichotomie et le prix d’équilibre\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
+    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nLe cobweb, ou la stabilité d’un marché\nLa dichotomie et le prix d’équilibre\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
   },
   {
     "objectID": "parcours.html",

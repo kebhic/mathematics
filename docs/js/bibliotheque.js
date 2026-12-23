@@ -84,6 +84,16 @@ const FIG={
    P.texte('demande D(p)',P.X(3.1)+8,P.Y(100/4.1)-4,C.prune);P.texte('offre S(p)',P.X(2.4)+10,P.Y(4.8)+18,C.vert);
    o.dire(`Après ${k} étape${k>1?'s':''} : ${nb(a,4)} ≤ p* ≤ ${nb(b,4)}. Longueur : 10/2<sup>${k}</sup> = ${nb(b-a,4)}. Valeur exacte : ${nb(pe,4)}.`);});
   jouer(o.q('button'),s=>{o.q('input').value=Math.round(10*s);maj();},7000);},
+ cobweb(el){const o=cadre(el,curs('d','pente de l’offre δ',1,6,.5,2)+curs('p','prix de départ',11,20,.5,20)+curs('k','années',0,12,1,4)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Toile d’araignée : demande, offre et prix successifs.');
+  const P=Plan(o.cv,4,25,-2,92,.55);
+  const maj=lancer(el,o,()=>{P.prep();const d=o.v('d'),k=o.v('k'),D=p=>100-4*p,S=p=>40+d*(p-15);let p=o.v('p'),l=[p];
+   P.ligne(4,0,26,0,C.axe);P.courbe(D,4,25,C.prune);P.courbe(S,4,25,C.vert);P.ligne(15,0,15,40,C.vert,1.2,[5,5]);
+   for(let i=0;i<k;i++){const q=S(p),n=(100-q)/4;P.ligne(p,D(p),p,q,C.rouge,1.8);P.ligne(p,q,n,q,C.rouge,1.8);p=n;l.push(p);}
+   P.point(l[0],D(l[0]),C.rouge,5);P.point(15,40,C.vert,5);P.texte('demande',P.X(5.4)+6,P.Y(100-4*5.4)-6,C.prune);P.texte('offre',P.X(5)+4,P.Y(S(5))-10,C.vert);P.texte('p* = 15',P.X(15)+6,P.Y(2),C.vert);
+   const r=nb(-d/4,3),m=d<4?'<strong>Stable</strong> : |a| &lt; 1, le prix revient vers 15.':d>4?'<strong>Instable</strong> : |a| &gt; 1, le prix s’éloigne de 15.':'<strong>Cas limite</strong> : a = −1, le prix oscille sans fin entre deux valeurs.';
+   o.dire(`Raison a = −δ/β = ${r}. Prix : ${l.slice(0,5).map(x=>nb(x,2)).join(' ; ')}${l.length>5?' ; …':'.'} ${m}`);});
+  const kk=el.querySelector('input[name=k]');jouer(o.q('button'),s=>{kk.value=Math.round(12*s);maj();},7000);},
  tangente(el){const f=x=>Math.log(x),x0=1.5,o=cadre(el,curs('h','h',.02,3,.02,2.2)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','La sécante tend vers la tangente à la courbe du logarithme.');
   const P=Plan(o.cv,-.4,5.4,-1.1,2.1,.46);

@@ -12,13 +12,14 @@ année. Les **prolongements** sont les ajouts propres à ce manuel. Les
 **applications** relient chaque chapitre à l'économie, à la statistique
 ou à l'apprentissage automatique.
 
-## Chapitre I en lecture
+## Chapitres en lecture
 
-Le premier chapitre, « Propriétés des nombres réels », est rédigé : 7 définitions,
-17 théorèmes et propositions démontrés, 28 exercices corrigés, deux interrogations,
-un examen et un problème de synthèse.
+| Chapitre | Contenu |
+|:--|:--|
+| I. Propriétés des nombres réels | 17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème |
+| II. Suites numériques | 21 théorèmes et propositions, 25 exercices corrigés, cobweb, descente de gradient, chaîne des commandes |
 
-[Télécharger le chapitre I (PDF)](../../telechargements/Analyse-I_chapitre-1.pdf){.action}
+[Télécharger les chapitres I et II (PDF)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 
@@ -30,6 +31,7 @@ un examen et un problème de synthèse.
 ## Figures déjà disponibles
 
 - [La limite d'une suite et le rôle de $\varepsilon$](../../figures/index.qmd#limite-dune-suite)
+- [Le cobweb, ou la stabilité d'un marché](../../figures/index.qmd#cobweb)
 - [La dichotomie et le prix d'équilibre](../../figures/index.qmd#dichotomie)
 - [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
 - [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)

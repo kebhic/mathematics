@@ -66,6 +66,41 @@ print(max(n for n in range(1, 1001) if 1 / n >= eps) + 1)
 ```
 :::
 
+## Cobweb
+
+**Question.** Un marché agricole revient-il toujours vers son prix d'équilibre ?
+
+Les producteurs décident d'après le prix de l'année passée. Demande : $D_t=\alpha-\beta p_t$.
+Offre : $S_t=\gamma+\delta p_{t-1}$. L'égalité $D_t=S_t$ donne
+$$p_t=\frac{\alpha-\gamma}{\beta}-\frac{\delta}{\beta}\,p_{t-1},\qquad
+p_t-p^*=\left(-\frac{\delta}{\beta}\right)^{t}(p_0-p^*).$$
+Le prix converge pour tout $p_0$ si et seulement si $\delta<\beta$.
+
+::: {.figure-vive data-figure="cobweb"}
+:::
+
+**À la main** : avec $D=100-4p$ et $S=10+2p_{-1}$, on a $p_t=22{,}5-0{,}5\,p_{t-1}$ et
+$p^*=15$. À partir de $20$ : $12{,}5$ ; $16{,}25$ ; $14{,}375$ ; $15{,}3125$. L'écart à $15$ est
+divisé par $2$ chaque année.
+
+::: {.panel-tabset}
+### R
+```r
+p <- 20
+for (t in 1:4) p[t + 1] <- 22.5 - 0.5 * p[t]
+p
+#> [1] 20.0000 12.5000 16.2500 14.3750 15.3125
+```
+### Python
+```python
+p = [20]
+for _ in range(4):
+    p.append(22.5 - 0.5 * p[-1])
+print(p)
+#> [20, 12.5, 16.25, 14.375, 15.3125]
+```
+:::
+
 ## Dichotomie
 
 **Question.** Comment approcher un prix d'équilibre avec une précision garantie ?
