@@ -21,11 +21,11 @@ ou à l'apprentissage automatique.
 | [III. Limites et continuité](../../telechargements/Analyse-I.pdf#page=99) | 16 théorèmes et propositions, 34 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Dérivation](../../telechargements/Analyse-I.pdf#page=141) | 19 théorèmes et propositions, 37 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Fonctions élémentaires](../../telechargements/Analyse-I.pdf#page=183) | 11 théorèmes et propositions, 21 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Développements limités](../../telechargements/Analyse-I.pdf#page=209) | 8 théorèmes et propositions, 30 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Intégrales](../../telechargements/Analyse-I.pdf#page=239) | 10 théorèmes et propositions, 35 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Équations différentielles](../../telechargements/Analyse-I.pdf#page=275) | 8 théorèmes et propositions, 31 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Développements limités](../../telechargements/Analyse-I.pdf#page=211) | 8 théorèmes et propositions, 30 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Intégrales](../../telechargements/Analyse-I.pdf#page=241) | 10 théorèmes et propositions, 35 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Équations différentielles](../../telechargements/Analyse-I.pdf#page=277) | 8 théorèmes et propositions, 31 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 311 pages)](../../telechargements/Analyse-I.pdf){.action}
+[Télécharger le manuel (PDF, 313 pages)](../../telechargements/Analyse-I.pdf){.action}
 
 ## Programme
 

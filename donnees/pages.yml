@@ -139,79 +139,79 @@ pages:
     - titre: Les réciproques des fonctions trigonométriques
       page: 191
     - titre: Du score à la probabilité
-      page: 192
+      page: 193
     - titre: Tableau récapitulatif des méthodes
-      page: 194
+      page: 195
     - titre: Exercices corrigés
-      page: 194
+      page: 195
     - titre: Exercices complémentaires
-      page: 197
+      page: 198
     - titre: Banque d'exercices et de sujets
       page: 203
   - num: VI
-    page: 209
+    page: 211
     sections:
     - titre: Comparer deux fonctions
-      page: 210
+      page: 212
     - titre: Développer
-      page: 211
-    - titre: Calculer des développements
       page: 213
+    - titre: Calculer des développements
+      page: 216
     - titre: Étudier une fonction
-      page: 215
-    - titre: 'Approcher : économie et statistique'
       page: 217
+    - titre: 'Approcher : économie et statistique'
+      page: 219
     - titre: Tableau récapitulatif des méthodes
-      page: 220
+      page: 222
     - titre: Exercices corrigés
-      page: 220
+      page: 222
     - titre: Exercices complémentaires
-      page: 227
+      page: 229
     - titre: Banque d'exercices et de sujets
-      page: 233
+      page: 235
   - num: VII
-    page: 239
+    page: 241
     sections:
     - titre: Construire l'intégrale
-      page: 240
-    - titre: Propriétés
       page: 242
-    - titre: Le théorème fondamental
+    - titre: Propriétés
       page: 244
-    - titre: Intégrer jusqu'à l'infini
+    - titre: Le théorème fondamental
       page: 246
+    - titre: Intégrer jusqu'à l'infini
+      page: 248
     - titre: Calculer quand il n'y a pas de formule
-      page: 247
-    - titre: L'intégrale au travail
       page: 249
-    - titre: Tableau récapitulatif des méthodes
+    - titre: L'intégrale au travail
       page: 251
+    - titre: Tableau récapitulatif des méthodes
+      page: 253
     - titre: Exercices corrigés
-      page: 252
+      page: 254
     - titre: Exercices complémentaires
-      page: 261
+      page: 263
     - titre: Banque d'exercices et de sujets
-      page: 269
+      page: 271
   - num: VIII
-    page: 275
+    page: 277
     sections:
     - titre: Une pente en chaque point
-      page: 276
-    - titre: Équations du premier ordre
       page: 278
-    - titre: Équations linéaires du second ordre
+    - titre: Équations du premier ordre
       page: 280
-    - titre: Prévoir sans résoudre
+    - titre: Équations linéaires du second ordre
       page: 282
+    - titre: Prévoir sans résoudre
+      page: 284
     - titre: Avancer pas à pas
-      page: 283
-    - titre: Quatre dynamiques économiques
       page: 285
+    - titre: Quatre dynamiques économiques
+      page: 287
     - titre: Tableau récapitulatif des méthodes
-      page: 288
+      page: 290
     - titre: Exercices corrigés
-      page: 288
+      page: 290
     - titre: Exercices complémentaires
-      page: 294
+      page: 296
     - titre: Banque d'exercices et de sujets
-      page: 301
+      page: 303
