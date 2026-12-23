@@ -94,6 +94,17 @@ const FIG={
    const r=nb(-d/4,3),m=d<4?'<strong>Stable</strong> : |a| &lt; 1, le prix revient vers 15.':d>4?'<strong>Instable</strong> : |a| &gt; 1, le prix s’éloigne de 15.':'<strong>Cas limite</strong> : a = −1, le prix oscille sans fin entre deux valeurs.';
    o.dire(`Raison a = −δ/β = ${r}. Prix : ${l.slice(0,5).map(x=>nb(x,2)).join(' ; ')}${l.length>5?' ; …':'.'} ${m}`);});
   const kk=el.querySelector('input[name=k]');jouer(o.q('button'),s=>{kk.value=Math.round(12*s);maj();},7000);},
+ gradient(el){const o=cadre(el,curs('h','pas η',.01,.16,.005,.1)+curs('m','inertie μ',0,.9,.05,0)+curs('k','étapes',0,20,1,4)+'<button type="button">Animer</button>');
+  o.cv.setAttribute('aria-label','Descente de gradient sur la fonction J : points successifs et pente finale.');
+  const B=29/14,J=b=>7*b*b-29*b+31,P=Plan(o.cv,-1.2,5.4,-6,62,.52);
+  const maj=lancer(el,o,()=>{P.prep();const h=o.v('h'),m=o.v('m'),k=o.v('k'),l=[0];let a=0,b=0;
+   for(let i=0;i<k;i++){const n=b-h*(14*b-29)+m*(b-a);a=b;b=n;l.push(b);}
+   P.ligne(-2,0,6,0,C.axe);P.ligne(B,0,B,J(B),C.vert,1.2,[5,5]);P.courbe(J,-1.2,5.4,C.prune);
+   for(let i=1;i<l.length;i++)P.ligne(l[i-1],J(l[i-1]),l[i],J(l[i]),C.or,1.4);
+   l.forEach((x,i)=>P.point(x,J(x),i?C.rouge:C.or,i===l.length-1?5.5:3.5));P.point(B,J(B),C.vert,4);P.texte('J(β)',P.X(-.85),P.Y(J(-.75))+4,C.prune);P.texte('β̂',P.X(B)-5,P.Y(-4.5),C.vert);
+   const s=14*h,lim=2*(1+m),t=s<lim-1e-9?'<strong>Converge</strong>':Math.abs(s-lim)<1e-9?'<strong>Cas limite</strong>':'<strong>Diverge</strong>';
+   o.dire(`${t} : 14η = ${nb(s,2)}, limite 2(1+μ) = ${nb(lim,2)}. Après ${k} étape${k>1?'s':''}, β = ${Math.abs(b)<1e6?nb(b,4):'hors du cadre'} ; solution exacte 29/14 = ${nb(B,4)}.`);});
+  const kk=el.querySelector('input[name=k]');jouer(o.q('button'),s=>{kk.value=Math.round(20*s);maj();},8000);},
  tangente(el){const f=x=>Math.log(x),x0=1.5,o=cadre(el,curs('h','h',.02,3,.02,2.2)+'<button type="button">Animer</button>');
   o.cv.setAttribute('aria-label','La sécante tend vers la tangente à la courbe du logarithme.');
   const P=Plan(o.cv,-.4,5.4,-1.1,2.1,.46);

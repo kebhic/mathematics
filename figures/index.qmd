@@ -101,6 +101,43 @@ print(p)
 ```
 :::
 
+## Descente de gradient
+
+**Question.** Comment une machine trouve-t-elle la meilleure droite, et pourquoi échoue-t-elle parfois ?
+
+On ajuste $y=\beta x$ sur les points $(1,2)$, $(2,3)$, $(3,7)$. On minimise
+$$J(\beta)=\frac12\sum_i(y_i-\beta x_i)^2=7\beta^2-29\beta+31,\qquad J'(\beta)=14\beta-29.$$
+La solution exacte est $\hat\beta=\frac{29}{14}$. L'algorithme descend la pente avec un pas $\eta$,
+et garde une part $\mu$ de son élan :
+$$\beta_{n+1}=\beta_n-\eta J'(\beta_n)+\mu(\beta_n-\beta_{n-1}).$$
+Pour $0\le\mu<1$, il converge si et seulement si $0<14\,\eta<2(1+\mu)$. Sans élan, la limite est
+$\eta<\frac17$.
+
+::: {.figure-vive data-figure="gradient"}
+:::
+
+**À la main**, avec $\eta=0{,}1$ et $\mu=0$ : $\beta_{n+1}=-0{,}4\,\beta_n+2{,}9$, d'où $0$ ; $2{,}9$ ;
+$1{,}74$ ; $2{,}204$ ; $2{,}0184$.
+
+::: {.panel-tabset}
+### R
+```r
+x <- c(1, 2, 3); y <- c(2, 3, 7); b <- 0
+for (n in 1:4) b[n + 1] <- b[n] - 0.1 * sum(x * (b[n] * x - y))
+round(b, 4)
+#> [1] 0.0000 2.9000 1.7400 2.2040 2.0184
+```
+### Python
+```python
+x, y, b = [1, 2, 3], [2, 3, 7], [0.0]
+for _ in range(4):
+    pente = sum(xi * (b[-1] * xi - yi) for xi, yi in zip(x, y))
+    b.append(b[-1] - 0.1 * pente)
+print([round(v, 4) for v in b])
+#> [0.0, 2.9, 1.74, 2.204, 2.0184]
+```
+:::
+
 ## Dichotomie
 
 **Question.** Comment approcher un prix d'équilibre avec une précision garantie ?

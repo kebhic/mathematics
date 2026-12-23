@@ -32,7 +32,7 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I, chapitres I et II. Six figures animées."
+    "text": "Journal\nDécembre 2026. Algèbre I est achevé et en ligne (942 pages). Architecture de la bibliothèque. Programme d’Analyse I, chapitres I et II. Sept figures animées."
   },
   {
     "objectID": "manuels/index.html",
@@ -91,6 +91,13 @@
     "text": "Cobweb\nQuestion. Un marché agricole revient-il toujours vers son prix d’équilibre ?\nLes producteurs décident d’après le prix de l’année passée. Demande : Dt=α−βptD_t=\\alpha-\\beta p_t. Offre : St=γ+δpt−1S_t=\\gamma+\\delta p_{t-1}. L’égalité Dt=StD_t=S_t donne pt=α−γβ−δβpt−1,pt−p*=(−δβ)t(p0−p*).p_t=\\frac{\\alpha-\\gamma}{\\beta}-\\frac{\\delta}{\\beta}\\,p_{t-1},\\qquad\np_t-p^*=\\left(-\\frac{\\delta}{\\beta}\\right)^{t}(p_0-p^*). Le prix converge pour tout p0p_0 si et seulement si δ&lt;β\\delta&lt;\\beta.\n\n\n\nÀ la main : avec D=100−4pD=100-4p et S=10+2p−1S=10+2p_{-1}, on a pt=22,5−0,5pt−1p_t=22{,}5-0{,}5\\,p_{t-1} et p*=15p^*=15. À partir de 2020 : 12,512{,}5 ; 16,2516{,}25 ; 14,37514{,}375 ; 15,312515{,}3125. L’écart à 1515 est divisé par 22 chaque année.\n\nRPython\n\n\np &lt;- 20\nfor (t in 1:4) p[t + 1] &lt;- 22.5 - 0.5 * p[t]\np\n#&gt; [1] 20.0000 12.5000 16.2500 14.3750 15.3125\n\n\np = [20]\nfor _ in range(4):\n    p.append(22.5 - 0.5 * p[-1])\nprint(p)\n#&gt; [20, 12.5, 16.25, 14.375, 15.3125]"
   },
   {
+    "objectID": "figures/index.html#descente-de-gradient",
+    "href": "figures/index.html#descente-de-gradient",
+    "title": "Figures",
+    "section": "Descente de gradient",
+    "text": "Descente de gradient\nQuestion. Comment une machine trouve-t-elle la meilleure droite, et pourquoi échoue-t-elle parfois ?\nOn ajuste y=βxy=\\beta x sur les points (1,2)(1,2), (2,3)(2,3), (3,7)(3,7). On minimise J(β)=12∑i(yi−βxi)2=7β2−29β+31,J′(β)=14β−29.J(\\beta)=\\frac12\\sum_i(y_i-\\beta x_i)^2=7\\beta^2-29\\beta+31,\\qquad J'(\\beta)=14\\beta-29. La solution exacte est β̂=2914\\hat\\beta=\\frac{29}{14}. L’algorithme descend la pente avec un pas η\\eta, et garde une part μ\\mu de son élan : βn+1=βn−ηJ′(βn)+μ(βn−βn−1).\\beta_{n+1}=\\beta_n-\\eta J'(\\beta_n)+\\mu(\\beta_n-\\beta_{n-1}). Pour 0≤μ&lt;10\\le\\mu&lt;1, il converge si et seulement si 0&lt;14η&lt;2(1+μ)0&lt;14\\,\\eta&lt;2(1+\\mu). Sans élan, la limite est η&lt;17\\eta&lt;\\frac17.\n\n\n\nÀ la main, avec η=0,1\\eta=0{,}1 et μ=0\\mu=0 : βn+1=−0,4βn+2,9\\beta_{n+1}=-0{,}4\\,\\beta_n+2{,}9, d’où 00 ; 2,92{,}9 ; 1,741{,}74 ; 2,2042{,}204 ; 2,01842{,}0184.\n\nRPython\n\n\nx &lt;- c(1, 2, 3); y &lt;- c(2, 3, 7); b &lt;- 0\nfor (n in 1:4) b[n + 1] &lt;- b[n] - 0.1 * sum(x * (b[n] * x - y))\nround(b, 4)\n#&gt; [1] 0.0000 2.9000 1.7400 2.2040 2.0184\n\n\nx, y, b = [1, 2, 3], [2, 3, 7], [0.0]\nfor _ in range(4):\n    pente = sum(xi * (b[-1] * xi - yi) for xi, yi in zip(x, y))\n    b.append(b[-1] - 0.1 * pente)\nprint([round(v, 4) for v in b])\n#&gt; [0.0, 2.9, 1.74, 2.204, 2.0184]"
+  },
+  {
     "objectID": "figures/index.html#dichotomie",
     "href": "figures/index.html#dichotomie",
     "title": "Figures",
@@ -130,7 +137,7 @@
     "href": "manuels/analyse-1/index.html#chapitres-en-lecture",
     "title": "Analyse I",
     "section": "Chapitres en lecture",
-    "text": "Chapitres en lecture\n\n\n\n\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Propriétés des nombres réels\n17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Suites numériques\n21 théorèmes et propositions, 25 exercices corrigés, cobweb, descente de gradient, chaîne des commandes\n\n\n\nTélécharger les chapitres I et II (PDF)"
+    "text": "Chapitres en lecture\n\n\n\n\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Propriétés des nombres réels\n17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Suites numériques\n21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème\n\n\n\nTélécharger les chapitres I et II (PDF)"
   },
   {
     "objectID": "manuels/analyse-1/index.html#programme",
@@ -144,7 +151,7 @@
     "href": "manuels/analyse-1/index.html#figures-déjà-disponibles",
     "title": "Analyse I",
     "section": "Figures déjà disponibles",
-    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nLe cobweb, ou la stabilité d’un marché\nLa dichotomie et le prix d’équilibre\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
+    "text": "Figures déjà disponibles\n\nLa limite d’une suite et le rôle de ε\\varepsilon\nLe cobweb, ou la stabilité d’un marché\nLa descente de gradient\nLa dichotomie et le prix d’équilibre\nDe la sécante à la tangente\nSommes de Riemann et indice de Gini"
   },
   {
     "objectID": "parcours.html",

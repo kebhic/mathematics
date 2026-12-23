@@ -17,7 +17,7 @@ ou à l'apprentissage automatique.
 | Chapitre | Contenu |
 |:--|:--|
 | I. Propriétés des nombres réels | 17 théorèmes et propositions, 28 exercices corrigés, deux interrogations, un examen, un problème |
-| II. Suites numériques | 21 théorèmes et propositions, 25 exercices corrigés, cobweb, descente de gradient, chaîne des commandes |
+| II. Suites numériques | 21 théorèmes et propositions, 40 exercices corrigés, deux interrogations, un examen, un problème |
 
 [Télécharger les chapitres I et II (PDF)](../../telechargements/Analyse-I.pdf){.action}
 
@@ -32,6 +32,7 @@ ou à l'apprentissage automatique.
 
 - [La limite d'une suite et le rôle de $\varepsilon$](../../figures/index.qmd#limite-dune-suite)
 - [Le cobweb, ou la stabilité d'un marché](../../figures/index.qmd#cobweb)
+- [La descente de gradient](../../figures/index.qmd#descente-de-gradient)
 - [La dichotomie et le prix d'équilibre](../../figures/index.qmd#dichotomie)
 - [De la sécante à la tangente](../../figures/index.qmd#sécante-et-tangente)
 - [Sommes de Riemann et indice de Gini](../../figures/index.qmd#sommes-de-riemann)
