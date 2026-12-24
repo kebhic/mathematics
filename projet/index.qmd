@@ -36,4 +36,4 @@ Tous les volumes suivent Algèbre I.
 
 **Décembre 2026.** Algèbre I (942 pages), Analyse I (315 pages) et Algèbre II
 (265 pages) sont en ligne, complets. Analyse II avance : les
-chapitres I à III sont en lecture. Architecture de la bibliothèque. Treize figures animées.
+chapitres I à IV sont en lecture. Architecture de la bibliothèque. Treize figures animées.
