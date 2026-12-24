@@ -1,0 +1,31 @@
+---
+title: "Analyse III"
+description: "Licence 3. Mesurer, prévoir, décider : huit chapitres. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume continue [Analyse II](../analyse-2/index.qmd). Il paraît chapitre par
+chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Intégrales multiples](../../telechargements/Analyse-III.pdf#page=7) | 15 théorèmes, propositions et corollaires, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 29 pages)](../../telechargements/Analyse-III.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Intégrales multiples | Fubini, changement de variables, coordonnées polaires | Loi normale à plusieurs variables, Monte-Carlo |
+| II. Champs, courbes et surfaces | Intégrale le long d'une courbe, formules de Green et de Stokes | Surplus, indice de Divisia |
+| III. Équations différentielles | Théorème de Cauchy et Lipschitz, lemme de Gronwall | Modèle de Solow, épidémies |
+| IV. Systèmes linéaires | Résolvante, portraits de phase | IS-LM dynamique, Leontief dynamique |
+| V. Stabilité | Linéarisation, fonctions de Liapounov, cycles | Cycle de Goodwin, anticipations |
+| VI. Contrôle optimal | Équation d'Euler et Lagrange, principe de Pontriaguine | Modèle de Ramsey, règle de Hotelling |
+| VII. Fonctions holomorphes | Formule de Cauchy, théorème de Liouville | Théorème de d'Alembert et Gauss |
+| VIII. Résidus | Séries de Laurent, calcul d'intégrales | Fonctions caractéristiques, modèles ARMA |

@@ -2,39 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kebhic.github.io/mathematics/projet/index.html</loc>
-    <lastmod>2026-12-24T15:08:17.422Z</lastmod>
+    <lastmod>2026-12-24T15:34:44.241Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/manuels/index.html</loc>
     <lastmod>2026-12-23T16:11:15.266Z</lastmod>
   </url>
   <url>
-    <loc>https://kebhic.github.io/mathematics/manuels/analyse-1/index.html</loc>
-    <lastmod>2026-12-23T20:12:25.593Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kebhic.github.io/mathematics/manuels/algebre-1/index.html</loc>
-    <lastmod>2026-12-23T16:09:52.236Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kebhic.github.io/mathematics/figures/index.html</loc>
-    <lastmod>2026-12-23T18:46:26.430Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kebhic.github.io/mathematics/applications.html</loc>
-    <lastmod>2026-12-23T14:31:39.228Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kebhic.github.io/mathematics/index.html</loc>
-    <lastmod>2026-12-23T14:32:26.061Z</lastmod>
+    <loc>https://kebhic.github.io/mathematics/manuels/analyse-2/index.html</loc>
+    <lastmod>2026-12-24T15:11:36.069Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/manuels/algebre-2/index.html</loc>
     <lastmod>2026-12-24T07:17:28.959Z</lastmod>
   </url>
   <url>
-    <loc>https://kebhic.github.io/mathematics/manuels/analyse-2/index.html</loc>
-    <lastmod>2026-12-24T15:11:36.069Z</lastmod>
+    <loc>https://kebhic.github.io/mathematics/index.html</loc>
+    <lastmod>2026-12-23T14:32:26.061Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/applications.html</loc>
+    <lastmod>2026-12-23T14:31:39.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/figures/index.html</loc>
+    <lastmod>2026-12-23T18:46:26.430Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/manuels/algebre-1/index.html</loc>
+    <lastmod>2026-12-23T16:09:52.236Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/manuels/analyse-1/index.html</loc>
+    <lastmod>2026-12-23T20:12:25.593Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/manuels/analyse-3/index.html</loc>
+    <lastmod>2026-12-24T15:35:34.853Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/parcours.html</loc>
