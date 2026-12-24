@@ -17,8 +17,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 | [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=75) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Formes quadratiques](../../telechargements/Algebre-II.pdf#page=107) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Espaces euclidiens](../../telechargements/Algebre-II.pdf#page=139) | Cours complet : Gram-Schmidt, décomposition QR, projection, moindres carrés, Frisch-Waugh-Lovell, isométries ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 143 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 163 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
