@@ -13,15 +13,16 @@ d'une variable. Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Séries numériques](../../telechargements/Analyse-II.pdf#page=7) | 14 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Suites et séries de fonctions](../../telechargements/Analyse-II.pdf#page=35) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Séries entières](../../telechargements/Analyse-II.pdf#page=63) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Séries de Fourier](../../telechargements/Analyse-II.pdf#page=89) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Intégrales impropres et à paramètre](../../telechargements/Analyse-II.pdf#page=117) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. L'espace à $n$ dimensions](../../telechargements/Analyse-II.pdf#page=145) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. La différentielle](../../telechargements/Analyse-II.pdf#page=173) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Séries numériques](../../telechargements/Analyse-II.pdf#page=9) | 14 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Suites et séries de fonctions](../../telechargements/Analyse-II.pdf#page=37) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Séries entières](../../telechargements/Analyse-II.pdf#page=65) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Séries de Fourier](../../telechargements/Analyse-II.pdf#page=91) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Intégrales impropres et à paramètre](../../telechargements/Analyse-II.pdf#page=119) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. L'espace à $n$ dimensions](../../telechargements/Analyse-II.pdf#page=147) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. La différentielle](../../telechargements/Analyse-II.pdf#page=175) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Fonctions implicites et optimisation](../../telechargements/Analyse-II.pdf#page=205) | Cours complet : 7 théorèmes et propositions ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 207 pages)](../../telechargements/Analyse-II.pdf){.action}
+[Télécharger le manuel (PDF, 227 pages)](../../telechargements/Analyse-II.pdf){.action}
 
 ## Programme
 
