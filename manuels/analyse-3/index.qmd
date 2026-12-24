@@ -15,8 +15,9 @@ chapitre.
 |:--|:--|
 | [I. Intégrales multiples](../../telechargements/Analyse-III.pdf#page=7) | 15 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [II. Champs, courbes et surfaces](../../telechargements/Analyse-III.pdf#page=39) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Équations différentielles](../../telechargements/Analyse-III.pdf#page=67) | 13 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 69 pages)](../../telechargements/Analyse-III.pdf){.action}
+[Télécharger le manuel (PDF, 87 pages)](../../telechargements/Analyse-III.pdf){.action}
 
 ## Programme
 
