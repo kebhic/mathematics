@@ -11,7 +11,7 @@ collections:
     nom: Analyse
     volumes:
       - {titre: "Analyse I", niveau: L1, etat: disponible, pages: 315, lien: manuels/analyse-1/index.html, sujet: "Nombres réels, suites, limites et continuité, dérivation, développements limités, intégrales, équations différentielles"}
-      - {titre: "Analyse II", niveau: L2, etat: prevu, sujet: "Séries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variables"}
+      - {titre: "Analyse II", niveau: L2, etat: preparation, lien: manuels/analyse-2/index.html, sujet: "Séries, suites et séries de fonctions, séries entières et de Fourier, fonctions de plusieurs variables"}
       - {titre: "Analyse III", niveau: L3, etat: prevu, sujet: "Calcul différentiel, intégrales multiples, systèmes différentiels, fonctions d'une variable complexe"}
   - id: geometrie
     nom: Géométrie

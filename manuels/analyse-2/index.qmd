@@ -1,0 +1,31 @@
+---
+title: "Analyse II"
+description: "Licence 2. Huit chapitres, des séries à l'optimisation. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume continue [Analyse I](../analyse-1/index.qmd), qui étudie une fonction
+d'une variable. Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Séries numériques](../../telechargements/Analyse-II.pdf#page=7) | Cours complet : 14 théorèmes, propositions et corollaires ; 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Analyse-II.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Séries numériques | Comparaison, séries alternées, convergence absolue, produit de Cauchy | Valeur actuelle, dette publique, paradoxe de Saint-Pétersbourg |
+| II. Suites et séries de fonctions | Convergence uniforme, échanges de limites, théorème de Weierstrass | Équation de Bellman, réseaux de neurones |
+| III. Séries entières | Rayon de convergence, développements usuels | Fonctions génératrices, filtres ARMA |
+| IV. Séries de Fourier | Théorème de Dirichlet, Parseval, phénomène de Gibbs | Saisonnalité, équation de la chaleur |
+| V. Intégrales impropres et à paramètre | Dériver sous l'intégrale, Gamma, Laplace | Loi normale, loi de Pareto, prix d'une option |
+| VI. L'espace à $n$ dimensions | Normes, compacité, continuité | Choix optimal, équilibre |
+| VII. Différentielle | Règle de la chaîne, jacobienne, formule de Taylor | Élasticités, rétropropagation |
+| VIII. Fonctions implicites et optimisation | Multiplicateurs de Lagrange, conditions de Karush, Kuhn et Tucker | Consommateur, producteur, vraisemblance |
