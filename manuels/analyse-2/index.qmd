@@ -19,8 +19,9 @@ d'une variable. Il paraît chapitre par chapitre.
 | [IV. Séries de Fourier](../../telechargements/Analyse-II.pdf#page=89) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Intégrales impropres et à paramètre](../../telechargements/Analyse-II.pdf#page=117) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. L'espace à $n$ dimensions](../../telechargements/Analyse-II.pdf#page=145) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. La différentielle](../../telechargements/Analyse-II.pdf#page=173) | Cours complet : 11 théorèmes et propositions ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 177 pages)](../../telechargements/Analyse-II.pdf){.action}
+[Télécharger le manuel (PDF, 197 pages)](../../telechargements/Analyse-II.pdf){.action}
 
 ## Programme
 
