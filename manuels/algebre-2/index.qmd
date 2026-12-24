@@ -20,8 +20,9 @@ diagonalisation. Il paraît chapitre par chapitre.
 | [V. Espaces euclidiens](../../telechargements/Algebre-II.pdf#page=139) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Théorème spectral](../../telechargements/Algebre-II.pdf#page=167) | 8 théorèmes et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Espaces hermitiens](../../telechargements/Algebre-II.pdf#page=195) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Valeurs singulières et matrices positives](../../telechargements/Algebre-II.pdf#page=223) | Cours complet : 5 théorèmes et 3 propositions ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 227 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 247 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
