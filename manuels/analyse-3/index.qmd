@@ -1,13 +1,13 @@
 ---
 title: "Analyse III"
-description: "Licence 3. Mesurer, prévoir, décider : huit chapitres. En cours de rédaction."
+description: "Licence 3. Mesurer, prévoir, décider : huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
-Ce volume continue [Analyse II](../analyse-2/index.qmd). Il paraît chapitre par
-chapitre.
+Ce volume continue [Analyse II](../analyse-2/index.qmd). Il est complet : huit
+chapitres, 200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
