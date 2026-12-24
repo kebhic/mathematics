@@ -1,13 +1,14 @@
 ---
 title: "Algèbre II"
-description: "Licence 2. Huit chapitres, de la dualité aux valeurs singulières. En cours de rédaction."
+description: "Licence 2. Huit chapitres, de la dualité aux valeurs singulières."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
 Ce volume continue [Algèbre I](../algebre-1/index.qmd), qui s'arrête à la
-diagonalisation. Il paraît chapitre par chapitre.
+diagonalisation. Chaque chapitre contient le cours, des exercices corrigés et une
+banque de sujets.
 
 ## Lire le manuel
 
@@ -18,11 +19,11 @@ diagonalisation. Il paraît chapitre par chapitre.
 | [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=77) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Formes quadratiques](../../telechargements/Algebre-II.pdf#page=109) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Espaces euclidiens](../../telechargements/Algebre-II.pdf#page=141) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Théorème spectral](../../telechargements/Algebre-II.pdf#page=169) | 8 théorèmes et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Espaces hermitiens](../../telechargements/Algebre-II.pdf#page=197) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Valeurs singulières et matrices positives](../../telechargements/Algebre-II.pdf#page=223) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Théorème spectral](../../telechargements/Algebre-II.pdf#page=171) | 8 théorèmes et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Espaces hermitiens](../../telechargements/Algebre-II.pdf#page=201) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Valeurs singulières et matrices positives](../../telechargements/Algebre-II.pdf#page=227) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 259 pages)](../../telechargements/Algebre-II.pdf){.action}
+[Télécharger le manuel (PDF, 265 pages)](../../telechargements/Algebre-II.pdf){.action}
 
 ## Programme
 
