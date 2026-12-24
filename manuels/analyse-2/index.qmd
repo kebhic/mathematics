@@ -17,8 +17,9 @@ d'une variable. Il paraît chapitre par chapitre.
 | [II. Suites et séries de fonctions](../../telechargements/Analyse-II.pdf#page=35) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Séries entières](../../telechargements/Analyse-II.pdf#page=63) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Séries de Fourier](../../telechargements/Analyse-II.pdf#page=89) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Intégrales impropres et à paramètre](../../telechargements/Analyse-II.pdf#page=117) | Cours complet : 10 théorèmes et propositions ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 119 pages)](../../telechargements/Analyse-II.pdf){.action}
+[Télécharger le manuel (PDF, 139 pages)](../../telechargements/Analyse-II.pdf){.action}
 
 ## Programme
 
