@@ -20,9 +20,9 @@ chapitre.
 | [V. Stabilité, cycles et bifurcations](../../telechargements/Analyse-III.pdf#page=127) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Contrôle optimal](../../telechargements/Analyse-III.pdf#page=157) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Fonctions holomorphes](../../telechargements/Analyse-III.pdf#page=187) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Résidus](../../telechargements/Analyse-III.pdf#page=219) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [VIII. Résidus](../../telechargements/Analyse-III.pdf#page=219) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 245 pages)](../../telechargements/Analyse-III.pdf){.action}
+[Télécharger le manuel (PDF, 257 pages)](../../telechargements/Analyse-III.pdf){.action}
 
 ## Programme
 
