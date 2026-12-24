@@ -14,8 +14,9 @@ d'une variable. Il paraît chapitre par chapitre.
 | Chapitre | Contenu |
 |:--|:--|
 | [I. Séries numériques](../../telechargements/Analyse-II.pdf#page=7) | 14 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Suites et séries de fonctions](../../telechargements/Analyse-II.pdf#page=35) | Cours complet : 9 théorèmes et propositions ; 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 37 pages)](../../telechargements/Analyse-II.pdf){.action}
+[Télécharger le manuel (PDF, 55 pages)](../../telechargements/Analyse-II.pdf){.action}
 
 ## Programme
 
