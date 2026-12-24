@@ -1,13 +1,14 @@
 ---
 title: "Analyse II"
-description: "Licence 2. Huit chapitres, des séries à l'optimisation. En cours de rédaction."
+description: "Licence 2. Huit chapitres, des séries à l'optimisation."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
 Ce volume continue [Analyse I](../analyse-1/index.qmd), qui étudie une fonction
-d'une variable. Il paraît chapitre par chapitre.
+d'une variable. Il est complet : huit chapitres, 200 exercices corrigés et une
+annexe des notations.
 
 ## Lire le manuel
 
@@ -22,7 +23,7 @@ d'une variable. Il paraît chapitre par chapitre.
 | [VII. La différentielle](../../telechargements/Analyse-II.pdf#page=175) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Fonctions implicites et optimisation](../../telechargements/Analyse-II.pdf#page=205) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 237 pages)](../../telechargements/Analyse-II.pdf){.action}
+[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Analyse-II.pdf){.action}
 
 ## Programme
 
