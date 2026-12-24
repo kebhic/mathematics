@@ -13,13 +13,13 @@ diagonalisation. Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Dualité](../../telechargements/Algebre-II.pdf#page=7) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=43) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=75) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Formes quadratiques](../../telechargements/Algebre-II.pdf#page=107) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Espaces euclidiens](../../telechargements/Algebre-II.pdf#page=139) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Théorème spectral](../../telechargements/Algebre-II.pdf#page=167) | 8 théorèmes et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Espaces hermitiens](../../telechargements/Algebre-II.pdf#page=195) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Dualité](../../telechargements/Algebre-II.pdf#page=9) | 8 théorèmes et propositions, 26 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Polynômes d'endomorphismes](../../telechargements/Algebre-II.pdf#page=45) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Réduction de Jordan](../../telechargements/Algebre-II.pdf#page=77) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Formes quadratiques](../../telechargements/Algebre-II.pdf#page=109) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Espaces euclidiens](../../telechargements/Algebre-II.pdf#page=141) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Théorème spectral](../../telechargements/Algebre-II.pdf#page=169) | 8 théorèmes et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Espaces hermitiens](../../telechargements/Algebre-II.pdf#page=197) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Valeurs singulières et matrices positives](../../telechargements/Algebre-II.pdf#page=223) | Cours complet : 5 théorèmes et 3 propositions ; 14 exercices corrigés |
 
 [Télécharger le manuel (PDF, 247 pages)](../../telechargements/Algebre-II.pdf){.action}
