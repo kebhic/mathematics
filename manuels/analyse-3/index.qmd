@@ -13,15 +13,16 @@ chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Intégrales multiples](../../telechargements/Analyse-III.pdf#page=7) | 15 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Champs, courbes et surfaces](../../telechargements/Analyse-III.pdf#page=39) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Équations différentielles](../../telechargements/Analyse-III.pdf#page=67) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Systèmes linéaires](../../telechargements/Analyse-III.pdf#page=97) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Stabilité, cycles et bifurcations](../../telechargements/Analyse-III.pdf#page=125) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Contrôle optimal](../../telechargements/Analyse-III.pdf#page=155) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Fonctions holomorphes](../../telechargements/Analyse-III.pdf#page=185) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Intégrales multiples](../../telechargements/Analyse-III.pdf#page=9) | 15 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Champs, courbes et surfaces](../../telechargements/Analyse-III.pdf#page=41) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Équations différentielles](../../telechargements/Analyse-III.pdf#page=69) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Systèmes linéaires](../../telechargements/Analyse-III.pdf#page=99) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Stabilité, cycles et bifurcations](../../telechargements/Analyse-III.pdf#page=127) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Contrôle optimal](../../telechargements/Analyse-III.pdf#page=157) | 8 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Fonctions holomorphes](../../telechargements/Analyse-III.pdf#page=187) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Résidus](../../telechargements/Analyse-III.pdf#page=219) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 223 pages)](../../telechargements/Analyse-III.pdf){.action}
+[Télécharger le manuel (PDF, 245 pages)](../../telechargements/Analyse-III.pdf){.action}
 
 ## Programme
 
