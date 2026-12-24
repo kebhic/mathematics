@@ -17,9 +17,9 @@ chapitre.
 | [II. Champs, courbes et surfaces](../../telechargements/Analyse-III.pdf#page=39) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Équations différentielles](../../telechargements/Analyse-III.pdf#page=67) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Systèmes linéaires](../../telechargements/Analyse-III.pdf#page=97) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Stabilité, cycles et bifurcations](../../telechargements/Analyse-III.pdf#page=125) | 9 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [V. Stabilité, cycles et bifurcations](../../telechargements/Analyse-III.pdf#page=125) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 149 pages)](../../telechargements/Analyse-III.pdf){.action}
+[Télécharger le manuel (PDF, 159 pages)](../../telechargements/Analyse-III.pdf){.action}
 
 ## Programme
 
