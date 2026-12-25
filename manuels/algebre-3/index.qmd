@@ -13,9 +13,9 @@ chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=7) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=7) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 29 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 39 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
