@@ -13,15 +13,16 @@ chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=7) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Actions de groupes](../../telechargements/Algebre-III.pdf#page=37) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Théorèmes de Sylow](../../telechargements/Algebre-III.pdf#page=67) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=97) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Divisibilité](../../telechargements/Algebre-III.pdf#page=127) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Modules](../../telechargements/Algebre-III.pdf#page=155) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Extensions de corps](../../telechargements/Algebre-III.pdf#page=187) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=9) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Actions de groupes](../../telechargements/Algebre-III.pdf#page=39) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Théorèmes de Sylow](../../telechargements/Algebre-III.pdf#page=69) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=99) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Divisibilité](../../telechargements/Algebre-III.pdf#page=129) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Modules](../../telechargements/Algebre-III.pdf#page=157) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Extensions de corps](../../telechargements/Algebre-III.pdf#page=189) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Théorie de Galois](../../telechargements/Algebre-III.pdf#page=217) | 11 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 219 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
