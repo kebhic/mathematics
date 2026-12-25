@@ -19,8 +19,9 @@ chapitre.
 | [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=97) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Divisibilité](../../telechargements/Algebre-III.pdf#page=127) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Modules](../../telechargements/Algebre-III.pdf#page=155) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Extensions de corps](../../telechargements/Algebre-III.pdf#page=187) | 11 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 191 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 211 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
