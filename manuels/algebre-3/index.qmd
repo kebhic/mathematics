@@ -18,7 +18,7 @@ chapitre.
 | [III. Théorèmes de Sylow](../../telechargements/Algebre-III.pdf#page=67) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=97) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Divisibilité](../../telechargements/Algebre-III.pdf#page=127) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Modules](../../telechargements/Algebre-III.pdf#page=155) | 10 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [VI. Modules](../../telechargements/Algebre-III.pdf#page=155) | 11 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
 [Télécharger le manuel (PDF, 179 pages)](../../telechargements/Algebre-III.pdf){.action}
 
