@@ -16,9 +16,9 @@ chapitre.
 | [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=7) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [II. Actions de groupes](../../telechargements/Algebre-III.pdf#page=37) | 13 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Théorèmes de Sylow](../../telechargements/Algebre-III.pdf#page=67) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=97) | 9 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [IV. Anneaux et idéaux](../../telechargements/Algebre-III.pdf#page=97) | 9 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 119 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 131 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
