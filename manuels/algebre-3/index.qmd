@@ -1,0 +1,31 @@
+---
+title: "Algèbre III"
+description: "Licence 3. Classer, calculer, résoudre avec des symétries : huit chapitres. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume continue [Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par
+chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Groupes quotients](../../telechargements/Algebre-III.pdf#page=7) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 29 pages)](../../telechargements/Algebre-III.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Groupes quotients | Sous-groupes distingués, théorèmes d'isomorphisme, Jordan et Hölder | Chiffre de contrôle, Rubik's Cube |
+| II. Actions de groupes | Orbites, stabilisateurs, formule de Burnside | Compter des motifs, votes symétriques, réseaux de neurones |
+| III. Théorèmes de Sylow | Produits semi-directs, groupes résolubles | Classer les petits groupes, mélanger des cartes |
+| IV. Anneaux et idéaux | Quotients, idéaux premiers et maximaux, restes chinois | RSA rapide, partage de secret |
+| V. Divisibilité | Anneaux euclidiens, principaux, factoriels | Sommes de deux carrés, factorisation |
+| VI. Modules | Forme de Smith, groupes abéliens de type fini | Équations en nombres entiers, cryptographie |
+| VII. Extensions de corps | Éléments algébriques, corps finis, règle et compas | Codes correcteurs, plans d'expérience |
+| VIII. Théorie de Galois | Correspondance de Galois, équation du cinquième degré | Équations sans formule, polygones constructibles |

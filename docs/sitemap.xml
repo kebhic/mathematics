@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kebhic.github.io/mathematics/projet/index.html</loc>
-    <lastmod>2026-12-24T21:50:23.754Z</lastmod>
+    <lastmod>2026-12-25T07:44:41.806Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/manuels/index.html</loc>
@@ -13,24 +13,28 @@
     <lastmod>2026-12-24T15:11:36.069Z</lastmod>
   </url>
   <url>
-    <loc>https://kebhic.github.io/mathematics/manuels/algebre-2/index.html</loc>
-    <lastmod>2026-12-24T07:17:28.959Z</lastmod>
+    <loc>https://kebhic.github.io/mathematics/manuels/algebre-3/index.html</loc>
+    <lastmod>2026-12-25T07:44:42.210Z</lastmod>
   </url>
   <url>
-    <loc>https://kebhic.github.io/mathematics/index.html</loc>
-    <lastmod>2026-12-23T14:32:26.061Z</lastmod>
-  </url>
-  <url>
-    <loc>https://kebhic.github.io/mathematics/applications.html</loc>
-    <lastmod>2026-12-23T14:31:39.228Z</lastmod>
+    <loc>https://kebhic.github.io/mathematics/manuels/algebre-1/index.html</loc>
+    <lastmod>2026-12-23T16:09:52.236Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/figures/index.html</loc>
     <lastmod>2026-12-23T18:46:26.430Z</lastmod>
   </url>
   <url>
-    <loc>https://kebhic.github.io/mathematics/manuels/algebre-1/index.html</loc>
-    <lastmod>2026-12-23T16:09:52.236Z</lastmod>
+    <loc>https://kebhic.github.io/mathematics/applications.html</loc>
+    <lastmod>2026-12-23T14:31:39.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/index.html</loc>
+    <lastmod>2026-12-23T14:32:26.061Z</lastmod>
+  </url>
+  <url>
+    <loc>https://kebhic.github.io/mathematics/manuels/algebre-2/index.html</loc>
+    <lastmod>2026-12-24T07:17:28.959Z</lastmod>
   </url>
   <url>
     <loc>https://kebhic.github.io/mathematics/manuels/analyse-1/index.html</loc>
