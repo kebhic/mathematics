@@ -1,0 +1,31 @@
+---
+title: "Topologie I"
+description: "Licence 3. Proche, à la limite, sans trou, d'un seul morceau : huit chapitres. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Analyse I](../analyse-1/index.qmd) et
+[Analyse II](../analyse-2/index.qmd). Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Espaces métriques](../../telechargements/Topologie-I.pdf#page=7) | 8 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Topologie-I.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Espaces métriques | Distances, normes, boules | Distances entre données, plus proches voisins |
+| II. Ouverts et fermés | Intérieur, adhérence, suites, densité | Frontière d'un ensemble de production |
+| III. Continuité | Limites, homéomorphismes, fonctions lipschitziennes | Stabilité d'un modèle face aux erreurs de mesure |
+| IV. Compacité | Bolzano-Weierstrass, Borel-Lebesgue, théorème de Heine | Existence d'un optimum |
+| V. Complétude | Suites de Cauchy, point fixe de Banach, théorème de Baire | Équation de Bellman, PageRank |
+| VI. Connexité | Valeurs intermédiaires, connexité par arcs | Existence d'un prix d'équilibre |
+| VII. Espaces de fonctions | Normes équivalentes, convergence uniforme, Ascoli, Stone-Weierstrass | Approximation par réseaux de neurones |
+| VIII. Points fixes et équilibres | Brouwer, Kakutani, correspondances | Équilibre de Nash, équilibre général |
