@@ -20,9 +20,9 @@ chapitre.
 | [V. Divisibilité](../../telechargements/Algebre-III.pdf#page=129) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Modules](../../telechargements/Algebre-III.pdf#page=157) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Extensions de corps](../../telechargements/Algebre-III.pdf#page=189) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Théorie de Galois](../../telechargements/Algebre-III.pdf#page=217) | 10 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [VIII. Théorie de Galois](../../telechargements/Algebre-III.pdf#page=217) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 247 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
