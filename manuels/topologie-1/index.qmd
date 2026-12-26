@@ -20,9 +20,9 @@ Ce volume suppose connus [Analyse I](../analyse-1/index.qmd) et
 | [V. Complétude](../../telechargements/Topologie-I.pdf#page=121) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Connexité](../../telechargements/Topologie-I.pdf#page=149) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Espaces de fonctions](../../telechargements/Topologie-I.pdf#page=175) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Points fixes et équilibres](../../telechargements/Topologie-I.pdf#page=203) | 11 théorèmes et propositions, 14 exercices corrigés |
+| [VIII. Points fixes et équilibres](../../telechargements/Topologie-I.pdf#page=203) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 225 pages)](../../telechargements/Topologie-I.pdf){.action}
+[Télécharger le manuel (PDF, 235 pages)](../../telechargements/Topologie-I.pdf){.action}
 
 ## Programme
 
