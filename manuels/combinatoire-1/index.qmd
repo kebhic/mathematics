@@ -1,0 +1,31 @@
+---
+title: "Combinatoire I"
+description: "Licence 2. Compter sans énumérer : listes, permutations, coefficients binomiaux, récurrences, séries génératrices. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
+[Analyse I](../analyse-1/index.qmd). Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Compter](../../telechargements/Combinatoire-I.pdf#page=7) | 10 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Combinatoire-I.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Compter | Somme, produit, bijections, listes, arrangements, permutations | Mots de passe, plans d'expérience, tournées |
+| II. Coefficients binomiaux | Combinaisons, triangle de Pascal, formule du binôme, double comptage | Loi binomiale, tirages, loteries |
+| III. Tiroirs et inclusion-exclusion | Principe des tiroirs, crible, dérangements, surjections | Collisions de hachage, anniversaires, appariements au hasard |
+| IV. Partages | Combinaisons avec répétition, partitions d'un ensemble, partitions d'un entier | Allocation de ressources, classification, segmentation |
+| V. Récurrences | Récurrences linéaires, équation caractéristique, diviser pour régner | Coût d'un algorithme, intérêts composés, dynamique d'une population |
+| VI. Séries génératrices | Séries formelles, résolution de récurrences, nombres de Catalan | Rendre la monnaie, files d'attente, arbres |
+| VII. Séries génératrices exponentielles | Objets étiquetés, permutations et cycles, formule exponentielle | Mélanges de cartes, records, structures aléatoires |
+| VIII. Compter approximativement | Formule de Stirling, ordres de grandeur, entropie | Compression, codes, explosion combinatoire |
