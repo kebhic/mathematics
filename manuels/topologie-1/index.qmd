@@ -13,15 +13,16 @@ Ce volume suppose connus [Analyse I](../analyse-1/index.qmd) et
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Espaces métriques](../../telechargements/Topologie-I.pdf#page=7) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Ouverts et fermés](../../telechargements/Topologie-I.pdf#page=37) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Continuité](../../telechargements/Topologie-I.pdf#page=65) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Compacité](../../telechargements/Topologie-I.pdf#page=93) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Complétude](../../telechargements/Topologie-I.pdf#page=119) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Connexité](../../telechargements/Topologie-I.pdf#page=147) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Espaces de fonctions](../../telechargements/Topologie-I.pdf#page=173) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Espaces métriques](../../telechargements/Topologie-I.pdf#page=9) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Ouverts et fermés](../../telechargements/Topologie-I.pdf#page=39) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Continuité](../../telechargements/Topologie-I.pdf#page=67) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Compacité](../../telechargements/Topologie-I.pdf#page=95) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Complétude](../../telechargements/Topologie-I.pdf#page=121) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Connexité](../../telechargements/Topologie-I.pdf#page=149) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Espaces de fonctions](../../telechargements/Topologie-I.pdf#page=175) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Points fixes et équilibres](../../telechargements/Topologie-I.pdf#page=203) | 11 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 205 pages)](../../telechargements/Topologie-I.pdf){.action}
+[Télécharger le manuel (PDF, 225 pages)](../../telechargements/Topologie-I.pdf){.action}
 
 ## Programme
 
