@@ -1,0 +1,31 @@
+---
+title: "Géométrie I"
+description: "Licence 2. Points, droites, convexes, angles, coniques, polyèdres : huit chapitres. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connu [Algèbre I](../algebre-1/index.qmd) et se lit en même
+temps qu'[Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Espaces affines](../../telechargements/Geometrie-I.pdf#page=7) | 11 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Geometrie-I.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Espaces affines | Points et vecteurs, barycentres, repères | Mélanges, portefeuilles, coordonnées barycentriques |
+| II. Applications affines | Translations, homothéties, projections, symétries | Changements d'unités et d'indices, transformations d'images |
+| III. Convexité | Enveloppe convexe, Carathéodory, séparation par un hyperplan | Ensembles de production, frontière efficiente, classification linéaire |
+| IV. Géométrie euclidienne | Produit scalaire, distances, angles, projection orthogonale | Les moindres carrés comme projection, corrélation et cosinus |
+| V. Isométries | Rotations, réflexions, classification dans le plan et l'espace | L'ACP comme rotation, superposition de deux nuages de points |
+| VI. Coniques et quadriques | Ellipse, hyperbole, parabole, réduction | Ellipses de confiance, courbes d'indifférence quadratiques |
+| VII. Polyèdres | Sommets, faces, formule d'Euler, polyèdres convexes | La programmation linéaire vue géométriquement |
+| VIII. Géométrie projective | Droite et plan projectifs, perspective, birapport | Homographies et vision par ordinateur |

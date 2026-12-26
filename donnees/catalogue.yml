@@ -16,7 +16,7 @@ collections:
   - id: geometrie
     nom: Géométrie
     volumes:
-      - {titre: "Géométrie I", niveau: L2, etat: prevu, sujet: "Géométrie affine, euclidienne et projective, coniques, convexité"}
+      - {titre: "Géométrie I", niveau: L2, etat: preparation, lien: manuels/geometrie-1/index.html, sujet: "Géométrie affine, euclidienne et projective, coniques, convexité"}
       - {titre: "Géométrie II", niveau: L3, etat: prevu, sujet: "Courbes et surfaces, courbure, première et seconde forme fondamentale"}
       - {titre: "Géométrie III", niveau: M1, etat: prevu, sujet: "Variétés, géométrie riemannienne, géométrie de l'information"}
   - id: topologie
