@@ -6,7 +6,7 @@ collections:
     volumes:
       - {titre: "Algèbre I", niveau: L1, etat: disponible, pages: 942, lien: manuels/algebre-1/index.html, sujet: "Ensembles et structures, espaces vectoriels, complexes, polynômes, matrices, systèmes, diagonalisation"}
       - {titre: "Algèbre II", niveau: L2, etat: disponible, pages: 265, lien: manuels/algebre-2/index.html, sujet: "Dualité, réduction de Jordan, formes quadratiques, espaces euclidiens et hermitiens, valeurs singulières"}
-      - {titre: "Algèbre III", niveau: L3, etat: preparation, lien: manuels/algebre-3/index.html, sujet: "Groupes, anneaux, corps, modules, introduction à la théorie de Galois"}
+      - {titre: "Algèbre III", niveau: L3, etat: disponible, pages: 251, lien: manuels/algebre-3/index.html, sujet: "Groupes, anneaux, corps, modules, introduction à la théorie de Galois"}
   - id: analyse
     nom: Analyse
     volumes:

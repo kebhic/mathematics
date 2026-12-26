@@ -1,13 +1,13 @@
 ---
 title: "Algèbre III"
-description: "Licence 3. Classer, calculer, résoudre avec des symétries : huit chapitres. En cours de rédaction."
+description: "Licence 3. Classer, calculer, résoudre avec des symétries : huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
-Ce volume continue [Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par
-chapitre.
+Ce volume continue [Algèbre II](../algebre-2/index.qmd). Il est complet : huit
+chapitres, 200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
@@ -22,7 +22,7 @@ chapitre.
 | [VII. Extensions de corps](../../telechargements/Algebre-III.pdf#page=189) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Théorie de Galois](../../telechargements/Algebre-III.pdf#page=217) | 10 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 247 pages)](../../telechargements/Algebre-III.pdf){.action}
+[Télécharger le manuel (PDF, 251 pages)](../../telechargements/Algebre-III.pdf){.action}
 
 ## Programme
 
