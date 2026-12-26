@@ -36,4 +36,4 @@ Tous les volumes suivent Algèbre I.
 
 **Décembre 2026.** Algèbre I (942 pages), Algèbre II (265 pages), Analyse I
 (315 pages), Analyse II (239 pages), Analyse III (259 pages) et Algèbre III
-(251 pages) sont en ligne, complets. Topologie I avance : les chapitres I à II sont en lecture. Architecture de la bibliothèque. Treize figures animées.
+(251 pages) sont en ligne, complets. Topologie I avance : les chapitres I à III sont en lecture. Architecture de la bibliothèque. Treize figures animées.
