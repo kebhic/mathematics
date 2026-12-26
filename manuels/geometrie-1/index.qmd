@@ -1,13 +1,14 @@
 ---
 title: "Géométrie I"
-description: "Licence 2. Points, droites, convexes, angles, coniques, polyèdres : huit chapitres. En cours de rédaction."
+description: "Licence 2. Points, droites, convexes, angles, coniques, polyèdres, perspective : huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
 Ce volume suppose connu [Algèbre I](../algebre-1/index.qmd) et se lit en même
-temps qu'[Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par chapitre.
+temps qu'[Algèbre II](../algebre-2/index.qmd). Il est complet : huit chapitres,
+200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
@@ -21,8 +22,9 @@ temps qu'[Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par chapitre
 | [VI. Coniques et quadriques](../../telechargements/Geometrie-I.pdf#page=161) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Polyèdres](../../telechargements/Geometrie-I.pdf#page=191) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Géométrie projective](../../telechargements/Geometrie-I.pdf#page=219) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [Annexe. Notations et conventions](../../telechargements/Geometrie-I.pdf#page=253) | Les notations par chapitre, les lettres qui changent de sens, ce que l'on suppose connu |
 
-[Télécharger le manuel (PDF, 253 pages)](../../telechargements/Geometrie-I.pdf){.action}
+[Télécharger le manuel (PDF, 257 pages)](../../telechargements/Geometrie-I.pdf){.action}
 
 ## Programme
 
