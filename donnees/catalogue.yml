@@ -22,7 +22,7 @@ collections:
   - id: topologie
     nom: Topologie
     volumes:
-      - {titre: "Topologie I", niveau: L3, etat: preparation, lien: manuels/topologie-1/index.html, sujet: "Espaces métriques, compacité, complétude, points fixes"}
+      - {titre: "Topologie I", niveau: L3, etat: disponible, pages: 239, lien: manuels/topologie-1/index.html, sujet: "Espaces métriques, compacité, complétude, points fixes"}
       - {titre: "Topologie II", niveau: M1, etat: prevu, sujet: "Topologie générale, connexité, espaces de fonctions"}
       - {titre: "Topologie III", niveau: M2, etat: prevu, sujet: "Homotopie, homologie, topologie des données"}
   - id: combinatoire

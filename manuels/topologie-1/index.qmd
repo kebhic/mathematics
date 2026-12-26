@@ -1,13 +1,14 @@
 ---
 title: "Topologie I"
-description: "Licence 3. Proche, à la limite, sans trou, d'un seul morceau : huit chapitres. En cours de rédaction."
+description: "Licence 3. Proche, à la limite, sans trou, d'un seul morceau : huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
 Ce volume suppose connus [Analyse I](../analyse-1/index.qmd) et
-[Analyse II](../analyse-2/index.qmd). Il paraît chapitre par chapitre.
+[Analyse II](../analyse-2/index.qmd). Il est complet : huit chapitres,
+200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
@@ -21,8 +22,9 @@ Ce volume suppose connus [Analyse I](../analyse-1/index.qmd) et
 | [VI. Connexité](../../telechargements/Topologie-I.pdf#page=149) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Espaces de fonctions](../../telechargements/Topologie-I.pdf#page=175) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Points fixes et équilibres](../../telechargements/Topologie-I.pdf#page=203) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [Annexe. Notations et conventions](../../telechargements/Topologie-I.pdf#page=235) | Les notations par chapitre, les lettres qui changent de sens, ce que l'on suppose connu |
 
-[Télécharger le manuel (PDF, 235 pages)](../../telechargements/Topologie-I.pdf){.action}
+[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Topologie-I.pdf){.action}
 
 ## Programme
 
