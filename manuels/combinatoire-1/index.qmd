@@ -18,9 +18,9 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 | [III. Tiroirs et inclusion-exclusion](../../telechargements/Combinatoire-I.pdf#page=63) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Partages](../../telechargements/Combinatoire-I.pdf#page=91) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Récurrences](../../telechargements/Combinatoire-I.pdf#page=119) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Séries génératrices](../../telechargements/Combinatoire-I.pdf#page=147) | 9 théorèmes et propositions, 14 exercices corrigés |
+| [VI. Séries génératrices](../../telechargements/Combinatoire-I.pdf#page=147) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 169 pages)](../../telechargements/Combinatoire-I.pdf){.action}
+[Télécharger le manuel (PDF, 179 pages)](../../telechargements/Combinatoire-I.pdf){.action}
 
 ## Programme
 
