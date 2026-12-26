@@ -14,8 +14,9 @@ temps qu'[Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par chapitre
 | Chapitre | Contenu |
 |:--|:--|
 | [I. Espaces affines](../../telechargements/Geometrie-I.pdf#page=7) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Applications affines](../../telechargements/Geometrie-I.pdf#page=35) | 14 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 37 pages)](../../telechargements/Geometrie-I.pdf){.action}
+[Télécharger le manuel (PDF, 61 pages)](../../telechargements/Geometrie-I.pdf){.action}
 
 ## Programme
 
