@@ -19,8 +19,9 @@ temps qu'[Algèbre II](../algebre-2/index.qmd). Il paraît chapitre par chapitre
 | [IV. Géométrie euclidienne](../../telechargements/Geometrie-I.pdf#page=101) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Isométries](../../telechargements/Geometrie-I.pdf#page=129) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Coniques et quadriques](../../telechargements/Geometrie-I.pdf#page=159) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Polyèdres](../../telechargements/Geometrie-I.pdf#page=189) | 9 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 193 pages)](../../telechargements/Geometrie-I.pdf){.action}
+[Télécharger le manuel (PDF, 211 pages)](../../telechargements/Geometrie-I.pdf){.action}
 
 ## Programme
 
