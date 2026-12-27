@@ -1,0 +1,31 @@
+---
+title: "Combinatoire II"
+description: "Licence 3. Graphes, arbres, plus courts chemins, coloration, couplages, flots, graphes et matrices. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
+[Combinatoire I](../combinatoire-1/index.qmd). Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Graphes](../../telechargements/Combinatoire-II.pdf#page=7) | 12 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Combinatoire-II.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Graphes | Sommets, arêtes, degrés, chaînes, connexité, graphes bipartis | Réseaux de transport, relations entre agents |
+| II. Arbres | Caractérisations, arbres couvrants, formule de Cayley | Réseau de coût minimal, classification hiérarchique |
+| III. Parcours et plus courts chemins | Largeur, profondeur, Dijkstra, graphes orientés sans circuit | Itinéraires, ordonnancement d'un projet |
+| IV. Circuits eulériens et hamiltoniens | Théorème d'Euler, conditions suffisantes, voyageur de commerce | Tournées de collecte et de livraison |
+| V. Coloration et graphes planaires | Nombre chromatique, formule d'Euler, cinq couleurs | Emplois du temps, attribution de fréquences |
+| VI. Couplages | Graphes bipartis, théorèmes de Hall et de König, mariages stables | Affectation, marchés d'appariement |
+| VII. Flots | Flot maximal et coupe minimale, Ford-Fulkerson | Capacité d'un réseau, transport, tableau entrées-sorties |
+| VIII. Graphes et matrices | Matrice d'adjacence, comptage de chemins, marche au hasard, centralité | Classement de pages, réseaux d'échanges, matrices de voisinage |
