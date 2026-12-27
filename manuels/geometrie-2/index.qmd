@@ -15,9 +15,9 @@ Il paraît chapitre par chapitre.
 | Chapitre | Contenu |
 |:--|:--|
 | [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=7) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=35) | 12 théorèmes et propositions, 14 exercices corrigés |
+| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=35) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 57 pages)](../../telechargements/Geometrie-II.pdf){.action}
+[Télécharger le manuel (PDF, 67 pages)](../../telechargements/Geometrie-II.pdf){.action}
 
 ## Programme
 
