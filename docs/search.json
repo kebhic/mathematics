@@ -32,7 +32,7 @@
     "href": "projet/index.html#journal",
     "title": "Le projet",
     "section": "Journal",
-    "text": "Journal\nDécembre 2026. Algèbre I (942 pages), Algèbre II (265 pages), Analyse I (315 pages), Analyse II (239 pages), Analyse III (259 pages), Algèbre III (251 pages), Topologie I (239 pages), Géométrie I (257 pages) et Combinatoire I (243 pages) sont en ligne, complets. Combinatoire II avance : les chapitres I à III sont en lecture. Architecture de la bibliothèque. Treize figures animées."
+    "text": "Journal\nDécembre 2026. Algèbre I (942 pages), Algèbre II (265 pages), Analyse I (315 pages), Analyse II (239 pages), Analyse III (259 pages), Algèbre III (251 pages), Topologie I (239 pages), Géométrie I (257 pages) et Combinatoire I (243 pages) sont en ligne, complets. Combinatoire II avance : les chapitres I à IV sont en lecture. Architecture de la bibliothèque. Treize figures animées."
   },
   {
     "objectID": "manuels/topologie-1/index.html",
@@ -347,14 +347,14 @@
     "href": "manuels/combinatoire-2/index.html#lire-le-manuel",
     "title": "Combinatoire II",
     "section": "Lire le manuel",
-    "text": "Lire le manuel\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Graphes\n12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Arbres\n12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIII. Parcours et plus courts chemins\n10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\n\nTélécharger le manuel (PDF, 97 pages)"
+    "text": "Lire le manuel\n\n\n\nChapitre\nContenu\n\n\n\n\nI. Graphes\n12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nII. Arbres\n12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIII. Parcours et plus courts chemins\n10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème\n\n\nIV. Cycles eulériens et hamiltoniens\n11 théorèmes et propositions, 14 exercices corrigés\n\n\n\nTélécharger le manuel (PDF, 117 pages)"
   },
   {
     "objectID": "manuels/combinatoire-2/index.html#programme",
     "href": "manuels/combinatoire-2/index.html#programme",
     "title": "Combinatoire II",
     "section": "Programme",
-    "text": "Programme\n\n\n\n\n\n\n\n\nChapitre\nContenu\nApplications\n\n\n\n\nI. Graphes\nSommets, arêtes, degrés, chaînes, connexité, graphes bipartis\nRéseaux de transport, relations entre agents\n\n\nII. Arbres\nCaractérisations, arbres couvrants, formule de Cayley\nRéseau de coût minimal, classification hiérarchique\n\n\nIII. Parcours et plus courts chemins\nLargeur, profondeur, Dijkstra, graphes orientés sans circuit\nItinéraires, ordonnancement d’un projet\n\n\nIV. Circuits eulériens et hamiltoniens\nThéorème d’Euler, conditions suffisantes, voyageur de commerce\nTournées de collecte et de livraison\n\n\nV. Coloration et graphes planaires\nNombre chromatique, formule d’Euler, cinq couleurs\nEmplois du temps, attribution de fréquences\n\n\nVI. Couplages\nGraphes bipartis, théorèmes de Hall et de König, mariages stables\nAffectation, marchés d’appariement\n\n\nVII. Flots\nFlot maximal et coupe minimale, Ford-Fulkerson\nCapacité d’un réseau, transport, tableau entrées-sorties\n\n\nVIII. Graphes et matrices\nMatrice d’adjacence, comptage de chemins, marche au hasard, centralité\nClassement de pages, réseaux d’échanges, matrices de voisinage"
+    "text": "Programme\n\n\n\n\n\n\n\n\nChapitre\nContenu\nApplications\n\n\n\n\nI. Graphes\nSommets, arêtes, degrés, chaînes, connexité, graphes bipartis\nRéseaux de transport, relations entre agents\n\n\nII. Arbres\nCaractérisations, arbres couvrants, formule de Cayley\nRéseau de coût minimal, classification hiérarchique\n\n\nIII. Parcours et plus courts chemins\nLargeur, profondeur, Dijkstra, graphes orientés sans circuit\nItinéraires, ordonnancement d’un projet\n\n\nIV. Cycles eulériens et hamiltoniens\nThéorème d’Euler, conditions suffisantes, voyageur de commerce\nTournées de collecte et de livraison\n\n\nV. Coloration et graphes planaires\nNombre chromatique, formule d’Euler, cinq couleurs\nEmplois du temps, attribution de fréquences\n\n\nVI. Couplages\nGraphes bipartis, théorèmes de Hall et de König, mariages stables\nAffectation, marchés d’appariement\n\n\nVII. Flots\nFlot maximal et coupe minimale, Ford-Fulkerson\nCapacité d’un réseau, transport, tableau entrées-sorties\n\n\nVIII. Graphes et matrices\nMatrice d’adjacence, comptage de chemins, marche au hasard, centralité\nClassement de pages, réseaux d’échanges, matrices de voisinage"
   },
   {
     "objectID": "manuels/index.html",

@@ -16,8 +16,9 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 | [I. Graphes](../../telechargements/Combinatoire-II.pdf#page=7) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [II. Arbres](../../telechargements/Combinatoire-II.pdf#page=35) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Parcours et plus courts chemins](../../telechargements/Combinatoire-II.pdf#page=63) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Cycles eulériens et hamiltoniens](../../telechargements/Combinatoire-II.pdf#page=95) | 11 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 97 pages)](../../telechargements/Combinatoire-II.pdf){.action}
+[Télécharger le manuel (PDF, 117 pages)](../../telechargements/Combinatoire-II.pdf){.action}
 
 ## Programme
 
@@ -26,7 +27,7 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 | I. Graphes | Sommets, arêtes, degrés, chaînes, connexité, graphes bipartis | Réseaux de transport, relations entre agents |
 | II. Arbres | Caractérisations, arbres couvrants, formule de Cayley | Réseau de coût minimal, classification hiérarchique |
 | III. Parcours et plus courts chemins | Largeur, profondeur, Dijkstra, graphes orientés sans circuit | Itinéraires, ordonnancement d'un projet |
-| IV. Circuits eulériens et hamiltoniens | Théorème d'Euler, conditions suffisantes, voyageur de commerce | Tournées de collecte et de livraison |
+| IV. Cycles eulériens et hamiltoniens | Théorème d'Euler, conditions suffisantes, voyageur de commerce | Tournées de collecte et de livraison |
 | V. Coloration et graphes planaires | Nombre chromatique, formule d'Euler, cinq couleurs | Emplois du temps, attribution de fréquences |
 | VI. Couplages | Graphes bipartis, théorèmes de Hall et de König, mariages stables | Affectation, marchés d'appariement |
 | VII. Flots | Flot maximal et coupe minimale, Ford-Fulkerson | Capacité d'un réseau, transport, tableau entrées-sorties |
