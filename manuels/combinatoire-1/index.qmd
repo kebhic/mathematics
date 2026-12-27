@@ -13,16 +13,16 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Compter](../../telechargements/Combinatoire-I.pdf#page=7) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Coefficients binomiaux](../../telechargements/Combinatoire-I.pdf#page=35) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Tiroirs et inclusion-exclusion](../../telechargements/Combinatoire-I.pdf#page=63) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Partages](../../telechargements/Combinatoire-I.pdf#page=91) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Récurrences](../../telechargements/Combinatoire-I.pdf#page=119) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Séries génératrices](../../telechargements/Combinatoire-I.pdf#page=147) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Séries génératrices exponentielles](../../telechargements/Combinatoire-I.pdf#page=177) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Compter approximativement](../../telechargements/Combinatoire-I.pdf#page=207) | 11 théorèmes et propositions, 14 exercices corrigés |
+| [I. Compter](../../telechargements/Combinatoire-I.pdf#page=9) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Coefficients binomiaux](../../telechargements/Combinatoire-I.pdf#page=37) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Tiroirs et inclusion-exclusion](../../telechargements/Combinatoire-I.pdf#page=65) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Partages](../../telechargements/Combinatoire-I.pdf#page=93) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Récurrences](../../telechargements/Combinatoire-I.pdf#page=121) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Séries génératrices](../../telechargements/Combinatoire-I.pdf#page=149) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Séries génératrices exponentielles](../../telechargements/Combinatoire-I.pdf#page=179) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Compter approximativement](../../telechargements/Combinatoire-I.pdf#page=209) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 229 pages)](../../telechargements/Combinatoire-I.pdf){.action}
+[Télécharger le manuel (PDF, 241 pages)](../../telechargements/Combinatoire-I.pdf){.action}
 
 ## Programme
 
