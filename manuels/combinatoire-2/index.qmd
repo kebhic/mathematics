@@ -13,16 +13,16 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Graphes](../../telechargements/Combinatoire-II.pdf#page=7) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Arbres](../../telechargements/Combinatoire-II.pdf#page=35) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Parcours et plus courts chemins](../../telechargements/Combinatoire-II.pdf#page=63) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Cycles eulériens et hamiltoniens](../../telechargements/Combinatoire-II.pdf#page=95) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Coloration et graphes planaires](../../telechargements/Combinatoire-II.pdf#page=123) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Couplages](../../telechargements/Combinatoire-II.pdf#page=151) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Flots](../../telechargements/Combinatoire-II.pdf#page=183) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Graphes et matrices](../../telechargements/Combinatoire-II.pdf#page=213) | 10 théorèmes et propositions, 14 exercices corrigés |
+| [I. Graphes](../../telechargements/Combinatoire-II.pdf#page=9) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Arbres](../../telechargements/Combinatoire-II.pdf#page=37) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Parcours et plus courts chemins](../../telechargements/Combinatoire-II.pdf#page=65) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Cycles eulériens et hamiltoniens](../../telechargements/Combinatoire-II.pdf#page=97) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Coloration et graphes planaires](../../telechargements/Combinatoire-II.pdf#page=125) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Couplages](../../telechargements/Combinatoire-II.pdf#page=153) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Flots](../../telechargements/Combinatoire-II.pdf#page=185) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Graphes et matrices](../../telechargements/Combinatoire-II.pdf#page=215) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 237 pages)](../../telechargements/Combinatoire-II.pdf){.action}
+[Télécharger le manuel (PDF, 249 pages)](../../telechargements/Combinatoire-II.pdf){.action}
 
 ## Programme
 
