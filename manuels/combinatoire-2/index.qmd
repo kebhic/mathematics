@@ -17,8 +17,9 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 | [II. Arbres](../../telechargements/Combinatoire-II.pdf#page=35) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Parcours et plus courts chemins](../../telechargements/Combinatoire-II.pdf#page=63) | 10 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Cycles eulériens et hamiltoniens](../../telechargements/Combinatoire-II.pdf#page=95) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Coloration et graphes planaires](../../telechargements/Combinatoire-II.pdf#page=123) | 11 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 125 pages)](../../telechargements/Combinatoire-II.pdf){.action}
+[Télécharger le manuel (PDF, 143 pages)](../../telechargements/Combinatoire-II.pdf){.action}
 
 ## Programme
 
