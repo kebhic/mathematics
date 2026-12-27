@@ -1,13 +1,14 @@
 ---
 title: "Combinatoire I"
-description: "Licence 2. Compter sans énumérer : listes, permutations, coefficients binomiaux, récurrences, séries génératrices. En cours de rédaction."
+description: "Licence 2. Compter sans énumérer : listes, permutations, coefficients binomiaux, récurrences, séries génératrices, ordres de grandeur : huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
 ---
 
 Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
-[Analyse I](../analyse-1/index.qmd). Il paraît chapitre par chapitre.
+[Analyse I](../analyse-1/index.qmd). Il est complet : huit chapitres,
+200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
@@ -21,8 +22,9 @@ Ce volume suppose connus [Algèbre I](../algebre-1/index.qmd) et
 | [VI. Séries génératrices](../../telechargements/Combinatoire-I.pdf#page=149) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Séries génératrices exponentielles](../../telechargements/Combinatoire-I.pdf#page=179) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VIII. Compter approximativement](../../telechargements/Combinatoire-I.pdf#page=209) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [Annexe. Notations et conventions](../../telechargements/Combinatoire-I.pdf#page=241) | Les notations par chapitre, les lettres qui changent de sens, ce que l'on suppose connu |
 
-[Télécharger le manuel (PDF, 241 pages)](../../telechargements/Combinatoire-I.pdf){.action}
+[Télécharger le manuel (PDF, 243 pages)](../../telechargements/Combinatoire-I.pdf){.action}
 
 ## Programme
 

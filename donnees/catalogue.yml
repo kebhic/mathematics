@@ -28,7 +28,7 @@ collections:
   - id: combinatoire
     nom: Combinatoire
     volumes:
-      - {titre: "Combinatoire I", niveau: L2, etat: preparation, lien: manuels/combinatoire-1/index.html, sujet: "Dénombrement, séries génératrices, récurrences"}
+      - {titre: "Combinatoire I", niveau: L2, etat: disponible, pages: 243, lien: manuels/combinatoire-1/index.html, sujet: "Dénombrement, séries génératrices, récurrences"}
       - {titre: "Combinatoire II", niveau: L3, etat: prevu, sujet: "Graphes, flots, couplages, réseaux"}
   - id: probabilites
     nom: Probabilités
