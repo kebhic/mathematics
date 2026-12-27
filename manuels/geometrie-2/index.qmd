@@ -1,0 +1,32 @@
+---
+title: "Géométrie II"
+description: "Licence 3. Courbes et surfaces : longueur, courbure, formes fondamentales, courbure de Gauss, géodésiques. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Géométrie I](../geometrie-1/index.qmd),
+[Analyse II](../analyse-2/index.qmd) et [Analyse III](../analyse-3/index.qmd).
+Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=7) | 7 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Geometrie-II.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Courbes paramétrées | Arcs réguliers, tangente, longueur, abscisse curviligne | Trajectoires, courbes de niveau |
+| II. Courbure des courbes planes | Courbure, cercle osculateur, développée | Tracé de routes, courbes de Lorenz |
+| III. Courbes de l'espace | Repère de Frenet, courbure et torsion | Hélices, trajectoires dans l'espace des états |
+| IV. Surfaces paramétrées | Nappes régulières, plan tangent, normale | Surfaces de production, surfaces d'utilité |
+| V. Première forme fondamentale | Longueurs, angles, aires sur une surface | Cartes géographiques, projections |
+| VI. Seconde forme fondamentale | Courbures normales, courbures principales | Points selles, forme locale d'une fonction objectif |
+| VII. Courbure de Gauss | Courbure de Gauss et courbure moyenne, theorema egregium | Pourquoi une carte plane déforme toujours |
+| VIII. Géodésiques | Plus courts chemins sur une surface, formule de Gauss-Bonnet | Routes aériennes, distances sur une sphère |
