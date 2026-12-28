@@ -1,6 +1,6 @@
 ---
 title: "Géométrie II"
-description: "Licence 3. Courbes et surfaces : longueur, courbure, formes fondamentales, courbure de Gauss, géodésiques. En cours de rédaction."
+description: "Licence 3. Courbes et surfaces : longueur, courbure, formes fondamentales, courbure de Gauss, géodésiques. Huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
@@ -8,22 +8,24 @@ include-after-body:
 
 Ce volume suppose connus [Géométrie I](../geometrie-1/index.qmd),
 [Analyse II](../analyse-2/index.qmd) et [Analyse III](../analyse-3/index.qmd).
-Il paraît chapitre par chapitre.
+Il est complet : huit chapitres,
+200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=9) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=37) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Courbes de l'espace](../../telechargements/Geometrie-II.pdf#page=67) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Surfaces paramétrées](../../telechargements/Geometrie-II.pdf#page=95) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Première forme fondamentale](../../telechargements/Geometrie-II.pdf#page=123) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Seconde forme fondamentale](../../telechargements/Geometrie-II.pdf#page=151) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Courbure de Gauss](../../telechargements/Geometrie-II.pdf#page=179) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Géodésiques](../../telechargements/Geometrie-II.pdf#page=207) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=11) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=39) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Courbes de l'espace](../../telechargements/Geometrie-II.pdf#page=69) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Surfaces paramétrées](../../telechargements/Geometrie-II.pdf#page=97) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Première forme fondamentale](../../telechargements/Geometrie-II.pdf#page=125) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Seconde forme fondamentale](../../telechargements/Geometrie-II.pdf#page=153) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Courbure de Gauss](../../telechargements/Geometrie-II.pdf#page=181) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Géodésiques](../../telechargements/Geometrie-II.pdf#page=209) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [Annexe. Notations et conventions](../../telechargements/Geometrie-II.pdf#page=241) | Les notations par chapitre, les lettres qui changent de sens, les conventions, ce que l'on suppose connu |
 
-[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Geometrie-II.pdf){.action}
+[Télécharger le manuel (PDF, 245 pages)](../../telechargements/Geometrie-II.pdf){.action}
 
 ## Programme
 
