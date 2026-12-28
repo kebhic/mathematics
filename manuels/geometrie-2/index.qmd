@@ -21,8 +21,9 @@ Il paraît chapitre par chapitre.
 | [V. Première forme fondamentale](../../telechargements/Geometrie-II.pdf#page=121) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Seconde forme fondamentale](../../telechargements/Geometrie-II.pdf#page=149) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VII. Courbure de Gauss](../../telechargements/Geometrie-II.pdf#page=177) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Géodésiques](../../telechargements/Geometrie-II.pdf#page=205) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 207 pages)](../../telechargements/Geometrie-II.pdf){.action}
+[Télécharger le manuel (PDF, 227 pages)](../../telechargements/Geometrie-II.pdf){.action}
 
 ## Programme
 
