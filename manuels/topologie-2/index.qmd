@@ -1,0 +1,32 @@
+---
+title: "Topologie II"
+description: "Master 1. Topologie générale : espaces topologiques, séparation, compacité, connexité, espaces de fonctions, correspondances. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Topologie I](../topologie-1/index.qmd),
+[Analyse III](../analyse-3/index.qmd) et [Algèbre II](../algebre-2/index.qmd).
+Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=7) | 14 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 29 pages)](../../telechargements/Topologie-II.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Espaces topologiques | Ouverts, fermés, voisinages, bases, comparaison de topologies | Topologies sur un ensemble fini, préférences |
+| II. Continuité et constructions | Topologie induite, produit, quotient, homéomorphismes | Recollements, espaces de paramètres |
+| III. Séparation et dénombrabilité | Espaces séparés, réguliers, normaux, lemme d'Urysohn | Quand une topologie vient-elle d'une distance ? |
+| IV. Compacité | Recouvrements, filtres, théorème de Tychonoff | Existence d'un optimum sans distance, ensembles de stratégies |
+| V. Connexité | Connexité, connexité par arcs, composantes, connexité locale | Ensembles de niveau, continuité des choix |
+| VI. Espaces de fonctions | Convergence simple, uniforme, compacte, Ascoli, Stone-Weierstrass | Approximation, familles de fonctions de demande |
+| VII. Topologies faibles | Dual, topologie faible, compacité faible | Existence de solutions en optimisation, prix |
+| VIII. Correspondances | Semi-continuités, théorème du maximum, Kakutani | Équilibre de Nash, équilibre général |
