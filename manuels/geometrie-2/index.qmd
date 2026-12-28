@@ -14,16 +14,16 @@ Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=7) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=35) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Courbes de l'espace](../../telechargements/Geometrie-II.pdf#page=65) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Surfaces paramétrées](../../telechargements/Geometrie-II.pdf#page=93) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Première forme fondamentale](../../telechargements/Geometrie-II.pdf#page=121) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Seconde forme fondamentale](../../telechargements/Geometrie-II.pdf#page=149) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Courbure de Gauss](../../telechargements/Geometrie-II.pdf#page=177) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Géodésiques](../../telechargements/Geometrie-II.pdf#page=205) | 12 théorèmes, propositions et corollaires, 14 exercices corrigés |
+| [I. Courbes paramétrées](../../telechargements/Geometrie-II.pdf#page=9) | 7 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Courbure des courbes planes](../../telechargements/Geometrie-II.pdf#page=37) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Courbes de l'espace](../../telechargements/Geometrie-II.pdf#page=67) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Surfaces paramétrées](../../telechargements/Geometrie-II.pdf#page=95) | 8 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Première forme fondamentale](../../telechargements/Geometrie-II.pdf#page=123) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Seconde forme fondamentale](../../telechargements/Geometrie-II.pdf#page=151) | 9 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Courbure de Gauss](../../telechargements/Geometrie-II.pdf#page=179) | 11 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Géodésiques](../../telechargements/Geometrie-II.pdf#page=207) | 12 théorèmes, propositions et corollaires, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 227 pages)](../../telechargements/Geometrie-II.pdf){.action}
+[Télécharger le manuel (PDF, 239 pages)](../../telechargements/Geometrie-II.pdf){.action}
 
 ## Programme
 
