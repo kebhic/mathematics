@@ -14,9 +14,9 @@ Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=7) | 14 théorèmes et propositions, 14 exercices corrigés |
+| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=7) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 29 pages)](../../telechargements/Topologie-II.pdf){.action}
+[Télécharger le manuel (PDF, 39 pages)](../../telechargements/Topologie-II.pdf){.action}
 
 ## Programme
 
