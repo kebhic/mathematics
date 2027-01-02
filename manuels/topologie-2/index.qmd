@@ -20,8 +20,9 @@ Il paraît chapitre par chapitre.
 | [IV. Compacité](../../telechargements/Topologie-II.pdf#page=97) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [V. Connexité](../../telechargements/Topologie-II.pdf#page=127) | 18 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [VI. Espaces de fonctions](../../telechargements/Topologie-II.pdf#page=157) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Topologies faibles](../../telechargements/Topologie-II.pdf#page=185) | 13 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 189 pages)](../../telechargements/Topologie-II.pdf){.action}
+[Télécharger le manuel (PDF, 207 pages)](../../telechargements/Topologie-II.pdf){.action}
 
 ## Programme
 
