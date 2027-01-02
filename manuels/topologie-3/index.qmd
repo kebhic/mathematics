@@ -1,0 +1,32 @@
+---
+title: "Topologie III"
+description: "Master 2. Topologie algébrique et topologie des données : homotopie, groupe fondamental, homologie, points fixes, homologie persistante. En cours de rédaction."
+css: [../../polices/polices.css, ../../theme/mathematiques.css]
+include-after-body:
+  text: '<script src="../../js/bibliotheque.js"></script>'
+---
+
+Ce volume suppose connus [Topologie II](../topologie-2/index.qmd),
+[Algèbre II](../algebre-2/index.qmd) et [Algèbre III](../algebre-3/index.qmd).
+Il paraît chapitre par chapitre.
+
+## Lire le manuel
+
+| Chapitre | Contenu |
+|:--|:--|
+| [I. Homotopie](../../telechargements/Topologie-III.pdf#page=7) | 9 théorèmes et propositions, 14 exercices corrigés |
+
+[Télécharger le manuel (PDF, 27 pages)](../../telechargements/Topologie-III.pdf){.action}
+
+## Programme
+
+| Chapitre | Contenu | Applications |
+|:--|:--|:--|
+| I. Homotopie | Homotopie, équivalence d'homotopie, rétractes, espaces contractiles | Suivre une solution, épaissir un nuage de points |
+| II. Groupe fondamental | Lacets, groupe fondamental, le cercle, revêtements | Variables angulaires, nombre de tours |
+| III. Complexes simpliciaux | Simplexes, triangulations, nerf, complexes de Čech et de Rips | D'un nuage de points ou d'un réseau à un complexe |
+| IV. Homologie simpliciale | Chaînes, bord, cycles, nombres de Betti | Compter les composantes et les trous d'un réseau |
+| V. Propriétés de l'homologie | Applications induites, invariance, Mayer-Vietoris, Euler-Poincaré | Sphères, tore, recollements |
+| VI. Degré et points fixes | Degré, Brouwer, Sperner, Borsuk-Ulam | Existence d'un équilibre, partage équitable |
+| VII. Homologie persistante | Filtrations, codes-barres, diagrammes, stabilité | Forme d'un nuage de points, séries temporelles |
+| VIII. Topologie des données | Distances entre diagrammes, résumés, Mapper | Cycles économiques, réseaux d'échanges entre branches |

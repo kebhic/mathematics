@@ -34,7 +34,7 @@ Tous les volumes suivent Algèbre I.
 
 ## Journal
 
-**Janvier 2027.** Topologie II (255 pages) est en ligne, complet : huit chapitres de topologie générale, du langage des ouverts aux théorèmes d'existence d'un équilibre.
+**Janvier 2027.** Topologie II (255 pages) est en ligne, complet : huit chapitres de topologie générale, du langage des ouverts aux théorèmes d'existence d'un équilibre. Topologie III commence : le chapitre I est en lecture.
 
 **Décembre 2026.** Algèbre I (942 pages), Algèbre II (265 pages), Analyse I
 (315 pages), Analyse II (239 pages), Analyse III (259 pages), Algèbre III
