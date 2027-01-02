@@ -1,6 +1,6 @@
 ---
 title: "Topologie II"
-description: "Master 1. Topologie générale : espaces topologiques, séparation, compacité, connexité, espaces de fonctions, correspondances. En cours de rédaction."
+description: "Master 1. Topologie générale : espaces topologiques, séparation, compacité, connexité, espaces de fonctions, correspondances. Huit chapitres."
 css: [../../polices/polices.css, ../../theme/mathematiques.css]
 include-after-body:
   text: '<script src="../../js/bibliotheque.js"></script>'
@@ -8,22 +8,24 @@ include-after-body:
 
 Ce volume suppose connus [Topologie I](../topologie-1/index.qmd),
 [Analyse III](../analyse-3/index.qmd) et [Algèbre II](../algebre-2/index.qmd).
-Il paraît chapitre par chapitre.
+Il est complet : huit chapitres,
+200 exercices corrigés et une annexe des notations.
 
 ## Lire le manuel
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=9) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Continuité et constructions](../../telechargements/Topologie-II.pdf#page=39) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Séparation et dénombrabilité](../../telechargements/Topologie-II.pdf#page=69) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Compacité](../../telechargements/Topologie-II.pdf#page=99) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Connexité](../../telechargements/Topologie-II.pdf#page=129) | 18 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Espaces de fonctions](../../telechargements/Topologie-II.pdf#page=159) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Topologies faibles](../../telechargements/Topologie-II.pdf#page=187) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Correspondances](../../telechargements/Topologie-II.pdf#page=215) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=11) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Continuité et constructions](../../telechargements/Topologie-II.pdf#page=41) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Séparation et dénombrabilité](../../telechargements/Topologie-II.pdf#page=71) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Compacité](../../telechargements/Topologie-II.pdf#page=101) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Connexité](../../telechargements/Topologie-II.pdf#page=131) | 18 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Espaces de fonctions](../../telechargements/Topologie-II.pdf#page=161) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Topologies faibles](../../telechargements/Topologie-II.pdf#page=189) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Correspondances](../../telechargements/Topologie-II.pdf#page=217) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [Annexe. Notations et conventions](../../telechargements/Topologie-II.pdf#page=251) | Les notations par chapitre, les lettres qui changent de sens, les conventions, ce que l'on suppose connu |
 
-[Télécharger le manuel (PDF, 249 pages)](../../telechargements/Topologie-II.pdf){.action}
+[Télécharger le manuel (PDF, 255 pages)](../../telechargements/Topologie-II.pdf){.action}
 
 ## Programme
 
