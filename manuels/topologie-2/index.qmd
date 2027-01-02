@@ -18,8 +18,9 @@ Il paraît chapitre par chapitre.
 | [II. Continuité et constructions](../../telechargements/Topologie-II.pdf#page=37) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [III. Séparation et dénombrabilité](../../telechargements/Topologie-II.pdf#page=67) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 | [IV. Compacité](../../telechargements/Topologie-II.pdf#page=97) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Connexité](../../telechargements/Topologie-II.pdf#page=127) | 18 théorèmes et propositions, 14 exercices corrigés |
 
-[Télécharger le manuel (PDF, 129 pages)](../../telechargements/Topologie-II.pdf){.action}
+[Télécharger le manuel (PDF, 147 pages)](../../telechargements/Topologie-II.pdf){.action}
 
 ## Programme
 
