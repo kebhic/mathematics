@@ -14,16 +14,16 @@ Il paraît chapitre par chapitre.
 
 | Chapitre | Contenu |
 |:--|:--|
-| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=7) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [II. Continuité et constructions](../../telechargements/Topologie-II.pdf#page=37) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [III. Séparation et dénombrabilité](../../telechargements/Topologie-II.pdf#page=67) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [IV. Compacité](../../telechargements/Topologie-II.pdf#page=97) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [V. Connexité](../../telechargements/Topologie-II.pdf#page=127) | 18 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VI. Espaces de fonctions](../../telechargements/Topologie-II.pdf#page=157) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VII. Topologies faibles](../../telechargements/Topologie-II.pdf#page=185) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
-| [VIII. Correspondances](../../telechargements/Topologie-II.pdf#page=213) | 11 théorèmes et propositions, 14 exercices corrigés |
+| [I. Espaces topologiques](../../telechargements/Topologie-II.pdf#page=9) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [II. Continuité et constructions](../../telechargements/Topologie-II.pdf#page=39) | 12 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [III. Séparation et dénombrabilité](../../telechargements/Topologie-II.pdf#page=69) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [IV. Compacité](../../telechargements/Topologie-II.pdf#page=99) | 17 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [V. Connexité](../../telechargements/Topologie-II.pdf#page=129) | 18 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VI. Espaces de fonctions](../../telechargements/Topologie-II.pdf#page=159) | 14 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VII. Topologies faibles](../../telechargements/Topologie-II.pdf#page=187) | 13 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
+| [VIII. Correspondances](../../telechargements/Topologie-II.pdf#page=215) | 11 théorèmes et propositions, 25 exercices corrigés, deux interrogations, un examen, un problème |
 
-[Télécharger le manuel (PDF, 237 pages)](../../telechargements/Topologie-II.pdf){.action}
+[Télécharger le manuel (PDF, 249 pages)](../../telechargements/Topologie-II.pdf){.action}
 
 ## Programme
 
